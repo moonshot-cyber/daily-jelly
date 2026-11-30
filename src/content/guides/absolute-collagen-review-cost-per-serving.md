@@ -5,7 +5,7 @@ metaDescription: "Absolute Collagen powder sachets: the label, 8,000mg dose, pri
 readTime: "7 min"
 publishDate: "2026-11-30"
 cluster: comparisons
-draft: true
+draft: false
 faqs:
   - q: "What is in Absolute Collagen powder sachets?"
     a: "Per the brand's own product page, read on 27 November 2026: hydrolysed marine collagen (fish, 98.5%), vitamin C as calcium ascorbate, and natural flavouring. Each daily sachet gives 8,000mg of marine collagen and 60mg of vitamin C (75% of the reference intake), with 36 calories and 7.7g of protein. We haven't tested it; this is the label."
