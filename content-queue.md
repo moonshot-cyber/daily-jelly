@@ -149,7 +149,24 @@ The September keyword findings already showed near-zero standalone UK demand for
 
 **Out of scope:** topical skincare (creams, masks, wands, serums) beyond short disambiguation pages that route readers elsewhere and recommend nothing, since the site has no products or expertise to recommend from; weight loss; pet collagen; general nutrition. Cluster H (peptide skincare) stays deferred.
 
-**Cadence vs scope:** if not enough briefs inside these rings pass the quality gate to fill five slots a week, publish fewer that week rather than widen the scope or lower the bar. The drafting task already stops when nothing is "ready".
+**Cadence vs scope:** widen neither the scope nor the bar to fill a slot. The rule changed on 2026-12-03, at Daniel's request, so that a lack of "ready" briefs no longer stops the pipeline: the weekday drafting task now researches a brief itself, as described in "Keeping the pipeline unblocked" below. A slot goes unfilled only if three briefs in a row fail the quality gate in the same run, and the task then notifies Daniel with what it tried.
+
+## Keeping the pipeline unblocked (set 2026-12-03)
+
+Daniel's rule: there should always be something to draft. On 2026-12-03 the queue had no "ready" briefs left on master, so the weekday run had nothing to draft. About twenty new briefs were waiting, unmerged, in PR #8, and two draft PRs (#9, #10) were blocked by merge conflicts in this file. Both scheduled tasks now work as follows.
+
+**Weekday drafting task. If one step finds nothing, it moves to the next; it never stops at "nothing ready".**
+1. Take a "ready" brief. Skip any whose slug already exists in `src/content/guides/` or has an open draft PR (several old rows still say "ready" although the article is live, e.g. collagen peptides vs sticks, coffee, vitamin C).
+2. If none is ready, take the highest-priority "needs research" brief that can be done from public sources (labels, listings, papers). Research it during the run and draft it if the quality gate can be met honestly. If it can't, write the findings into its row, say what is missing, and move to the next. Make up to three attempts.
+3. If no briefs remain at all, write a new brief inside "Content scope" (Ring 1 first), record it in this file, then research and draft it the same way.
+4. Briefs that exist only in an open `queue/` or `research/` PR count. The draft branch is then cut from that PR's branch, so merging the draft also merges the briefs. The draft PR body says so.
+
+**Slots.** Use the earliest free weekday from the day after the run, filling gaps first. A brief with its own time window (e.g. the New Year piece, 2026-12-28) keeps its window; it doesn't push later drafts after it.
+
+**Merge conflicts.** Every draft PR edits this file in the same places (the end of the Scheduled table, its own Briefed row), so draft PRs conflict with one another as each one merges. At the start of each run, both tasks merge master into any of their own open `draft/`, `queue/` or `research/` branches that GitHub reports as conflicting. The rules for resolving them: keep every Scheduled row in date order, and keep the later status for a Briefed row (Drafted beats ready, and ready beats needs research). They then rebuild and push. They never rebase or force-push.
+
+**Weekly research pass (Saturdays).** It researches three to five briefs instead of two or three. If fewer than ten briefs are "ready" or "needs research", it first adds new briefs inside "Content scope", sourced from Search Console notes, autocomplete leads or the UK roundups already recorded here. The aim is at least five "ready" briefs on master at the start of every week.
+
 
 ## Priority order (set 2026-10-26, from Search Console query data, 3 months to 2026-10-25)
 
