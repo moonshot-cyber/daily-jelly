@@ -5,7 +5,7 @@ metaDescription: "Does collagen expire? What the date on a collagen supplement m
 readTime: "6 min"
 publishDate: "2026-12-02"
 cluster: common-questions
-draft: true
+draft: false
 faqs:
   - q: "Does collagen powder expire?"
     a: "It carries a date, like any prepacked food in the UK. Most dry foods carry a 'best before' date, which GOV.UK describes as being about quality rather than safety: after it, food is usually safe to eat but may not be at its best. The brand decides which kind of date to use and how long it is, so check the pack. Storage studies on protein powders show the changes over time are mostly colour, caking and flavour, and they happen faster in heat and humidity."

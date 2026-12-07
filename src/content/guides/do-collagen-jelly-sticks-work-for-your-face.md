@@ -5,7 +5,7 @@ metaDescription: "Do collagen sticks work on your face? We compare each UK jelly
 readTime: "7 min"
 publishDate: "2026-12-07"
 cluster: common-questions
-draft: true
+draft: false
 faqs:
   - q: "Do collagen jelly sticks work on your face?"
     a: "There is no trial of a collagen jelly stick itself. What exists are trials of collagen peptides taken by mouth, at 2.5g to 8g a day, which found measurable improvements in skin hydration and elasticity over 8 to 16 weeks against placebo. A jelly stick that delivers a similar dose every day is in the same territory as those trials; one that delivers less, or doesn't state its dose, isn't. Wrinkle results are weaker and less consistent than hydration and elasticity."

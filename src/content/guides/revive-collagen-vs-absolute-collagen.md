@@ -5,7 +5,7 @@ metaDescription: "Revive Collagen Enhanced Plus vs Absolute Collagen liquid sach
 readTime: "7 min"
 publishDate: "2026-12-01"
 cluster: comparisons
-draft: true
+draft: false
 faqs:
   - q: "Which has more collagen, Revive or Absolute Collagen?"
     a: "Per the labels, a Revive Collagen Enhanced Plus sachet gives 10,000mg of hydrolysed marine collagen and an Absolute Collagen liquid sachet gives 8,000mg. Both say the collagen is from fish. More collagen per sachet isn't the same as better value or better results: the trials we cover used anything from 2.5g to 15g a day."
