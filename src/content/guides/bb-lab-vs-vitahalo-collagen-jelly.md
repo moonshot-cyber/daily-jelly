@@ -4,7 +4,7 @@ excerpt: "On paper these are almost the same stick: 20g of jelly, about 18.6g of
 readTime: "6 min"
 publishDate: "2026-12-03"
 cluster: korean-imports
-draft: true
+draft: false
 image: "https://d1flfk77wl2xk4.cloudfront.net/Assets/19/869/XXL_p0189986919.jpg"
 imageCredit: "YesStyle"
 faqs:
