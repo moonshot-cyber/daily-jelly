@@ -4,7 +4,7 @@ excerpt: "Ordinary jelly is set with gelatine, which UK law defines as partly br
 readTime: "6 min"
 publishDate: "2026-12-08"
 cluster: types-and-ingredients
-draft: true
+draft: false
 faqs:
   - q: "Is jelly made from collagen?"
     a: "Partly, in the sense that shop jelly is set with gelatine, and UK food law defines gelatine as a protein obtained by the partial hydrolysis of collagen from animal bones, hides, skins, tendons and sinews. But the same law defines 'collagen' as a separate product, so jelly is a gelatine dessert, not a collagen supplement."
