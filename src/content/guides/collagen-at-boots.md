@@ -5,7 +5,7 @@ metaDescription: "Boots collagen compared: own-brand Marine Collagen tablets, gu
 readTime: "7 min"
 publishDate: "2026-12-09"
 cluster: comparisons
-draft: true
+draft: false
 faqs:
   - q: "Does Boots sell collagen jelly sticks?"
     a: "Not that we could find. Boots sells collagen as tablets, gummies, liquid sachets and powders. Our guide to why Boots, Superdrug and Holland & Barrett don't stock jelly sticks explains the gap, and our where-to-buy page lists the UK routes that do sell them."
