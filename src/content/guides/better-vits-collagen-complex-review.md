@@ -5,7 +5,7 @@ metaDescription: "Better Vits Collagen Complex: 1,000mg marine collagen per 2 ca
 readTime: "6 min"
 publishDate: "2026-12-11"
 cluster: comparisons
-draft: true
+draft: false
 faqs:
   - q: "What is in Better Vits Collagen Complex?"
     a: "Per two-capsule daily serving, Ocado's facts panel lists 1,000mg of marine (fish) Type 1 collagen, 40mg of vitamin C, 1,000µg of biotin, 15mg of vitamin E, 25mg of hyaluronic acid and 75mg of turmeric extract (giving 1.4mg of curcuminoids). The brand's own page lists the same ingredients but without amounts. We haven't tested it; this is the label."
