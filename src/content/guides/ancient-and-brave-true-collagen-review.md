@@ -5,7 +5,7 @@ metaDescription: "Ancient + Brave True Collagen: 100% bovine Type I peptides, £
 readTime: "7 min"
 publishDate: "2026-12-10"
 cluster: comparisons
-draft: true
+draft: false
 faqs:
   - q: "What is in Ancient + Brave True Collagen?"
     a: "One ingredient. The brand's product page, read on 9 December 2026, lists \"100% Bovine Hydrolysed Collagen Peptides (Type I)\" from grass-fed EU cattle. A 5g serving gives 4.5g of protein and 18 calories, with no fat, carbohydrate or sugar. There's no added vitamin C or anything else. We haven't tested it; this is the label."
