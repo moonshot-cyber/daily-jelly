@@ -5,7 +5,7 @@ metaDescription: "Elavate vs Ancient + Brave True Collagen: label side by side, 
 readTime: "7 min"
 publishDate: "2026-12-14"
 cluster: comparisons
-draft: true
+draft: false
 faqs:
   - q: "Is Elavate or Ancient + Brave collagen better?"
     a: "We haven't tested either, so we can't say which works better. What the labels show is two different products. Elavate is a blend: 8,090mg of collagen (about 98% bovine) plus vitamin C, hyaluronic acid, biotin, probiotics and a few vitamins and minerals. Ancient + Brave True Collagen is bovine collagen peptides and nothing else. Per 1,000mg of collagen, True Collagen costs about £0.13–£0.16 and Elavate about £0.12–£0.30, depending on the price option and how many servings a bag gives."
