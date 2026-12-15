@@ -3,9 +3,9 @@ title: "Folic acid in UK bread from December 2026: what it means if you take col
 excerpt: "Since 13 December 2026, non-wholemeal wheat flour in the UK has had folic acid added by law. Here's what changed, what the official sources say, and what the collagen jellies we cover state on their labels about folate and other B vitamins."
 metaDescription: "UK flour now has added folic acid (250µg per 100g) from 13 December 2026. What changed, NHS pregnancy advice, and which collagen jellies list folic acid or B vitamins."
 readTime: "6 min"
-publishDate: "2026-12-17"
+publishDate: "2026-12-15"
 cluster: common-questions
-draft: true
+draft: false
 faqs:
   - q: "When did folic acid start being added to UK flour?"
     a: "From 13 December 2026, non-wholemeal wheat flour across the UK must have folic acid added, at 250 micrograms (0.25mg) per 100g of flour, according to the Department of Health and Social Care and the House of Commons Library."
