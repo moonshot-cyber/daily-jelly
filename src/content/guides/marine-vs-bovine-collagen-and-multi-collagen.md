@@ -5,7 +5,7 @@ metaDescription: "Marine vs bovine collagen: what the source changes (allergens,
 readTime: "7 min"
 publishDate: "2026-12-15"
 cluster: types-and-ingredients
-draft: true
+draft: false
 faqs:
   - q: "Is marine or bovine collagen better?"
     a: "The research we've read doesn't show either one working better. A 2023 meta-analysis of 26 trials (Pu et al., Nutrients) found no significant difference between collagen sources for skin elasticity. Its authors call fish the best source for hydration, but 14 of the trials used fish and only one used bovine collagen, so there's very little bovine data to compare. A 2025 trial found bovine collagen at 2.5g a day beat a placebo on skin measures, but it had no marine arm. What the source does change is the allergens, which diets the product suits, and sometimes the price."
