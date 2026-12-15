@@ -128,8 +128,8 @@ taxonomy for.
 | Better Vits Collagen Complex: What's in It, What It Costs | `better-vits-collagen-complex-review` | F | 2026-12-11 |
 | Elavate vs Ancient + Brave Collagen, Compared | `elavate-vs-ancient-and-brave-collagen` | F | 2026-12-14 |
 | Marine vs Bovine Collagen, and What 'Multi-Collagen' Actually Contains | `marine-vs-bovine-collagen-and-multi-collagen` | B | 2026-12-15 |
+| Folic acid in UK bread from December 2026: what it means if you take collagen supplements | `folic-acid-uk-bread-collagen-supplements` | C | 2026-12-15 (Daniel's request, 15 Dec; published same day on his approval, trending topic; shares the day with marine-vs-bovine) |
 | Collagen Tablets vs Jelly Sticks: How Many Tablets Make a Trial Dose? | `collagen-tablets-vs-collagen-jelly-sticks` | B | 2026-12-16 |
-| Folic acid in UK bread from December 2026: what it means if you take collagen supplements | `folic-acid-uk-bread-collagen-supplements` | C | 2026-12-17 (Daniel's request, 15 Dec; trending topic; holds for his approval before going live) |
 | New Year, New Routine: Does When You Start Collagen Actually Matter? | `starting-collagen-in-the-new-year` | C | 2026-12-28 (seasonal slot reserved per brief) |
 
 **Buffer (2026-11-24): empty before this run.** Nothing was scheduled after 11/13, so 11/16 to 11/24 had no article. Rather than backdate, the knee-trial piece takes the next weekday from today, 11/25 (Wednesday). Buffer is two deep after the 11/26 Target piece; the rule is five, so drafting is the priority.
