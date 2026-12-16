@@ -5,7 +5,7 @@ metaDescription: "Collagen tablets and capsules vs jelly sticks: mg per tablet o
 readTime: "7 min"
 publishDate: "2026-12-16"
 cluster: types-and-ingredients
-draft: true
+draft: false
 faqs:
   - q: "How much collagen is in a collagen tablet?"
     a: "On the five UK labels we read in December 2026, between 400mg and 1,000mg a tablet or capsule: Myvitamins Collagen capsules 400mg, Better Vits Collagen Complex and Vitl Collagen & Vitamin C effervescent tablets 500mg, Proto-Col Pure Collagen about 625mg (2,500mg per four capsules), and Boots Marine Collagen tablets 1,000mg."
