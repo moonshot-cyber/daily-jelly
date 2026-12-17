@@ -5,7 +5,7 @@ metaDescription: "Bone broth vs collagen supplements: collagen per pack on three
 readTime: "7 min"
 publishDate: "2026-12-17"
 cluster: common-questions
-draft: true
+draft: false
 faqs:
   - q: "How much collagen is in bone broth?"
     a: "It depends on the broth. Of three UK shop broths we read in December 2026, Borough Broth's beef bone broth states 3.5g of collagen per 324g pack, its chicken bone broth 4.7g, and Freja's chicken bone broth '6g+' per 500ml pack. The labels don't say how the collagen was measured. A 2019 Australian study measured collagen's amino acids in broths directly and found the amounts varied widely from broth to broth."
