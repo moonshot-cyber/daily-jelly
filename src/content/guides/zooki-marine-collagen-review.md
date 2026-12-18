@@ -5,7 +5,7 @@ metaDescription: "Zooki Marine Collagen 5,000mg sachets: label, price per sachet
 readTime: "6 min"
 publishDate: "2026-12-18"
 cluster: comparisons
-draft: true
+draft: false
 faqs:
   - q: "How much collagen is in a Zooki sachet?"
     a: "The regular-strength sachet states 5,000mg of hydrolysed marine collagen peptides, Type 1, from cod, in a 15ml sachet. A separate Super Strength version states 11,000mg. We haven't tested either; these are the label figures."
