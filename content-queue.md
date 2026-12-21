@@ -185,6 +185,31 @@ Daniel's rule: there should always be something to draft. On 2026-12-03 the queu
 **Research pass (Wednesdays and Saturdays; twice weekly from 2026-12-21, Daniel's decision).** Cadence stays at five posts a week; the aim is to hit five reliably by keeping the drafting task supplied with ready briefs rather than researching its own. Each pass researches four to six briefs (three if ten or more are already ready), prefers nearly-ready briefs, skips briefs waiting on Daniel's Trends checks and lists them for him instead (Google Trends can't be reached from the cloud sessions). Before 2026-12-21: weekly on Saturdays, three to five briefs instead of two or three. If fewer than ten briefs are "ready" or "needs research", it first adds new briefs inside "Content scope", sourced from Search Console notes, autocomplete leads or the UK roundups already recorded here. The aim is at least five "ready" briefs on master at all times, ideally ten.
 
 
+## Listening sources (set 2026-12-21)
+
+Daniel's decision, 2026-12-21: mine collagen communities for the questions real buyers ask, to build more relatable jelly-stick content. **Forum posts are leads and question sources, never evidence.** No article cites a forum post as proof of anything, quotes a username, or retells a personal story; themes are paraphrased ("a common question on UK forums is…"). Every fact in an article still comes from labels, listings, papers or regulators.
+
+| Source | Market | Use it for | How it's read |
+|---|---|---|---|
+| Mumsnet (Style & Beauty, Menopause, Women's Health boards; WebSearch `site:mumsnet.com collagen`) | UK | Recurring UK buyer questions and doubts; which brands people ask about | Research pass, readable from the cloud (tested 2026-12-21) |
+| Glowpick skin-health ranking (glowpick.com/categories/88) | Korea | Which collagen jelly sticks Koreans rate, with review counts; brands not yet covered | Research pass, readable (tested 2026-12-21) |
+| LIPS (#コラーゲンゼリー tag, lipscosme.com/tags/32757), @cosme (cosme.net), Yahoo! Chiebukuro | Japan | Japanese user questions and product reviews | Research pass, try; not yet fetch-tested |
+| Chinese news on 胶原蛋白 (chinanews.com.cn, thepaper.cn) | China | The sceptical "does eating collagen work?" strand | Research pass, readable via search |
+| Naver Cafe (e.g. Powder Room), Olive Young / Coupang reviews | Korea | Complaints and practical questions (taste, sugar, fishiness, how many a day) | Login-gated: Daniel's phone screenshots |
+| Xiaohongshu (RED), Douyin, Zhihu | China | Volume and angles on 胶原蛋白果冻 | Login-gated: Daniel's phone screenshots |
+| Reddit (r/AsianBeauty, r/30PlusSkinCare, r/Costco, r/Supplements), Instagram, TikTok | US/global | Costco/Target stick buyers; social trends | Reddit blocks fetches (tested 2026-12-21); search results only, or Daniel's screenshots |
+
+**First findings (2026-12-21):** Mumsnet thread "Help! Collagen – snake oil or worthwhile investment?" (started 2026-03-22, 102 replies; mumsnet.com/talk/style_and_beauty/5506826) was prompted by an Elavate ad and mentions Ancient + Brave; recurring doubts: collagen is "just protein" that gets digested, MLM-style marketing, industry-funded studies, marine vs bovine. No jelly sticks mentioned. Glowpick's skin-health ranking (read 2026-12-21) lists Korean jelly-stick products not yet covered: Mizon Innerbit Collagen 3300 (4.58, 255 reviews), Marieb Fuco Collagen Glowfit jelly stick (4.65, 63), Soonsoo Real Pomegranate Collagen jelly stick (4.03, 110), SNP pomegranate collagen jelly (4.38, 4), plus Veganery plant collagen 3270.
+
+**How a lead becomes a brief:** log it in the listening log below with source and date. A question seen in two or more separate threads or review sets may be briefed at low priority, with the Trends terms Daniel should run; it moves up only once Search Console, Trends or autocomplete confirms UK demand. A new product from a ranking is briefed only if it can be bought in the UK (Ring 1) or fits an existing imports piece.
+
+### Listening log
+
+| Date | Source | Lead (question or product) | Seen in | Action |
+|---|---|---|---|---|
+| 2026-12-21 | Mumsnet (5506826, 5573336, others in search) | "Isn't collagen just protein that gets digested?" | Several UK threads | Candidate brief; existing pages partly answer it (`25-studies-one-question-does-eating-collagen-reach-your-skin`); Trends terms for Daniel: "does collagen get digested", "collagen just protein" |
+| 2026-12-21 | Glowpick skin-health ranking | Mizon Innerbit Collagen 3300; Marieb Fuco Glowfit; Soonsoo pomegranate jelly stick | One ranking | Check UK availability before briefing; candidates for the Korean imports hub |
+
 ## Priority order (set 2026-10-26, from Search Console query data, 3 months to 2026-10-25)
 
 Write in this order. Source queries are stored against each row so the brief writes to the phrasing people actually search.
