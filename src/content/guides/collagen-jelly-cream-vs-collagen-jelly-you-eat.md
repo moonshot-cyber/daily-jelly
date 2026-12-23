@@ -5,7 +5,7 @@ metaDescription: "Medicube Collagen Jelly Cream is a topical moisturiser, not an
 readTime: "6 min"
 publishDate: "2026-12-23"
 cluster: korean-imports
-draft: true
+draft: false
 faqs:
   - q: "Is Medicube Collagen Jelly Cream something you eat?"
     a: "No. It is a face cream. Superdrug's UK listing for the 50ml size says 'For external use only', and Sephora UK's listing tells you to apply it as the last step of your skincare routine. Collagen jelly sticks are a different product: a flavoured jelly in a pouch, sold as a food supplement."

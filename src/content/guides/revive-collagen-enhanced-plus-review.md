@@ -5,7 +5,7 @@ metaDescription: "Revive Collagen Enhanced Plus: 10,000mg Type 1 marine collagen
 readTime: "6 min"
 publishDate: "2026-12-22"
 cluster: comparisons
-draft: true
+draft: false
 faqs:
   - q: "How much collagen is in a Revive Collagen Enhanced Plus sachet?"
     a: "The label states 10,000mg of hydrolysed marine collagen per 22g sachet, from fish. Revive's own product page and the Sephora UK listing describe it as Type 1. We haven't tested it; these are the label figures."
