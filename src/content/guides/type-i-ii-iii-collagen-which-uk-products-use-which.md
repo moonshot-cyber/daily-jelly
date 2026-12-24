@@ -1,9 +1,10 @@
 ---
 title: "Type I, II and III Collagen: Which UK Products Use Which"
-excerpt: "We went through the labels and listings of nine collagen products we cover. Three state a type for gram-dose collagen, one is a Type II joint capsule, four don't say, and one contains no collagen at all."
+excerpt: "We went through the labels and listings of nine collagen products we cover. Three state a type for gram-dose collagen, one is a Type II joint capsule, one gives a type for only a small part of its blend, three don't say, and one contains no collagen at all."
 metaDescription: "Type I, II or III collagen? What the labels of nine UK-available collagen products actually state, what the types mean, and when the type matters."
 readTime: "6 min"
 publishDate: "2026-11-27"
+dateModified: "2026-12-24"
 cluster: types-and-ingredients
 draft: false
 faqs:
@@ -12,12 +13,12 @@ faqs:
   - q: "What is the difference between Type I, II and III collagen?"
     a: "They are different proteins in the collagen family, which has 28 members in vertebrates. Type I is the most abundant in the human body and, with Type III, makes up the collagen fibres in skin. Type II is the main collagen in cartilage. Supplements are usually made from skin, hide, scales or bone (Type I, sometimes with III) or from cartilage (Type II)."
   - q: "Which UK collagen supplements contain Type II collagen?"
-    a: "Of the products we checked, only Holland & Barrett's own-brand UC-II capsules, listed as 'Collagen UCII T2 40mg', are a Type II product. That is undenatured Type II collagen at a 40mg dose, a joint-supplement category that works differently from gram-dose hydrolysed collagen. None of the jelly sticks we track contains it."
+    a: "Of the products we checked, only Holland & Barrett's own-brand UC-II capsules, listed as 'Collagen UCII T2 40mg', are a Type II product. That is undenatured Type II collagen at a 40mg dose, a joint-supplement category that works differently from gram-dose hydrolysed collagen. Elavate's powder also lists Type II chicken collagen peptides, but only as 40mg of an 8,090mg blend that is about 98% bovine. None of the jelly sticks we track contains it."
   - q: "Does it matter if a label doesn't state the collagen type?"
     a: "Less than you might think for hydrolysed collagen, because the source (fish skin, bovine hide) already tells you it is almost certainly Type I, sometimes with III. It matters more if you're specifically after a Type II joint product, because those are a separate category, sold at milligram doses, and will say so."
 ---
 
-Most collagen products you can buy in the UK are Type I, sometimes with Type III, and very few labels make a point of it. We went through the labels and listings of the nine collagen products this site covers. Three gram-dose products state a type (Type I, or Types I and III). One product, a 40mg joint capsule, is Type II. Four give a collagen source but no type. One, the vegan jelly, contains no collagen at all.
+Most collagen products you can buy in the UK are Type I, sometimes with Type III, and very few labels make a point of it. We went through the labels and listings of the nine collagen products this site covers. Three gram-dose products state a type (Type I, or Types I and III). One product, a 40mg joint capsule, is Type II. One, a multi-collagen powder, gives a type only for the small chicken part of its blend. Three give a collagen source but no type. One, the vegan jelly, contains no collagen at all.
 
 That pattern is less worrying than it sounds. For hydrolysed collagen, the source usually tells you the type. Where the type really matters is the joint-supplement aisle, and those products state it clearly.
 
@@ -44,16 +45,16 @@ This table covers every collagen product the site currently tracks or has review
 | BB LAB Pomegranate Collagen S | Not stated | Fish | Jelly stick, ~1,000mg | YesStyle, Sep 2026 |
 | HAMCHOROK Rg+ Pomegranate Collagen Jelly | Not stated | Low-molecular-weight fish collagen | Jelly stick, mg not given | Amazon UK, Sep 2026 |
 | FOODOLOGY Collagen Centella Jelly | Not stated | Collagen peptides (marine, per our ingredients guide) | Jelly stick, mg not given | YesStyle, Sep 2026 |
-| Elavate Collagen | Not stated | Bovine 7,900mg, marine 150mg, chicken 40mg | Powder, 8,090mg blend | Brand label, 26 Oct 2026 |
+| Elavate Collagen | Partly: **Type II** for the chicken part only | Bovine 7,900mg, marine 150mg, chicken 40mg | Powder, 8,090mg blend | Brand label and ingredients list, 24 Dec 2026 |
 | YIXO Vegan Collagen Jelly | n/a: no collagen | Plant-based "collagen-support" blend | Jelly | Brand page, Sep 2026 |
 
-Totals: three gram-dose products state Type I or Types I and III, one states Type II, four don't say, and one has no collagen to type.
+Totals: three gram-dose products state Type I or Types I and III, one states Type II, one gives a type for only part of its blend, three don't say, and one has no collagen to type.
 
 ## Reading the "not stated" rows
 
 The three Korean jelly sticks without a stated type all list fish collagen. Going by the published reviews above, fish skin and scale collagen is Type I, so Type I is the reasonable assumption. It's still an assumption, made from the source, not from the label. We haven't tested any of these products in a lab, and none of the listings tells us which part of the fish was used.
 
-Elavate is a less tidy case. Its label splits the blend by animal (bovine, marine, chicken) but not by type, and doesn't say which tissue the chicken collagen comes from. At 40mg of an 8,090mg serving, the chicken part is under 1% of the total either way. Our guide has the full [Elavate collagen ingredients and label](/guides/elavate-collagen-label-dose-price/).
+Elavate is a less tidy case. Its nutrition panel splits the blend by animal (bovine, marine, chicken) but not by type. The ingredients list describes the chicken part as Type II, from chicken sternum, and gives no type for the bovine or marine parts. At 40mg of an 8,090mg serving, the chicken part is under 1% of the total, so this is not a Type II product in any practical sense. The brand's homepage separately calls bovine collagen a source of Types I and III. Our guide has the full [Elavate collagen ingredients and label](/guides/elavate-collagen-label-dose-price/).
 
 ## When the type actually matters
 
