@@ -1,34 +1,119 @@
 ---
-title: "Elavate (Elevate) Collagen UK: Price, Label & Calories"
+title: "Elavate (Elevate) Collagen UK: Price, Dose, Ingredients and Label"
+metaTitle: "Elavate (Elevate) Collagen UK: Price, Dose & Ingredients"
 excerpt: "A UK multi-collagen powder with a lot on the label. Here's what the label and product page actually state, the price per serving worked out, and what the page doesn't tell you. We haven't tested it."
-metaDescription: "Elavate collagen: £0.98–£2.45 per full serving, depending on bag and bundle. The full label: 8g collagen (98% bovine), 39 calories, the biotin dose explained."
-readTime: "6 min"
+metaDescription: "Elavate (Elevate) Collagen: £49 a bag or £39 on subscription. A serving is 2 teaspoons (12g) with 8,090mg collagen. Ingredients, calories and if it's vegan."
+readTime: "9 min"
 publishDate: "2026-11-02"
 cluster: comparisons
 draft: false
-dateModified: "2026-11-28"
+dateModified: "2026-12-24"
 faqs:
-  - q: "What is in Elavate collagen?"
-    a: "Per the brand's own label for the chocolate flavour, a 12g serving (2 teaspoons) contains an 8,090mg multi-collagen blend (7,900mg bovine, 150mg marine, 40mg chicken), 300mg liposomal vitamin C, 120mg hyaluronic acid, 5mg biotin, 50 million probiotic CFUs, and small amounts of zinc and vitamins B12, D3 and K2. We haven't tested it; this is the label."
+  - q: "What is in Elavate collagen, and what are the ingredients?"
+    a: "Per the brand's own label for the chocolate flavour, a 12g serving (2 teaspoons) contains an 8,090mg multi-collagen blend (7,900mg bovine, 150mg marine, 40mg chicken), 300mg liposomal vitamin C, 120mg hyaluronic acid, 5mg biotin, 50 million probiotic CFUs, and small amounts of zinc and vitamins B12, D3 and K2. The ingredients list also shows cocoa powder, pink Himalayan salt, natural flavouring and two sweeteners: steviol glycosides (from stevia) and sucralose. We haven't tested it; this is the label."
   - q: "How much does Elavate collagen cost per serving?"
-    a: "It depends on the purchase option and on how many servings a bag holds, which the brand gives only as a range of 20 to 40. At 20 full servings a bag, a one-off £49 bag works out at about £2.45 a serving and a £39 subscription bag at about £1.95. At 40 servings those figures halve."
+    a: "It depends on the purchase option and on how many servings a bag holds, which the brand gives only as a range of 20 to 40. At 20 full servings a bag, a one-off £49 bag works out at about £2.45 a serving and a £39 subscription bag at about £1.95. At 40 servings those figures halve. Prices read on 24 December 2026."
+  - q: "How much is Elavate collagen per month?"
+    a: "For one full 12g serving a day over 30 days, at 20 servings a bag, about £58.50 at the £39 subscription price or £73.50 at the £49 one-off price. That is our own arithmetic, and it works out at one and a half bags. The brand's one-bag subscription sends one £39 bag every 4 weeks, which at 20 servings covers 20 full servings."
+  - q: "What is the daily dose of Elavate collagen, and how many teaspoons is that?"
+    a: "The label's serving size is 2 teaspoons (12g). The brand's website says to take one scoop, once a day. It doesn't say on the pages we read whether its scoop holds the same amount as the 2 teaspoon serving, so go by the pack."
+  - q: "How much protein is in Elavate collagen?"
+    a: "The label lists 7.9g of protein per 12g serving, for the chocolate flavour."
+  - q: "What vitamins are in Elavate collagen?"
+    a: "Per 12g serving, the chocolate label lists vitamin C (300mg), biotin (5mg), vitamin B12 (4µg), vitamin D3 (5µg) and vitamin K2 (37.35µg). It also lists the mineral zinc (2mg)."
+  - q: "How many calories are in Elavate collagen?"
+    a: "The label lists 39 calories per 12g serving, for the chocolate flavour. That is the powder only, so milk or anything else you mix it with adds to it."
+  - q: "Is Elavate collagen vegan?"
+    a: "No. The brand's product page says Elavate is not vegan friendly. Its collagen comes from cattle, fish and chicken."
+  - q: "Is Elavate collagen suitable for vegetarians?"
+    a: "No. The brand's own FAQ says it is not suitable for vegetarians, because it contains marine, chicken and bovine collagen."
+  - q: "Where can I buy Elavate collagen?"
+    a: "From the brand's own website, elavate.com. The brand pages we read on 24 December 2026 don't name any other UK stockist."
+  - q: "Can you buy Elavate collagen in shops?"
+    a: "We found no UK shop listed as a stockist on the brand pages we read on 24 December 2026, and a search for \"elavate\" on Holland & Barrett's website that day found nothing. We haven't checked every retailer, and stockists change."
   - q: "Is Elavate collagen sold at Holland & Barrett?"
-    a: "We searched Holland & Barrett's website for \"elavate\" on 26 October 2026 and it returned no Elavate product. A search for \"elevate\" returns unrelated products. Stockists change, so check the retailer directly."
+    a: "We searched Holland & Barrett's website for \"elavate\" on 24 December 2026 and it returned no Elavate product, the same as when we checked on 26 October 2026. Stockists change, so check the retailer directly."
+  - q: "Can I buy Elavate collagen without a subscription?"
+    a: "Yes. The product page has a one-time purchase option at £49 a bag, against £39 on subscription. The subscription option was already selected when we opened the page, so check which one is ticked before you pay."
   - q: "Does Elavate collagen help with weight loss?"
     a: "The product page makes weight-management claims. No authorised UK/EU health claim connects collagen to weight management, and the text we read cites no evidence for the page's claim. We haven't tested the product and make no weight claim. For questions about weight, a GP, pharmacist or dietitian is the right person to ask."
   - q: "Is Elavate collagen suitable if you have a fish allergy?"
-    a: "The brand's own page says its major allergens are fish, plus soy in the vanilla flavour, and that the product is not vegan. The marine collagen in the blend is fish-derived. Whether a fish allergy rules it out is a question for an allergist, not a label; our fish-allergy guide explains what the research does and doesn't show."
+    a: "The brand's website says Elavate contains fish, beef and chicken collagen and is not suitable for people with allergies to fish, beef or chicken products. The vanilla flavour also contains soy. If you have an allergy, speak to your GP or allergist and check the pack."
 ---
 
-Elavate is a multi-collagen powder that the brand says is made in York, sold through its own website. This guide sets out what the brand's own label and product page say, works out the price per serving, and flags what the page doesn't tell you. **We haven't tested this product.** Everything below comes from the brand's label and listing as read on 26 October 2026, plus our own arithmetic. Nothing here is a verdict on whether it works, and we have no first-hand experience of how it tastes or mixes.
+Elavate is a multi-collagen powder that the brand says is made in York, sold through its own website. This guide sets out what the brand's own label and product page say, works out the price per serving, and flags what the page doesn't tell you. **We haven't tested this product.** Everything below comes from the brand's label and website as read on 24 December 2026, plus our own arithmetic. Nothing here is a verdict on whether it works, and we have no first-hand experience of how it tastes or mixes.
 
-**Price per serving, in short:** at a full 12g serving and 20 servings a bag, Elavate works out at £2.45 a serving on a one-off £49 bag, £1.95 on a £39 subscription bag, and £1.13 or £0.98 on the six- and nine-bag bundles. If a bag stretches to 40 servings, those figures halve. These are the brand's prices as shown on 26 October 2026; the [full price table](#what-it-costs) is below.
+**Price per serving, in short:** at a full 12g serving and 20 servings a bag, Elavate works out at £2.45 a serving on a one-off £49 bag and £1.95 on a £39 subscription bag. Six- and nine-bag subscriptions bring that down to £1.13 and £0.98. If a bag stretches to 40 servings, those figures halve. The [full price table](#how-much-does-elavate-elevate-collagen-cost-price-per-bag-per-serving-and-per-month) is below.
 
-A note on the name: the brand spells it "Elavate". Many people search for "Elevate", and on Holland & Barrett's site that spelling returns unrelated products.
+A note on the name: the brand spells it "Elavate". Many people search for "Elevate", and it's the same product we're describing here.
 
-## What the label says
+## Elavate at a glance
 
-The nutrition panel is an image on the product page, for the chocolate flavour. We haven't seen a panel for the unflavoured or vanilla versions, so the figures below are for chocolate only.
+<div class="claim-box">
+<ul>
+<li><strong>What it is:</strong> a multi-collagen powder with added vitamins, in chocolate, vanilla and unflavoured</li>
+<li><strong>Where it's made:</strong> York, according to the brand</li>
+<li><strong>Serving:</strong> 2 teaspoons (12g) on the label; the brand says one scoop, once a day</li>
+<li><strong>Collagen per serving:</strong> 8,090mg, about 98% of it bovine</li>
+<li><strong>Price per bag:</strong> £49 one-off, £39 on subscription (24 December 2026)</li>
+<li><strong>Vegan or vegetarian:</strong> neither, according to the brand</li>
+<li><strong>Where to buy:</strong> the brand's own website, elavate.com</li>
+</ul>
+</div>
+
+## What is Elavate (Elevate) collagen?
+
+Elavate is a powder you mix into a drink or food. It combines collagen from three animal sources (cattle, fish and chicken) with vitamin C, hyaluronic acid, biotin and a few other added ingredients. The brand calls it the "Multi-Collagen Superblend", says it is made in York, and sells it through its own website in chocolate, vanilla and unflavoured versions.
+
+The company behind it is EV Superfood Developments Ltd, trading as Elavate. Its Instagram account is called "elavatesuperfoods", so you may also see the name written as Elavate Superfoods.
+
+## How much does Elavate (Elevate) collagen cost? Price per bag, per serving and per month
+
+Elavate costs £49.00 a bag as a one-off purchase or £39.00 a bag on subscription, as shown on the brand's website on 24 December 2026. Both prices are the same as when we first checked on 26 October 2026. Buying several bags at once lowers the price per bag.
+
+Because the brand gives servings per bag as a range, the price per serving is a range too. We've taken 20 servings as the full-dose figure, since the page ties a "full serving" to over 8g of collagen, and 40 as the stretched figure.
+
+| Bag price | Per serving at 20 a bag | Per serving at 40 a bag | Per 1,000mg of collagen, full serving at 20 a bag |
+|---|---|---|---|
+| £49.00 (one bag, one-off) | £2.45 | £1.23 | £0.30 |
+| £39.00 (one bag, subscription) | £1.95 | £0.98 | £0.24 |
+| £26.50 (six bags, one-off, each) | £1.33 | £0.66 | £0.16 |
+| £22.50 (six bags, subscription, each) | £1.13 | £0.56 | £0.14 |
+| £22.50 (nine bags, one-off, each) | £1.13 | £0.56 | £0.14 |
+| £19.50 (nine bags, subscription, each) | £0.98 | £0.49 | £0.12 |
+
+**A correction:** earlier versions of this page gave £22.50 and £19.50 as the six- and nine-bag prices without saying that they are subscription prices. Bought as a one-off, the same bundles are £26.50 and £22.50 a bag. You pay for the whole bundle up front: £135 for six or £175.50 for nine on subscription, £159 or £202.50 as a one-off.
+
+### Price per month
+
+This is our own arithmetic, for one full 12g serving a day over 30 days at 20 servings a bag. That uses one and a half bags.
+
+| How you buy | Cost for 30 days |
+|---|---|
+| One bag, one-off (£49.00) | £73.50 |
+| One bag, subscription (£39.00) | £58.50 |
+| Six bags, subscription (£22.50 each) | £33.75 |
+| Nine bags, subscription (£19.50 each) | £29.25 |
+
+The one-bag subscription sends one £39 bag every 4 weeks. At 20 full servings a bag, that is 20 days of full servings, not 28. To make one bag last the 4 weeks you'd need to use less than the 12g label serving each day.
+
+### How that compares
+
+Using the figures in our own [UK collagen price index](/collagen-price-index) (checked September 2026), the cost per 1,000mg of collagen runs from about £0.30 for an 8,000mg powder sachet and £0.34 for a 5,000mg liquid sachet to £0.46 and £0.64 for two jelly sticks we track. By that measure the full-price Elavate bag sits in the same range as the sachets, and the multi-bag prices come in lower. That compares labelled collagen only, and says nothing about quality or results.
+
+The brand's own graphics give a price of £0.97 a day. That is close to its lowest price, the nine-bag subscription, at 20 servings a bag (£19.50 divided by 20 is just under £0.98). At the one-bag prices, a full serving costs about two to two and a half times that.
+
+## Elavate (Elevate) collagen dose: how many teaspoons per day?
+
+The label serving is 2 teaspoons (12g), which gives 8,090mg of collagen and 7.9g of protein. The brand's website says to take one scoop, once a day, and suggests the morning. The pages we read don't say how much the scoop holds, whether one comes with the bag, or whether it equals the 2 teaspoon serving. If your pack says something different, go by the pack.
+
+The brand says a bag holds "20 to 40 servings depending on how you use it". At one full serving a day, that is about 20 days a bag at the lower end. The brand mentions that some customers add 5g to a drink instead, which is well under half the label serving.
+
+For how 8,090mg compares with the amounts used in research, see our guide to [how much collagen per day](/guides/how-much-collagen-per-day/).
+
+## Elavate (Elevate) collagen ingredients list, vitamins and calories
+
+A 12g serving of the chocolate flavour has 39 calories, 7.9g of protein and 8,090mg of collagen. The nutrition panel is an image on the product page, for the chocolate flavour. We haven't seen a panel for the unflavoured or vanilla versions, so the amounts below are for chocolate only.
 
 | Per serving (2 teaspoons, 12g) | Amount on the label |
 |---|---|
@@ -44,30 +129,44 @@ The nutrition panel is an image on the product page, for the chocolate flavour. 
 | Protein | 7.9g |
 | Calories | 39 |
 
-Two things stand out from the label's own numbers. First, the product is described as a marine and bovine blend, but 7,900mg of the 8,090mg, about 98%, is bovine. Marine collagen is 150mg, about 2%, and chicken is 40mg. Second, the biotin dose is 100 times the reference value the label itself uses. We're not making a safety judgement about that, but anyone taking other supplements should check the combined total, and a pharmacist can help with that.
+**Vitamins and minerals per serving:** vitamin C 300mg, biotin 5mg, vitamin B12 4µg, vitamin D3 5µg, vitamin K2 37.35µg, zinc 2mg.
 
-The label gives a collagen total, not a collagen type. The page doesn't say whether the collagen is Type I, II or III.
+### Full ingredients by flavour
+
+All three flavours share the same base, according to the ingredients list on the brand's website: hydrolysed bovine collagen peptides, hydrolysed **fish** collagen peptides, Type II chicken sternum collagen peptides, liposomal vitamin C (ascorbic acid with sunflower lecithin as an emulsifier), pink Himalayan salt, zinc bisglycinate, D-biotin, vitamin D3 (cholecalciferol), vitamin K2 (menaquinone-7), vitamin B12 (methylcobalamin), hyaluronic acid (sodium hyaluronate), *Lactobacillus acidophilus* and *Bifidobacterium animalis*.
+
+What each flavour adds:
+
+- **Chocolate:** cocoa powder, natural flavouring, and the sweeteners steviol glycosides (from stevia) and sucralose.
+- **Vanilla:** flavouring, xanthan gum (a thickener), and the same two sweeteners. The brand says this flavour contains soy.
+- **Unflavoured:** nothing extra. No sweeteners are listed.
+
+### What stands out
+
+Two things stand out from the label's own numbers. First, the product is sold as a multi-collagen blend, but 7,900mg of the 8,090mg, about 98%, is bovine. Marine collagen is 150mg, about 2%, and chicken is 40mg. Second, the biotin dose is 100 times the reference value the label itself uses. We're not making a safety judgement about that, but anyone taking other supplements should check the combined total, and a pharmacist can help with that.
+
+The nutrition panel gives a collagen total, not amounts by collagen type. The ingredients list describes the chicken collagen as Type II, and the brand's homepage calls bovine collagen a source of Types I and III.
+
+## Is Elavate (Elevate) collagen vegan or vegetarian?
+
+No, it is neither. The brand's product page says Elavate is not vegan friendly, and the FAQ on its homepage says it is not suitable for vegetarians because it contains marine, chicken and bovine collagen. That applies to all three flavours, since they share the same collagen blend. If you're looking for something without animal collagen, our guide to [vegan "collagen" jelly sticks](/guides/vegan-and-plant-based-collagen-jelly-sticks/) explains what those products contain instead.
+
+## Where to buy Elavate (Elevate) collagen in the UK
+
+Elavate is sold through the brand's own website, elavate.com. You can buy it there in two ways:
+
+- **One-off purchase:** £49 for one bag, with no repeat order.
+- **Subscription:** £39 for one bag, sent and charged every 4 weeks until you change or cancel it. The brand says there is no minimum term and that you can skip or cancel at any time. Six-bag plans repeat every 6 months and nine-bag plans every 9 months.
+
+The subscription option was already selected when we opened the product page, so check which one is ticked before you pay.
+
+The brand pages we read name no shops or other retailers. We searched Holland & Barrett's website for "elavate" on 24 December 2026 and it found nothing, the same result as on 26 October 2026. Stockists change, so check with the retailer directly.
 
 ## What the page doesn't tell you
 
-- **How many servings are in a bag, or what a bag weighs.** The page says a bag holds "20 to 40 servings depending on how you use it". It doesn't give a pack weight. The serving size on the label is 12g.
-- **Which flavour the other label figures apply to.** We only saw the chocolate panel.
+- **Exactly how many servings are in a bag, or what a bag weighs.** The page says a bag holds "20 to 40 servings depending on how you use it". We found no pack weight in the text. The serving size on the label is 12g.
+- **The nutrition figures for the other flavours.** We only saw the chocolate panel.
 - **How "clinically effective" was decided.** The page says its ingredients are dosed at clinically effective levels. It cites a 12 week study, but the text we read gives no design, size, comparison group or funding for it, and doesn't link the dose to a named trial.
-
-## What it costs
-
-The page shows £49.00 per bag for a one-off purchase and £39.00 for a subscription, with lower per-bag prices on multi-bag bundles (£22.50 each for six, £19.50 each for nine). Because the servings per bag are a range, the price per serving is too. We've taken 20 servings as the full-dose figure, since the page ties a "full serving" to over 8g, and 40 as the stretched figure.
-
-| Bag price | Per serving at 20 a bag | Per serving at 40 a bag | Per 1,000mg of collagen, full serving at 20 a bag |
-|---|---|---|---|
-| £49.00 (one-off) | £2.45 | £1.23 | £0.30 |
-| £39.00 (subscription) | £1.95 | £0.98 | £0.24 |
-| £22.50 (six bags, each) | £1.13 | £0.56 | £0.14 |
-| £19.50 (nine bags, each) | £0.98 | £0.49 | £0.12 |
-
-For comparison, using the figures in our own [UK collagen price index](/collagen-price-index) (checked September 2026), the cost per 1,000mg of collagen runs from about £0.30 for an 8,000mg powder sachet and £0.34 for a 5,000mg liquid sachet to £0.46 and £0.64 for two jelly sticks we track. By that measure the full-price Elavate bag sits in the same range as the sachets, and the multi-bag prices come in lower. That compares labelled collagen only, and says nothing about quality or results.
-
-The brand's own comparison graphic gives a price of £0.97 a day, "based on 90 bag supply". We couldn't reproduce that from the page's prices without knowing the bag size, but it is close to the £39 subscription bag divided by 40 servings, the favourable end of the range.
 
 ## What the brand claims
 
@@ -77,7 +176,7 @@ None of these is an authorised UK/EU health claim for collagen. The one authoris
 
 ## Who should check the label
 
-- **Fish allergy.** The brand's page says the product contains fish, from the marine collagen in the blend, and soy in the vanilla flavour. It also says the product is not vegan. Our guide to [collagen and fish allergy](/guides/collagen-jelly-stick-side-effects-fish-allergies) covers what the research does and doesn't show. We can't say whether a given person with a fish allergy can take a product with 150mg of marine collagen in it.
+- **Fish, beef, chicken or soy allergy.** The brand's website says the product contains fish, beef and chicken collagen and is not suitable for people with allergies to those. The vanilla flavour also contains soy. Our guide to [collagen and fish allergy](/guides/collagen-jelly-stick-side-effects-fish-allergies) covers what the research does and doesn't show.
 - **Anyone taking medication, or who is pregnant or breastfeeding.** The brand's own page recommends speaking to a doctor first. That is sensible for any supplement.
 - **Anyone who wants to understand dose.** Our guide on [taking too much collagen](/guides/can-you-take-too-much-collagen) covers the safety record.
 
@@ -85,8 +184,12 @@ None of these is an authorised UK/EU health claim for collagen. The one authoris
 
 We can't tell from a label, and we haven't tested it. What we can offer is context. Most of the trials we cover used between 2.5g and 15g of collagen peptides a day, and 8.09g falls inside that range. That tells you the dose isn't a token amount. It doesn't tell you this product performs as those trials did. For what the research does and doesn't show, see [do collagen jelly sticks work?](/guides/do-collagen-jelly-sticks-actually-work), which applies to collagen peptides generally rather than to any one product.
 
+## How Elavate compares
+
+We've put Elavate's label and price side by side with two other powders: [Elavate vs Nutrition Geeks](/guides/elavate-vs-nutrition-geeks-collagen/), a single-ingredient bovine powder, and [Elavate vs Ancient + Brave](/guides/elavate-vs-ancient-and-brave-collagen/), another mainly bovine option.
+
 ## What we couldn't check
 
-We haven't tried the product, so we can't say anything about taste, mixing, or whether the results people describe are real. We haven't read forum threads or summarised customer reviews. The star ratings shown on the brand's own page are the brand's display, and we haven't verified them.
+We haven't tried the product, so we can't say anything about taste, mixing, or whether the results people describe are real. We haven't read forum threads or summarised customer reviews. The star ratings shown on the brand's own page are the brand's display, and we haven't verified them. We couldn't confirm who sells the Elavate listings that appear on Amazon UK, so we haven't counted Amazon as a stockist.
 
-Sources: [Elavate product page and label](https://elavate.com/products/collagen), read 26 October 2026; [Holland & Barrett site search for "elavate"](https://www.hollandandbarrett.com/search/?query=elavate&forceSearch=true), 26 October 2026; Daily Jelly [UK collagen price index](/collagen-price-index).
+Sources: [Elavate product page and label](https://elavate.com/products/collagen) and [Elavate homepage FAQ](https://elavate.com/), read 24 December 2026; [Holland & Barrett site search for "elavate"](https://www.hollandandbarrett.com/search/?query=elavate&forceSearch=true), 24 December 2026; Daily Jelly [UK collagen price index](/collagen-price-index).

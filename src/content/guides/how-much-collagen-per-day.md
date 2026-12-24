@@ -50,6 +50,8 @@ YIXO is excluded from this table — it's a [vegan collagen-support blend](/guid
 
 A few things jump out. BB LAB's 1,000mg per stick is below the lowest dose used in any major published trial (2,500mg). NOW Foods' 2,500mg matches the VERISOL trials exactly — which makes sense, since it actually uses VERISOL as its collagen source. Cloo9's 5,000mg matches the runners' knee trial dose, the only product on this list where a single stick delivers the full studied amount for a joint-related outcome. Two products don't state a dose at all, which is itself worth knowing before you assume they're comparable.
 
+For a powder worked through the same way, see [how much collagen is in Elavate per serving](/guides/elavate-collagen-label-dose-price/).
+
 ## Why the milligram number isn't the whole story
 
 This is where the dose comparison gets less straightforward than "bigger number, better product."

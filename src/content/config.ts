@@ -4,6 +4,9 @@ const guides = defineCollection({
   type: 'content',
   schema: z.object({
     title: z.string(),
+    // Search-result <title>, when it needs to differ from the on-page H1.
+    // Falls back to title.
+    metaTitle: z.string().optional(),
     excerpt: z.string(),
     // Search-result description, when it needs to differ from the excerpt.
     // The excerpt also renders as the visible card blurb on every listing
