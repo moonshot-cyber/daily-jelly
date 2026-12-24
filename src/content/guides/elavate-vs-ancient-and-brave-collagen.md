@@ -4,11 +4,12 @@ excerpt: "Two mainly bovine collagen powders at very different price points. One
 metaDescription: "Elavate vs Ancient + Brave True Collagen: label side by side, price per serving and per 1,000mg of collagen, and what each brand's study does and doesn't show. Neither tested."
 readTime: "7 min"
 publishDate: "2026-12-14"
+dateModified: "2026-12-24"
 cluster: comparisons
 draft: false
 faqs:
   - q: "Is Elavate or Ancient + Brave collagen better?"
-    a: "We haven't tested either, so we can't say which works better. What the labels show is two different products. Elavate is a blend: 8,090mg of collagen (about 98% bovine) plus vitamin C, hyaluronic acid, biotin, probiotics and a few vitamins and minerals. Ancient + Brave True Collagen is bovine collagen peptides and nothing else. Per 1,000mg of collagen, True Collagen costs about £0.13–£0.16 and Elavate about £0.12–£0.30, depending on the price option and how many servings a bag gives."
+    a: "We haven't tested either, so we can't say which works better. What the labels show is two different products. Elavate is a blend: 8,090mg of collagen (about 98% bovine) plus vitamin C, hyaluronic acid, biotin, probiotics and a few vitamins and minerals. Ancient + Brave True Collagen is bovine collagen peptides and nothing else. Per 1,000mg of collagen, True Collagen costs about £0.13–£0.16 and a single bag of Elavate about £0.12–£0.30, depending on the price option and how many servings a bag gives."
   - q: "Which has more collagen per serving, Elavate or Ancient + Brave?"
     a: "It depends on how much powder you use. Elavate's label gives 8,090mg of collagen per serving. Ancient + Brave gives a range of 5g to 10g of powder, all of it collagen, and says its own scoop holds about 8g, which is close to Elavate's figure. Both sit inside the 2.5g to 15g range used in the clinical trials we cover."
   - q: "Are Elavate and Ancient + Brave both bovine collagen?"
@@ -17,11 +18,11 @@ faqs:
     a: "Not that we could find, as of 11 December 2026. Elavate's page reports what women said in a 12-week study but gives no design or size. Ancient + Brave reports instrument-measured skin results from its own BECOME trial, which the brand says has been submitted for peer review, and the brand's pages and the trial's registry record describe its design differently. Both are company-reported results."
 ---
 
-Elavate and Ancient + Brave are both UK brands selling collagen powder made mostly from bovine collagen, and people search for the two together. They are built quite differently. Elavate is a multi-ingredient blend with added vitamins and probiotics; Ancient + Brave True Collagen is a single ingredient. This guide sets the two labels side by side and works out the price per serving and per gram of collagen. **We haven't tested either product.** Everything below comes from each brand's own product page, read on 10 and 11 December 2026, one retailer listing, and our own arithmetic.
+Elavate and Ancient + Brave are both UK brands selling collagen powder made mostly from bovine collagen, and people search for the two together. They are built quite differently. Elavate is a multi-ingredient blend with added vitamins and probiotics; Ancient + Brave True Collagen is a single ingredient. This guide sets the two labels side by side and works out the price per serving and per gram of collagen. **We haven't tested either product.** Everything below comes from each brand's own product page, one retailer listing (Elavate read on 24 December 2026, the rest on 10 and 11 December), and our own arithmetic.
 
 It isn't a verdict on which works better. A label comparison tells you what you're paying for. It can't tell you what you'll notice.
 
-**In short:** per 1,000mg of collagen, True Collagen costs about £0.13 to £0.16 at the brand's own prices. Elavate costs about £0.12 to £0.30, a range set by the price option and by whether a bag gives 20 or 40 servings, which the brand doesn't pin down. For a roughly equal amount of collagen (Elavate's full serving against one 8g Ancient + Brave scoop), Elavate costs more per day unless its bag stretches to 40 servings. What the extra money buys in Elavate is the added ingredients, not more collagen.
+**In short:** per 1,000mg of collagen, True Collagen costs about £0.13 to £0.16 at the brand's own prices. A single bag of Elavate costs about £0.12 to £0.30, a range set by the price option and by whether a bag gives 20 or 40 servings, which the brand doesn't pin down. For a roughly equal amount of collagen (Elavate's full serving against one 8g Ancient + Brave scoop), Elavate costs more per day at its single-bag prices unless the bag stretches to 40 servings. Its six- and nine-bag bundles bring the price down. What the extra money buys in Elavate is the added ingredients, not more collagen.
 
 ## What each label says
 
@@ -32,7 +33,7 @@ The figures measure slightly different things, so the table says what each one i
 | **Serving** | 12g (2 teaspoons) | 5g to 10g; the brand's scoop is about 8g |
 | **Collagen per serving** | 8,090mg blend | 5,000mg to 10,000mg (the powder is all collagen) |
 | **Collagen source** | 7,900mg bovine, 150mg marine, 40mg chicken (about 98% bovine) | 100% bovine, grass-fed EU cattle |
-| **Collagen type stated?** | No | Type I |
+| **Collagen type stated?** | Partly: Type II for the chicken part, in the ingredients list. None given on the nutrition panel | Type I |
 | **Vitamin C** | 300mg (liposomal) | None |
 | **Hyaluronic acid** | 120mg | None |
 | **Biotin** | 5mg (5,000µg) | None |
@@ -41,15 +42,15 @@ The figures measure slightly different things, so the table says what each one i
 | **Protein** | 7.9g | 4.5g per 5g (about 7.2g per 8g scoop) |
 | **Calories** | 39 kcal | 18 kcal per 5g (about 29 kcal per 8g scoop) |
 | **Servings per pack** | "20 to 40 servings depending on how you use it"; bag weight not stated | "Approx 40" at 5g; Ocado and Myprotein list the jar as 200g |
-| **Allergens** | The brand lists fish (from the marine collagen) and soy in the vanilla flavour | No allergen statement on the page |
-| **Vegetarian or vegan?** | Not vegan, per the brand | "Not suitable for vegans or vegetarians", per the brand |
+| **Allergens** | The brand lists fish, beef and chicken, and soy in the vanilla flavour | No allergen statement on the page |
+| **Vegetarian or vegan?** | Neither, per the brand | "Not suitable for vegans or vegetarians", per the brand |
 | **Published trial?** | No | No (results "submitted to peer review", per the brand) |
 
 The about-7.2g and about-29 kcal figures for an 8g scoop are our arithmetic from the per-5g panel. Elavate's 8,090mg is the weight of its collagen blend; it lists protein separately as 7.9g. Ancient + Brave's panel gives 89.5g of protein per 100g of powder.
 
 ## What each one costs
 
-Prices are from each brand's own page. Elavate: £49.00 a bag one-off and £39.00 on subscription (read 11 December). Ancient + Brave: £32.00 a jar one-off and £25.60 on subscription (stored copy of the page, dated 10 December). Ancient + Brave's page now says the subscription discount is "20% off first three orders, 10% off thereafter", which makes later deliveries £28.80. Ocado lists the 200g jar at £29.00.
+Prices are from each brand's own page. Elavate: £49.00 a bag one-off and £39.00 on subscription (read 24 December). Ancient + Brave: £32.00 a jar one-off and £25.60 on subscription (stored copy of the page, dated 10 December). Ancient + Brave's page now says the subscription discount is "20% off first three orders, 10% off thereafter", which makes later deliveries £28.80. Ocado lists the 200g jar at £29.00.
 
 Because Elavate's servings per bag are a range, its figures are too. We've counted the whole labelled collagen amount in both, so these per-1,000mg figures are slightly lower for True Collagen than the protein-based figures in our [Ancient + Brave review](/guides/ancient-and-brave-true-collagen-review/).
 
@@ -62,9 +63,9 @@ Because Elavate's servings per bag are a range, its figures are too. We've count
 | Ancient + Brave, subscription, later orders | £28.80 | £0.72 (5g), £1.15 (8g), £1.44 (10g) | £0.14 |
 | Ancient + Brave at Ocado (200g) | £29.00 | £0.73 (5g), £1.16 (8g), £1.45 (10g) | £0.15 |
 
-Elavate's page also shows multi-bag prices. Its subscription FAQ lists three bags for £79.50, six for £135 and nine for £175.50 (£26.50, £22.50 and £19.50 a bag), and at £19.50 a bag Elavate drops to about £0.12 per 1,000mg even at 20 servings a bag. But the bundle rows elsewhere on the same page give different totals and don't say which are one-off and which are subscription, so we've kept them out of the table. Check the basket before you buy.
+Elavate's page also has multi-bag prices, which change when you switch between "Subscribe and Save" and "One-time purchase". On 24 December 2026, six bags were £26.50 each as a one-off (£159) or £22.50 each on subscription (£135 every 6 months). Nine bags were £22.50 each as a one-off (£202.50) or £19.50 each on subscription (£175.50 every 9 months). At the lowest of those, £19.50 a bag, a full serving costs about £0.98 at 20 servings a bag, or about £0.12 per 1,000mg. That means paying for all nine bags up front.
 
-The closest like-for-like daily comparison is Elavate's full serving (8,090mg) against one 8g scoop of True Collagen (8,000mg): £1.28 a day for True Collagen at the one-off price, against £2.45 for Elavate at 20 servings a bag or £1.23 at 40. Elavate's page puts its own cost at "£0.97" a serving; that roughly matches its £39 subscription bag spread over 40 servings, the favourable end of its range.
+At single-pack prices, the closest like-for-like daily comparison is Elavate's full serving (8,090mg) against one 8g scoop of True Collagen (8,000mg): £1.28 a day for True Collagen at the one-off price, against £2.45 for a one-off bag of Elavate at 20 servings a bag or £1.23 at 40. Elavate's page puts its own cost at "£0.97" a serving. That is close to its nine-bag subscription price at 20 servings a bag (£19.50 divided by 20 is just under £0.98), not the price of a single bag.
 
 For a wider view, our [UK collagen price index](/collagen-price-index/) has cost per 1,000mg across formats. The cheapest powder we've checked, [Nutrition Geeks](/guides/nutrition-geeks-collagen-dose-price-label/), is about £0.04; the jelly sticks in the index run from £0.46 to £1.71 (checked September 2026).
 
@@ -104,6 +105,6 @@ If cost per gram of collagen is all that matters, neither is the cheapest; our [
 
 ## What we couldn't check
 
-We haven't tried either product, so we can't comment on taste, mixing or results. We didn't verify Elavate's bundle prices, Elavate's nutrition panels for flavours other than chocolate, Ancient + Brave's three-jar price, or the clinicaltrials.gov record directly. We haven't summarised customer reviews; star ratings on each brand's page are the brand's display.
+We haven't tried either product, so we can't comment on taste, mixing or results. We didn't verify Elavate's nutrition panels for flavours other than chocolate, Ancient + Brave's three-jar price, or the clinicaltrials.gov record directly. We haven't summarised customer reviews; star ratings on each brand's page are the brand's display.
 
-Sources: [Elavate product page](https://elavate.com/products/collagen), read 11 December 2026; [Ancient + Brave True Collagen product page](https://ancientandbrave.earth/products/true-collagen-powder), stored copy dated 10 December 2026; [Ocado Ancient + Brave True Collagen 200g listing](https://ocado.com/products/ancient-brave-true-collagen-449098011), read 11 December 2026; registry record NCT06603194 via [Medpath](https://trial.medpath.com/clinical-trial/bef565f60a9e26a3/become-study-bovine-marine-collagen-efficacy), read 11 December 2026; Health Canada, [Biotin and the risk of false lab test results](https://www.canada.ca/en/health-canada/services/drugs-health-products/medical-devices/biotin-risk-false-lab-test-results.html). Daily Jelly [Elavate label guide](/guides/elavate-collagen-label-dose-price/), [Ancient + Brave review](/guides/ancient-and-brave-true-collagen-review/) and [UK collagen price index](/collagen-price-index/).
+Sources: [Elavate product page](https://elavate.com/products/collagen) and [homepage FAQ](https://elavate.com/), read 24 December 2026; [Ancient + Brave True Collagen product page](https://ancientandbrave.earth/products/true-collagen-powder), stored copy dated 10 December 2026; [Ocado Ancient + Brave True Collagen 200g listing](https://ocado.com/products/ancient-brave-true-collagen-449098011), read 11 December 2026; registry record NCT06603194 via [Medpath](https://trial.medpath.com/clinical-trial/bef565f60a9e26a3/become-study-bovine-marine-collagen-efficacy), read 11 December 2026; Health Canada, [Biotin and the risk of false lab test results](https://www.canada.ca/en/health-canada/services/drugs-health-products/medical-devices/biotin-risk-false-lab-test-results.html). Daily Jelly [Elavate label guide](/guides/elavate-collagen-label-dose-price/), [Ancient + Brave review](/guides/ancient-and-brave-true-collagen-review/) and [UK collagen price index](/collagen-price-index/).

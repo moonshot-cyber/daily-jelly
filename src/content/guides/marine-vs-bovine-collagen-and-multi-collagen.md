@@ -4,6 +4,7 @@ excerpt: "The source on a collagen label changes the allergens, which diets it s
 metaDescription: "Marine vs bovine collagen: what the source changes (allergens, diet, price per 1,000mg), what the trials show by source, and what UK 'multi-collagen' and '5 types' labels contain."
 readTime: "7 min"
 publishDate: "2026-12-15"
+dateModified: "2026-12-24"
 cluster: types-and-ingredients
 draft: false
 faqs:
@@ -35,22 +36,22 @@ Marine collagen comes from fish; bovine collagen comes from cattle. In practice,
 
 ## What "multi-collagen" labels actually contain
 
-We read three multi-collagen products sold in the UK. Each names several sources and several types. Only two say how much of each source is in a serving.
+We read three multi-collagen products sold in the UK. Each names several sources, and two claim five collagen types. Only two say how much of each source is in a serving.
 
 | Product | Serving | Collagen per serving | Sources, with amounts where given | Types claimed | Non-bovine share |
 |---|---|---|---|---|---|
 | **So Body Co Peptigen+ Multi Collagen** (sold at Holland & Barrett) | 10g | 10,000mg (the parts listed add up to 10,015mg) | Bovine 8,750mg (87.5%); fish 1,000mg (10%); cartilage Type II 125mg (animal not named); eggshell 100mg (1%); undenatured Type II chicken 40mg (0.4%) | I, II, III, V, X, plus undenatured Type II | About 12.5%, counting the cartilage as non-bovine |
-| **Elavate Collagen** | 12g | 8,090mg | Bovine 7,900mg; marine 150mg; chicken 40mg | Not stated | About 2.3% |
+| **Elavate Collagen** | 12g | 8,090mg | Bovine 7,900mg; marine 150mg; chicken 40mg | II, for the chicken part only | About 2.3% |
 | **Planet Paleo Multi Collagen** 225g | 9g | 8,600mg collagen peptides | Grass-fed bovine, fish cartilage, eggshell membrane; **no amounts** | I, II, III, V, X; no type matched to a source | Not stated |
 
-Sources: So Body Co's ingredients page on its customer support site (stored copy dated 5 December 2026); Elavate's product label, read 11 December 2026 (see our guide to [Elavate multi-collagen ingredients](/guides/elavate-collagen-label-dose-price/)); Planet Paleo's listing at Healf, read 14 December 2026. The percentages in the last column are our arithmetic.
+Sources: So Body Co's ingredients page on its customer support site (stored copy dated 5 December 2026); Elavate's product label and ingredients list, read 24 December 2026 (see our guide to [Elavate multi-collagen ingredients](/guides/elavate-collagen-label-dose-price/)); Planet Paleo's listing at Healf, read 14 December 2026. The percentages in the last column are our arithmetic.
 
 What the table shows:
 
 - **Where amounts are given, multi-collagen is mostly bovine collagen.** The "other" sources make up roughly 2% to 13% of the serving. A "5 types" label tells you which types are present, not how much of each.
 - **Planet Paleo gives no amounts**, so you can't tell from the label how much of the 8.6g comes from fish or eggshell. That's a gap in the label, not evidence of anything wrong with the product.
 - **One detail in So Body Co's label is worth knowing.** Its 40mg of undenatured Type II chicken collagen is the same amount used in the UC-II knee trials covered in our [joints vs skin guide](/guides/collagen-for-joints-vs-collagen-for-skin/). That's an undenatured joint ingredient, a different category from the gram-dose peptides that make up the rest of the scoop. We haven't seen a trial of the blend itself.
-- **Every one of these adds allergens.** So Body Co lists fish, egg and chicken. Planet Paleo's ingredients include fish and egg. Elavate lists fish (and soy in its vanilla flavour). If you avoid fish, a "multi-collagen" is likely to contain some.
+- **Every one of these adds allergens.** So Body Co lists fish, egg and chicken. Planet Paleo's ingredients include fish and egg. Elavate lists fish and chicken (and soy in its vanilla flavour). If you avoid fish, a "multi-collagen" is likely to contain some.
 
 Types V and X are two of the 28 members of the collagen family (Ricard-Blum, 2011). We haven't found a trial showing that adding small amounts of them to a bovine collagen powder changes any outcome, and none of these three pages cites one.
 
