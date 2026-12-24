@@ -53,7 +53,7 @@ Totals: three gram-dose products state Type I or Types I and III, one states Typ
 
 The three Korean jelly sticks without a stated type all list fish collagen. Going by the published reviews above, fish skin and scale collagen is Type I, so Type I is the reasonable assumption. It's still an assumption, made from the source, not from the label. We haven't tested any of these products in a lab, and none of the listings tells us which part of the fish was used.
 
-Elavate is a less tidy case. Its label splits the blend by animal (bovine, marine, chicken) but not by type, and doesn't say which tissue the chicken collagen comes from. At 40mg of an 8,090mg serving, the chicken part is under 1% of the total either way.
+Elavate is a less tidy case. Its label splits the blend by animal (bovine, marine, chicken) but not by type, and doesn't say which tissue the chicken collagen comes from. At 40mg of an 8,090mg serving, the chicken part is under 1% of the total either way. Our guide has the full [Elavate collagen ingredients and label](/guides/elavate-collagen-label-dose-price/).
 
 ## When the type actually matters
 

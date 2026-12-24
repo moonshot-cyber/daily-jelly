@@ -61,7 +61,7 @@ const jsonLd = [articleSchema, breadcrumbSchema, ...(faqSchema ? [faqSchema] : [
 ---
 
 <Base
-  title={guide.data.title}
+  title={guide.data.metaTitle ?? guide.data.title}
   description={guide.data.metaDescription ?? guide.data.excerpt}
   activeNav="guides"
   image={guide.data.image}

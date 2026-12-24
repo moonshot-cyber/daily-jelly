@@ -68,7 +68,7 @@ The NHS recommends 40mg per day for adults — enough to prevent deficiency and 
 
 Most UK adults comfortably exceed 40mg through food. The NHS advises that taking more than 1,000mg per day may cause stomach pain, diarrhoea, and flatulence — vitamin C is water-soluble, so excess is excreted rather than stored, but high doses can still cause digestive discomfort.
 
-The vitamin C doses in collagen supplements vary. Some jelly sticks include it as a minor addition; the Elavate powder reviewed on this site lists 300mg of liposomal vitamin C per serving. Whether 40mg from your breakfast or 300mg from a supplement makes any difference to collagen synthesis in a person who isn't deficient is, again, an untested question. The mechanism has a floor (below which collagen synthesis fails), not a proven ceiling where more vitamin C produces more collagen.
+The vitamin C doses in collagen supplements vary. Some jelly sticks include it as a minor addition; our label guide covers [Elavate collagen and its 300mg of vitamin C](/guides/elavate-collagen-label-dose-price/) per serving, in liposomal form. Whether 40mg from your breakfast or 300mg from a supplement makes any difference to collagen synthesis in a person who isn't deficient is, again, an untested question. The mechanism has a floor (below which collagen synthesis fails), not a proven ceiling where more vitamin C produces more collagen.
 
 ## The practical takeaway
 

@@ -43,7 +43,7 @@ We read three multi-collagen products sold in the UK. Each names several sources
 | **Elavate Collagen** | 12g | 8,090mg | Bovine 7,900mg; marine 150mg; chicken 40mg | Not stated | About 2.3% |
 | **Planet Paleo Multi Collagen** 225g | 9g | 8,600mg collagen peptides | Grass-fed bovine, fish cartilage, eggshell membrane; **no amounts** | I, II, III, V, X; no type matched to a source | Not stated |
 
-Sources: So Body Co's ingredients page on its customer support site (stored copy dated 5 December 2026); Elavate's product label, read 11 December 2026 (see our [Elavate guide](/guides/elavate-collagen-label-dose-price/)); Planet Paleo's listing at Healf, read 14 December 2026. The percentages in the last column are our arithmetic.
+Sources: So Body Co's ingredients page on its customer support site (stored copy dated 5 December 2026); Elavate's product label, read 11 December 2026 (see our guide to [Elavate multi-collagen ingredients](/guides/elavate-collagen-label-dose-price/)); Planet Paleo's listing at Healf, read 14 December 2026. The percentages in the last column are our arithmetic.
 
 What the table shows:
 
