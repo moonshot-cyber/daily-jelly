@@ -70,7 +70,7 @@ For comparison, this is the cost per 1,000mg of collagen across the products in 
 | NOW Foods Collagen Jelly Beauty Complex | Bovine jelly stick | about £0.64 |
 | BB LAB Pomegranate Collagen S | Marine jelly stick | about £1.29 to £1.71 |
 
-On that one measure, a bulk bovine powder costs a fraction of the other formats. Those figures compare labelled collagen only. They don't account for taste, convenience, added ingredients, collagen source, or anything about results, and the formats differ in how people use them.
+On that one measure, a bulk bovine powder costs a fraction of the other formats. Those figures compare labelled collagen only. They don't account for taste, convenience, added ingredients, collagen source, or anything about results, and the formats differ in how people use them. For a multi-ingredient powder worked out the same way, see the [Elavate collagen label, dose and price](/guides/elavate-collagen-label-dose-price/).
 
 ## What the brand claims
 

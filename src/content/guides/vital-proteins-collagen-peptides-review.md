@@ -5,7 +5,7 @@ metaDescription: "Vital Proteins Collagen Peptides 284g in the UK: the label, pr
 readTime: "6 min"
 publishDate: "2026-12-21"
 cluster: comparisons
-draft: true
+draft: false
 faqs:
   - q: "How much collagen is in a serving of Vital Proteins Collagen Peptides?"
     a: "The UK label gives a 20g serving (about 4 tablespoons) containing 20g of collagen and 18g of protein. The only ingredient is bovine collagen peptides. A 284g tub holds about 14 servings. We haven't tested it; these are the label figures."

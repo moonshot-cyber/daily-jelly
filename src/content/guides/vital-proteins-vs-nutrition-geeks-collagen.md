@@ -5,7 +5,7 @@ metaDescription: "Vital Proteins Collagen Peptides vs Nutrition Geeks Collagen G
 readTime: "6 min"
 publishDate: "2026-12-24"
 cluster: comparisons
-draft: true
+draft: false
 faqs:
   - q: "Is Vital Proteins or Nutrition Geeks collagen cheaper?"
     a: "Nutrition Geeks, per gram of collagen. On 23 December 2026 one 420g pack of Nutrition Geeks Collagen Glow Up worked out at about £0.04 to £0.045 per 1,000mg of collagen protein, against about £0.12 for a 284g tub of Vital Proteins Collagen Peptides at £30.00. That's roughly two and a half to three times the price. Costco UK's members-only 680g Vital Proteins tub comes closest, at about £0.05, but it was listed as out of stock."

@@ -3,6 +3,7 @@ title: "Collagen Peptides vs Collagen Jelly Sticks: What's Actually Different?"
 excerpt: "One is an ingredient, the other is a format. Most of the confusion around collagen peptides and jelly sticks comes from comparing two things that aren't the same kind of thing."
 readTime: "5 min"
 publishDate: "2026-11-12"
+dateModified: "2026-12-24"
 cluster: types-and-ingredients
 draft: false
 faqs:
@@ -28,7 +29,7 @@ Collagen peptides — also called hydrolysed collagen or collagen hydrolysate �
 
 A jelly stick is a sealed pouch of flavoured jelly — usually fruit-based — with collagen peptides suspended in it. You tear it open and eat it like a snack. That's the format: the shape, the texture, the packaging. It's the same relationship a capsule has to the powder inside it, or a liquid sachet has to the collagen dissolved in it.
 
-The jelly itself is mostly water, fruit concentrate, sweetener, and a gelling agent. The collagen peptides are an ingredient in that jelly, not the jelly itself. When BB LAB lists "fish collagen peptides" on its ingredient panel, that's the same category of ingredient as what Nutrition Geeks puts in their [powder tub](/guides/nutrition-geeks-collagen-dose-price-label) or what Elavate puts in their [flavoured powder sachets](/guides/elavate-collagen-label-dose-price) — hydrolysed collagen, delivered differently.
+The jelly itself is mostly water, fruit concentrate, sweetener, and a gelling agent. The collagen peptides are an ingredient in that jelly, not the jelly itself. When BB LAB lists "fish collagen peptides" on its ingredient panel, that's the same category of ingredient as what Nutrition Geeks puts in their [powder tub](/guides/nutrition-geeks-collagen-dose-price-label) or what Elavate puts in their [flavoured collagen powder](/guides/elavate-collagen-label-dose-price/) — hydrolysed collagen, delivered differently.
 
 ## The dose table makes this concrete
 
