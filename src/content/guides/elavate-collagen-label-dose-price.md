@@ -12,11 +12,11 @@ faqs:
   - q: "What is in Elavate collagen, and what are the ingredients?"
     a: "Per the brand's own label for the chocolate flavour, a 12g serving (2 teaspoons) contains an 8,090mg multi-collagen blend (7,900mg bovine, 150mg marine, 40mg chicken), 300mg liposomal vitamin C, 120mg hyaluronic acid, 5mg biotin, 50 million probiotic CFUs, and small amounts of zinc and vitamins B12, D3 and K2. The ingredients list also shows cocoa powder, pink Himalayan salt, natural flavouring and two sweeteners: steviol glycosides (from stevia) and sucralose. We haven't tested it; this is the label."
   - q: "How much does Elavate collagen cost per serving?"
-    a: "It depends on the purchase option and on how many servings a bag holds, which the brand gives only as a range of 20 to 40. At 20 full servings a bag, a one-off £49 bag works out at about £2.45 a serving and a £39 subscription bag at about £1.95. At 40 servings those figures halve. Prices read on 24 December 2026."
+    a: "It depends on the purchase option and the bag weight, and the brand shows two weights for chocolate. For a 240g bag (20 servings of 12g), a one-off £49 bag works out at about £2.45 a serving and a £39 subscription bag at about £1.95. For a 220g bag (about 18 servings), those become about £2.67 and £2.13. Prices and weights read on 24 December 2026."
   - q: "How much is Elavate collagen per month?"
-    a: "For one full 12g serving a day over 30 days, at 20 servings a bag, about £58.50 at the £39 subscription price or £73.50 at the £49 one-off price. That is our own arithmetic, and it works out at one and a half bags. The brand's one-bag subscription sends one £39 bag every 4 weeks, which at 20 servings covers 20 full servings."
+    a: "For one full 12g serving a day over 30 days, at 20 servings a bag, about £58.50 at the £39 subscription price or £73.50 at the £49 one-off price. That is our own arithmetic, and it works out at one and a half 240g bags. If the bag is 220g, it is about £63.82 or £80.18. The brand's one-bag subscription sends one £39 bag every 4 weeks, which at 20 servings covers 20 full servings."
   - q: "What is the daily dose of Elavate collagen, and how many teaspoons is that?"
-    a: "The label's serving size is 2 teaspoons (12g). The brand's website says to take one scoop, once a day. It doesn't say on the pages we read whether its scoop holds the same amount as the 2 teaspoon serving, so go by the pack."
+    a: "The label's serving size is 2 teaspoons (12g). The brand's website says to take one scoop, once a day, and one of its pages describes a scoop as 12g, or about 2 teaspoons (read on 24 December 2026). If your pack says something different, go by the pack."
   - q: "How much protein is in Elavate collagen?"
     a: "The label lists 7.9g of protein per 12g serving, for the chocolate flavour."
   - q: "What vitamins are in Elavate collagen?"
@@ -43,7 +43,7 @@ faqs:
 
 Elavate is a multi-collagen powder that the brand says is made in York, sold through its own website. This guide sets out what the brand's own label and product page say, works out the price per serving, and flags what the page doesn't tell you. **We haven't tested this product.** Everything below comes from the brand's label and website as read on 24 December 2026, plus our own arithmetic. Nothing here is a verdict on whether it works, and we have no first-hand experience of how it tastes or mixes.
 
-**Price per serving, in short:** at a full 12g serving and 20 servings a bag, Elavate works out at £2.45 a serving on a one-off £49 bag and £1.95 on a £39 subscription bag. Six- and nine-bag subscriptions bring that down to £1.13 and £0.98. If a bag stretches to 40 servings, those figures halve. The [full price table](#how-much-does-elavate-elevate-collagen-cost-price-per-bag-per-serving-and-per-month) is below.
+**Price per serving, in short:** at a full 12g serving and 20 servings a bag, Elavate works out at £2.45 a serving on a one-off £49 bag and £1.95 on a £39 subscription bag. Six- and nine-bag subscriptions bring that down to £1.13 and £0.98. Those figures are for a 240g bag. The brand also gives 220g for the same flavour, which would make each serving about 9% dearer. The [full price table](#how-much-does-elavate-elevate-collagen-cost-price-per-bag-per-serving-and-per-month) is below.
 
 A note on the name: the brand spells it "Elavate". Many people search for "Elevate", and it's the same product we're describing here.
 
@@ -53,7 +53,8 @@ A note on the name: the brand spells it "Elavate". Many people search for "Eleva
 <ul>
 <li><strong>What it is:</strong> a multi-collagen powder with added vitamins, in chocolate, vanilla and unflavoured</li>
 <li><strong>Where it's made:</strong> York, according to the brand</li>
-<li><strong>Serving:</strong> 2 teaspoons (12g) on the label; the brand says one scoop, once a day</li>
+<li><strong>Serving:</strong> 2 teaspoons (12g) on the label; the brand says one 12g scoop, once a day</li>
+<li><strong>Bag weight (chocolate):</strong> 240g on the main product photo, 220g elsewhere on the brand's website (24 December 2026)</li>
 <li><strong>Collagen per serving:</strong> 8,090mg, about 98% of it bovine</li>
 <li><strong>Price per bag:</strong> £49 one-off, £39 on subscription (24 December 2026)</li>
 <li><strong>Vegan or vegetarian:</strong> neither, according to the brand</li>
@@ -71,29 +72,33 @@ The company behind it is EV Superfood Developments Ltd, trading as Elavate. Its 
 
 Elavate costs £49.00 a bag as a one-off purchase or £39.00 a bag on subscription, as shown on the brand's website on 24 December 2026. Both prices are the same as when we first checked on 26 October 2026. Buying several bags at once lowers the price per bag.
 
-Because the brand gives servings per bag as a range, the price per serving is a range too. We've taken 20 servings as the full-dose figure, since the page ties a "full serving" to over 8g of collagen, and 40 as the stretched figure.
+The price per serving depends on what a bag weighs, and the brand's website gives two answers for chocolate. The main product photo shows a 240g bag. Other photos on the same page show 220g, and a [separate page on the brand's website](https://elavate.com/pages/taking-biotin-on-its-own-553), with prices dated 22 December 2026, works from a 220g bag. We can't tell which one you'd be sent, so the table shows both.
 
-| Bag price | Per serving at 20 a bag | Per serving at 40 a bag | Per 1,000mg of collagen, full serving at 20 a bag |
+At the 12g label serving, 240g is 20 servings and 220g is about 18 (18.3).
+
+| Bag price | Per 12g serving, 240g bag | Per 12g serving, 220g bag | Per 1,000mg of collagen, 240g to 220g bag |
 |---|---|---|---|
-| £49.00 (one bag, one-off) | £2.45 | £1.23 | £0.30 |
-| £39.00 (one bag, subscription) | £1.95 | £0.98 | £0.24 |
-| £26.50 (six bags, one-off, each) | £1.33 | £0.66 | £0.16 |
-| £22.50 (six bags, subscription, each) | £1.13 | £0.56 | £0.14 |
-| £22.50 (nine bags, one-off, each) | £1.13 | £0.56 | £0.14 |
-| £19.50 (nine bags, subscription, each) | £0.98 | £0.49 | £0.12 |
+| £49.00 (one bag, one-off) | £2.45 | £2.67 | £0.30 to £0.33 |
+| £39.00 (one bag, subscription) | £1.95 | £2.13 | £0.24 to £0.26 |
+| £26.50 (six bags, one-off, each) | £1.33 | £1.45 | £0.16 to £0.18 |
+| £22.50 (six bags, subscription, each) | £1.13 | £1.23 | £0.14 to £0.15 |
+| £22.50 (nine bags, one-off, each) | £1.13 | £1.23 | £0.14 to £0.15 |
+| £19.50 (nine bags, subscription, each) | £0.98 | £1.06 | £0.12 to £0.13 |
+
+These weights are for chocolate. We couldn't confirm the current weight of the vanilla or unflavoured bags, so check the pack for those.
 
 **A correction:** earlier versions of this page gave £22.50 and £19.50 as the six- and nine-bag prices without saying that they are subscription prices. Bought as a one-off, the same bundles are £26.50 and £22.50 a bag. You pay for the whole bundle up front: £135 for six or £175.50 for nine on subscription, £159 or £202.50 as a one-off.
 
 ### Price per month
 
-This is our own arithmetic, for one full 12g serving a day over 30 days at 20 servings a bag. That uses one and a half bags.
+This is our own arithmetic, for one full 12g serving a day over 30 days. That uses one and a half 240g bags, or about 1.6 bags at 220g.
 
-| How you buy | Cost for 30 days |
-|---|---|
-| One bag, one-off (£49.00) | £73.50 |
-| One bag, subscription (£39.00) | £58.50 |
-| Six bags, subscription (£22.50 each) | £33.75 |
-| Nine bags, subscription (£19.50 each) | £29.25 |
+| How you buy | Cost for 30 days, 240g bag | Cost for 30 days, 220g bag |
+|---|---|---|
+| One bag, one-off (£49.00) | £73.50 | £80.18 |
+| One bag, subscription (£39.00) | £58.50 | £63.82 |
+| Six bags, subscription (£22.50 each) | £33.75 | £36.82 |
+| Nine bags, subscription (£19.50 each) | £29.25 | £31.91 |
 
 The one-bag subscription sends one £39 bag every 4 weeks. At 20 full servings a bag, that is 20 days of full servings, not 28. To make one bag last the 4 weeks you'd need to use less than the 12g label serving each day.
 
@@ -101,13 +106,13 @@ The one-bag subscription sends one £39 bag every 4 weeks. At 20 full servings a
 
 Using the figures in our own [UK collagen price index](/collagen-price-index) (checked September 2026), the cost per 1,000mg of collagen runs from about £0.30 for an 8,000mg powder sachet and £0.34 for a 5,000mg liquid sachet to £0.46 and £0.64 for two jelly sticks we track. By that measure the full-price Elavate bag sits in the same range as the sachets, and the multi-bag prices come in lower. That compares labelled collagen only, and says nothing about quality or results.
 
-The brand's own graphics give a price of £0.97 a day. That is close to its lowest price, the nine-bag subscription, at 20 servings a bag (£19.50 divided by 20 is just under £0.98). At the one-bag prices, a full serving costs about two to two and a half times that.
+The brand's own graphics give a price of £0.97 a day. That is close to its lowest price, the nine-bag subscription, at 20 servings a bag (£19.50 divided by 20 is just under £0.98). The brand's page that uses a 220g bag gives £1.06 a day for the same nine-bag price. At the one-bag prices, a full serving costs about two to two and a half times that.
 
 ## Elavate (Elevate) collagen dose: how many teaspoons per day?
 
-The label serving is 2 teaspoons (12g), which gives 8,090mg of collagen and 7.9g of protein. The brand's website says to take one scoop, once a day, and suggests the morning. The pages we read don't say how much the scoop holds, whether one comes with the bag, or whether it equals the 2 teaspoon serving. If your pack says something different, go by the pack.
+The label serving is 2 teaspoons (12g), which gives 8,090mg of collagen and 7.9g of protein. The brand's website says to take one scoop, once a day, and suggests the morning. One of its pages describes this as a 12g scoop and says 12g is about 2 teaspoons, so a scoop and a label serving are the same amount. We read that on 24 December 2026. The pages we read don't say whether a scoop comes with the bag. If your pack says something different, go by the pack.
 
-The brand says a bag holds "20 to 40 servings depending on how you use it". At one full serving a day, that is about 20 days a bag at the lower end. The brand mentions that some customers add 5g to a drink instead, which is well under half the label serving.
+The brand says a bag holds "20 to 40 servings depending on how you use it". At one full 12g serving a day, a 240g bag lasts 20 days and a 220g bag about 18. Getting 40 servings from a 240g bag would mean using 6g at a time, with half the collagen on the label. The brand mentions that some customers add 5g to a drink instead, which is well under half the label serving.
 
 For how 8,090mg compares with the amounts used in research, see our guide to [how much collagen per day](/guides/how-much-collagen-per-day/).
 
@@ -158,13 +163,16 @@ Elavate is sold through the brand's own website, elavate.com. You can buy it the
 - **One-off purchase:** £49 for one bag, with no repeat order.
 - **Subscription:** £39 for one bag, sent and charged every 4 weeks until you change or cancel it. The brand says there is no minimum term and that you can skip or cancel at any time. Six-bag plans repeat every 6 months and nine-bag plans every 9 months.
 
+The main product page sells the powder in bags only. The brand's store also has pages for single sachets of each flavour at £1.30 each (24 December 2026). They don't state a weight, and we found no link to them from the homepage, the main product page or the FAQ, so we can't say they are on general sale.
+
 The subscription option was already selected when we opened the product page, so check which one is ticked before you pay.
 
 The brand pages we read name no shops or other retailers. We searched Holland & Barrett's website for "elavate" on 24 December 2026 and it found nothing, the same result as on 26 October 2026. Stockists change, so check with the retailer directly.
 
 ## What the page doesn't tell you
 
-- **Exactly how many servings are in a bag, or what a bag weighs.** The page says a bag holds "20 to 40 servings depending on how you use it". We found no pack weight in the text. The serving size on the label is 12g.
+- **Which bag weight is current.** The page says a bag holds "20 to 40 servings depending on how you use it" and gives no weight in its text. Its photos show chocolate at both 240g and 220g. The serving size on the label is 12g.
+- **Whether a scoop is included.** A scoop appears in the photos, but we found nothing that says one comes with the bag.
 - **The nutrition figures for the other flavours.** We only saw the chocolate panel.
 - **How "clinically effective" was decided.** The page says its ingredients are dosed at clinically effective levels. It cites a 12 week study, but the text we read gives no design, size, comparison group or funding for it, and doesn't link the dose to a named trial.
 
@@ -192,4 +200,4 @@ We've put Elavate's label and price side by side with two other powders: [Elavat
 
 We haven't tried the product, so we can't say anything about taste, mixing, or whether the results people describe are real. We haven't read forum threads or summarised customer reviews. The star ratings shown on the brand's own page are the brand's display, and we haven't verified them. We couldn't confirm who sells the Elavate listings that appear on Amazon UK, so we haven't counted Amazon as a stockist.
 
-Sources: [Elavate product page and label](https://elavate.com/products/collagen) and [Elavate homepage FAQ](https://elavate.com/), read 24 December 2026; [Holland & Barrett site search for "elavate"](https://www.hollandandbarrett.com/search/?query=elavate&forceSearch=true), 24 December 2026; Daily Jelly [UK collagen price index](/collagen-price-index).
+Sources: [Elavate product page and label](https://elavate.com/products/collagen) [Elavate homepage FAQ](https://elavate.com/) and [Elavate page on biotin](https://elavate.com/pages/taking-biotin-on-its-own-553) (scoop size and 220g bag), read 24 December 2026; [Holland & Barrett site search for "elavate"](https://www.hollandandbarrett.com/search/?query=elavate&forceSearch=true), 24 December 2026; Daily Jelly [UK collagen price index](/collagen-price-index).
