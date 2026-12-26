@@ -5,7 +5,7 @@ metaDescription: "Do collagen face masks work? Medicube, Biodance and DIY gelati
 readTime: "5 min"
 publishDate: "2026-12-25"
 cluster: common-questions
-draft: true
+draft: false
 faqs:
   - q: "Do collagen face masks put collagen into your skin?"
     a: "Nothing we found shows that they do. Native collagen weighs around 300,000 daltons, and a widely cited review proposed that compounds generally need to be under about 500 daltons to pass through skin. Some laboratory studies report smaller collagen fragments getting partway into animal skin, but none shows a mask adding collagen to a person's skin."
