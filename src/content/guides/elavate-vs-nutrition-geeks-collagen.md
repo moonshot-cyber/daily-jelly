@@ -9,11 +9,11 @@ cluster: comparisons
 draft: false
 faqs:
   - q: "Is Elavate or Nutrition Geeks collagen better?"
-    a: "We haven't tested either product, so we can't say which is better. What we can compare is the label: Elavate is a multi-ingredient blend (8,090mg collagen plus vitamin C, hyaluronic acid, biotin and probiotics) at roughly £1.95–£2.45 a serving for a single bag; Nutrition Geeks is a single-ingredient bovine collagen powder (12.6g protein per serving) at roughly £0.42–£0.57. The collagen dose, source, added ingredients and price are all different."
+    a: "We haven't tested either product, so we can't say which is better. What we can compare is the label: Elavate is a multi-ingredient blend (8,090mg collagen plus vitamin C, hyaluronic acid, biotin and probiotics) at roughly £1.95 to £2.67 a serving for a single bag, depending on the price option and bag weight; Nutrition Geeks is a single-ingredient bovine collagen powder (12.6g protein per serving) at roughly £0.42–£0.57. The collagen dose, source, added ingredients and price are all different."
   - q: "How much collagen is in Elavate vs Nutrition Geeks?"
     a: "Elavate's label gives an 8,090mg multi-collagen blend per 12g serving (about 98% bovine, 2% marine, under 1% chicken). Nutrition Geeks gives 12.6g of protein per 14g serving from a single bovine collagen source. The two figures measure slightly different things — a blend total vs a protein weight — but both fall inside the 2.5g–15g range used in the clinical trials we cover."
   - q: "Why is Nutrition Geeks collagen so much cheaper than Elavate?"
-    a: "Nutrition Geeks is a single-ingredient powder with no added vitamins, hyaluronic acid or probiotics, and it states its pack weight (420g, 30 servings). Elavate is a multi-ingredient blend with several added actives, and its bag holds 20 to 40 servings depending on use. At per-1,000mg-of-collagen pricing, the gap narrows on Elavate's bulk deals but remains wide at standard prices."
+    a: "Nutrition Geeks is a single-ingredient powder with no added vitamins, hyaluronic acid or probiotics, and it states its pack weight (420g, 30 servings). Elavate is a multi-ingredient blend with several added actives, and its chocolate bag, shown as both 240g and 220g on the brand's website, holds about 18 to 20 full 12g servings. At per-1,000mg-of-collagen pricing, the gap narrows on Elavate's bulk deals but remains wide at standard prices."
 ---
 
 Elavate and Nutrition Geeks are the two UK collagen powders that come up together most often — and they are very different products at very different price points. One is a multi-ingredient blend with added actives; the other is a single-ingredient bovine powder. This guide sets out what the two labels actually say, side by side, and works out the price per serving and per gram of collagen. **We haven't tested either product.** Everything below comes from each brand's own label and product page (Elavate read on 24 December 2026, Nutrition Geeks on 26 October 2026), plus our own arithmetic.
@@ -37,7 +37,7 @@ These two products measure their servings differently, so the table states what 
 | **Other added ingredients** | Zinc, vitamins B12, D3, K2 | None — single ingredient |
 | **Calories per serving** | 39 kcal | 50 kcal |
 | **Protein per serving** | 7.9g | 12.6g |
-| **Servings per pack** | "20 to 40 depending on how you use it" — pack weight not stated | 30 (420g pack) |
+| **Servings per pack** | About 18 to 20 full 12g servings (chocolate shown as both 220g and 240g); the brand says "20 to 40 servings depending on how you use it" | 30 (420g pack) |
 | **Allergens flagged** | Fish, beef and chicken; soy in vanilla flavour | "Free from common allergens" — no allergen statement on the page |
 | **Third-party tested?** | A "Lab Tested" badge on the page; we found no result shown | Yes — label-accuracy test displayed (24 Aug 2026) |
 
@@ -45,7 +45,7 @@ The serving-size difference matters for the collagen comparison. Elavate's 8,090
 
 ## What each one costs
 
-Prices are from each brand's own product page: Elavate read on 24 December 2026, Nutrition Geeks on 26 October 2026. Elavate's per-serving figures assume 20 full servings a bag. Both offer one-off and subscription options, with lower prices on bulk deals.
+Prices are from each brand's own product page: Elavate read on 24 December 2026, Nutrition Geeks on 26 October 2026. Elavate's per-serving figures assume 20 full servings, which is a 240g bag. The brand's website also shows 220g for the same flavour, which would make each Elavate figure about 9% higher (£2.67 instead of £2.45 for a one-off bag). Both offer one-off and subscription options, with lower prices on bulk deals.
 
 | | Elavate (per serving at 20 servings a bag) | Nutrition Geeks (per serving, 30 a pack) |
 |---|---|---|
@@ -79,7 +79,7 @@ This is where the two products diverge most.
 
 Both products leave gaps that a buyer would reasonably want filled.
 
-**Elavate** doesn't state the bag weight or give a definite serving count — "20 to 40 servings" is a range, not a number. Its nutrition panel doesn't give a collagen type. The ingredients list calls the chicken part Type II, and the brand's homepage calls bovine collagen a source of Types I and III, but no amounts are given by type. The page's claims about clinical proof, joint pain, wrinkles and weight management are not authorised UK/EU health claims, and the text we read cites no study design, size or comparison group. Our [full Elavate label guide](/guides/elavate-collagen-label-dose-price/) covers each claim in detail.
+**Elavate** gives two bag weights for chocolate, 240g on its main product photo and 220g elsewhere on its website, and says a bag holds "20 to 40 servings". At the 12g label serving, those weights give about 18 to 20. Its nutrition panel doesn't give a collagen type. The ingredients list calls the chicken part Type II, and the brand's homepage calls bovine collagen a source of Types I and III, but no amounts are given by type. The page's claims about clinical proof, joint pain, wrinkles and weight management are not authorised UK/EU health claims, and the text we read cites no study design, size or comparison group. Our [full Elavate label guide](/guides/elavate-collagen-label-dose-price/) covers each claim in detail.
 
 **Nutrition Geeks** says "free from common allergens" without giving an allergen statement, so anyone with a specific allergy should check the physical pack. It doesn't give the proportions of Type I and Type III collagen. The third-party test confirms label accuracy (what's in the bag matches what the label says), which is a quality-control measure, not a test of whether the product works. Our [full Nutrition Geeks label guide](/guides/nutrition-geeks-collagen-dose-price-label/) has the detail.
 
