@@ -4,7 +4,7 @@ excerpt: "The source on a collagen label changes the allergens, which diets it s
 metaDescription: "Marine vs bovine collagen: what the source changes (allergens, diet, price per 1,000mg), what the trials show by source, and what UK 'multi-collagen' and '5 types' labels contain."
 readTime: "7 min"
 publishDate: "2026-12-15"
-dateModified: "2026-12-24"
+dateModified: "2026-12-26"
 cluster: types-and-ingredients
 draft: false
 faqs:
@@ -86,7 +86,7 @@ This table pulls together prices we've already checked on site, plus Zooki and P
 | Boots Marine Collagen 90 tablets | Marine | Tablet | £0.37 | 8 Dec 2026 ([Boots guide](/guides/collagen-at-boots/)) |
 | Zooki Marine Collagen 5,000mg, 14 × 15ml | Marine | Liquid sachet | £0.43 (£30.00 at Ocado, £2.14 a sachet) | 14 Dec 2026 |
 | Cloo9 Collagen Jelly | Marine | Jelly stick | £0.46 | September 2026 |
-| Elavate Collagen | Mostly bovine (98%) | Powder | £0.12 to £0.30 | 11 Dec 2026 |
+| Elavate Collagen | Mostly bovine (98%) | Powder | £0.12 to £0.33, depending on the bundle and bag weight | 24 Dec 2026 ([price breakdown](/guides/elavate-collagen-label-dose-price/)) |
 | Planet Paleo Multi Collagen 225g | Bovine, fish, eggshell | Powder | about £0.16 (£33.99); about £0.14 on subscription (£30.59) | 14 Dec 2026, Healf |
 | So Body Co Peptigen+ | Mostly bovine (87.5%) | Powder | Not verified | Price didn't load |
 
@@ -96,7 +96,7 @@ What the prices show:
 
 - **Format moves the price more than source does.** Within marine products, the range is £0.20 to £0.46; within bovine, £0.04 to £0.64. The jelly sticks are the dearest per gram whichever animal they come from.
 - **The cheapest per gram we've found are single-ingredient bovine powders.** That's an observation about the products we've checked, not a rule: the cheapest marine powder in the list, at £0.20, costs less than the bovine NOW Foods stick at £0.64.
-- **Multi-collagen costs about the same as plain bovine powder.** Planet Paleo and Elavate sit around £0.12 to £0.30, above Nutrition Geeks and Dose & Co, and close to Ancient + Brave. You're not paying much of a premium for the extra types, but you're not getting much of them either.
+- **Multi-collagen costs about the same as plain bovine powder.** Planet Paleo and Elavate sit around £0.12 to £0.33, above Nutrition Geeks and Dose & Co, and close to Ancient + Brave. You're not paying much of a premium for the extra types, but you're not getting much of them either.
 
 Our [UK collagen price index](/collagen-price-index/) has the wider comparison across formats.
 
