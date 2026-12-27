@@ -3,7 +3,7 @@ title: "Collagen Peptides vs Collagen Jelly Sticks: What's Actually Different?"
 excerpt: "One is an ingredient, the other is a format. Most of the confusion around collagen peptides and jelly sticks comes from comparing two things that aren't the same kind of thing."
 readTime: "5 min"
 publishDate: "2026-11-12"
-dateModified: "2026-12-24"
+dateModified: "2026-12-27"
 cluster: types-and-ingredients
 draft: false
 faqs:
@@ -41,7 +41,7 @@ Looking at what's actually inside the six jelly sticks in our [where-to-buy guid
 | [FOODOLOGY](/where-to-buy) | Fish collagen peptides | Not stated on listing |
 | [Cloo9](/where-to-buy) | Fish collagen peptides | 5,000 mg |
 | [NOW Foods](/where-to-buy) | Bovine collagen peptides (VERISOL) | 2,500 mg |
-| [HAMCHOROK](/where-to-buy) | Fish collagen peptides | Not stated on listing |
+| [HAMCHOROK](/where-to-buy) | Fish collagen peptides | 1,000 mg (stated on the box) |
 | [YIXO](/where-to-buy) | No collagen (vegan, plant-based) | N/A |
 
 Five of these six products contain collagen peptides. The format is jelly; the ingredient is peptides. YIXO is the exception — it's a vegan product that contains no collagen at all, using plant-based ingredients marketed as supporting the body's own collagen production. Our [vegan guide](/guides/vegan-and-plant-based-collagen-jelly-sticks) covers that distinction.

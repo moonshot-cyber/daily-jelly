@@ -3,6 +3,7 @@ title: "Are Collagen Jelly Sticks Only for Women? What's Actually Different (Not
 excerpt: "Every jelly stick on this site is styled and marketed toward women. Nothing about the format or the ingredients actually is — here's the honest split between packaging and formulation."
 readTime: "4 min"
 publishDate: "2026-09-22"
+dateModified: "2026-12-27"
 cluster: right-for-me
 draft: false
 ---
@@ -24,7 +25,7 @@ To be clear about what we're *not* saying: this isn't a claim that jelly sticks 
 A few of the products we cover lean less into overt K-beauty branding than others:
 
 - **[NOW Foods Collagen Jelly Beauty Complex](/where-to-buy)** uses VERISOL, a specific bovine collagen peptide — NOW Foods is an established supplement brand many people already recognise from the wider supplements aisle, not a K-beauty importer, and it reads closer to "supplement" than "beauty snack."
-- **[HAMCHOROK Rg+](/where-to-buy)**, bought via Amazon UK, sits in a plain Amazon listing rather than a styled beauty-retailer page — less overt branding either way, if that's a factor for you.
+- **[HAMCHOROK Rg+](/where-to-buy)**, listed on Amazon UK (unavailable there on 27 December 2026), sits in a plain Amazon listing rather than a styled beauty-retailer page — less overt branding either way, if that's a factor for you.
 
 Every other product on our [where-to-buy guide](/where-to-buy) works the same regardless of who's eating it — the flavour and packaging are the only things actually aimed at one audience.
 

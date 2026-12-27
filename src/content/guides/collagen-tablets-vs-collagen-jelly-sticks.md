@@ -4,6 +4,7 @@ excerpt: "Most UK collagen tablets and capsules hold 400mg to 1,000mg each, so t
 metaDescription: "Collagen tablets and capsules vs jelly sticks: mg per tablet on five UK labels (Myvitamins, Boots, Better Vits, Vitl, Proto-Col), tablets per trial dose and price per 1,000mg."
 readTime: "7 min"
 publishDate: "2026-12-16"
+dateModified: "2026-12-27"
 cluster: types-and-ingredients
 draft: false
 faqs:
@@ -88,7 +89,7 @@ The cheap end needs reading carefully. Myvitamins is the cheapest per gram, but 
 |---|---|---|
 | Collagen per unit | 400mg–1,000mg | 1,000mg–5,000mg (where stated) |
 | Units for a day's serving | 1–4 | 1 |
-| Reaches 2.5g at the label dose? | One of five (Proto-Col) | Two of the three that state a dose (NOW Foods 2,500mg, Cloo9 5,000mg) |
+| Reaches 2.5g at the label dose? | One of five (Proto-Col) | Two of the four that state a dose (NOW Foods 2,500mg, Cloo9 5,000mg) |
 | Price per 1,000mg | £0.22–£1.17 | £0.46–£1.71 |
 | Needs water | Yes (Vitl dissolves in 200ml) | No |
 

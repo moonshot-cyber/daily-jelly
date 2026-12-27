@@ -3,6 +3,7 @@ title: "Where to Buy Collagen Jelly Sticks Near Me — Why Boots, Superdrug & Ho
 excerpt: "Searched for a UK shop selling jelly sticks and come up empty at the usual places? Here's why the high street doesn't have them, and where to actually buy them."
 readTime: "4 min"
 publishDate: "2026-09-07"
+dateModified: "2026-12-27"
 cluster: korean-imports
 ---
 
@@ -24,6 +25,6 @@ It's not that these retailers don't sell collagen — they sell plenty, just not
 
 ## Where to actually buy one
 
-Since the high street doesn't have them, every real option is online. Our [full buying guide](/where-to-buy) compares six currently-available products — YesStyle, Cloo9's own site, YIXO's own UK site, Welzo, and Amazon UK all carry genuine jelly-stick SKUs with real UK delivery paths, unlike the three retailers above.
+Since the high street doesn't have them, every real option is online. Our [full buying guide](/where-to-buy) compares six products. YesStyle, Cloo9's own site, YIXO's own UK site and Welzo all list genuine jelly-stick SKUs with real UK delivery paths, unlike the three retailers above.
 
 If a UK high-street chain does start stocking the format, we'll update this page — that's a real gap in provision right now, not a permanent one.

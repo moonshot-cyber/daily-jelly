@@ -19,10 +19,11 @@ interface Props {
   image?: string;
   imageRetailer?: string;
   isAmazon?: boolean;
+  unavailable?: boolean;
 }
 const {
   slug, name, brand, bestFor, type, packSize, dose, dailyUse,
-  priceGBP, pricePerServing, ukPath, pros, cons, image, imageRetailer, isAmazon = false,
+  priceGBP, pricePerServing, ukPath, pros, cons, image, imageRetailer, isAmazon = false, unavailable = false,
 } = Astro.props;
 const [primary, ...secondary] = ukPath;
 ---
@@ -73,7 +74,7 @@ const [primary, ...secondary] = ukPath;
     )}
 
     <div class="guide-card__ctas">
-      <a class="btn" href={primary.href} target="_blank" rel="noopener sponsored">Check price / buy at {primary.name}</a>
+      <a class="btn" href={primary.href} target="_blank" rel="noopener sponsored">{unavailable ? `Check stock at ${primary.name}` : `Check price / buy at ${primary.name}`}</a>
       {secondary.map(s => (
         <a class="guide-card__alt" href={s.href} target="_blank" rel="noopener sponsored">Also at {s.name}</a>
       ))}

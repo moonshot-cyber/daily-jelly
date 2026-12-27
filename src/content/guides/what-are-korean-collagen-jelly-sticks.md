@@ -4,7 +4,7 @@ excerpt: "The soft-pouch supplement format that's huge in Korea and almost unkno
 metaDescription: "What Korean collagen jelly sticks are, what's inside one, how they taste, the doses available in the UK, and the one health claim that's actually authorised."
 readTime: "6 min"
 publishDate: "2026-09-04"
-dateModified: "2026-11-14"
+dateModified: "2026-12-27"
 cluster: types-and-ingredients
 image: "https://d1flfk77wl2xk4.cloudfront.net/Assets/19/869/XXL_p0189986919.jpg"
 imageCredit: "YesStyle"
@@ -47,7 +47,8 @@ Doses vary more than you might expect. Across the six products we currently trac
 - **Cloo9** — 5,000mg marine collagen per stick (the highest we've found)
 - **NOW Foods** — 2,500mg bovine collagen per stick (VERISOL peptides)
 - **BB LAB** — ~1,000mg fish collagen per stick
-- **FOODOLOGY** and **HAMCHOROK** — collagen peptides listed but no exact mg stated on the listing
+- **HAMCHOROK**: 1,000mg fish collagen per stick, stated on the box (unavailable on Amazon UK on 27 December 2026)
+- **FOODOLOGY** — collagen peptides listed but no exact mg stated on the listing
 - **YIXO** — a plant-based collagen-support blend, not comparable as a dose
 
 There's no standard dose for a jelly stick, and there's no UK-authorised claim linking any specific milligram amount of collagen to a skin benefit. The clinical trials most commonly cited used 2.5–5g daily of specific peptides (see our [evidence roundup](/guides/do-collagen-jelly-sticks-actually-work/) for the detail), but that doesn't mean a jelly stick at those doses will deliver the same result — the trial conditions, peptide types, and study populations all vary.
@@ -64,6 +65,6 @@ UK and EU rules only permit one authorised health claim connecting a nutrient to
 
 ## Where can you buy collagen jelly sticks in the UK?
 
-Because the format hasn't reached UK high-street shelves yet, availability is limited to specialist importers, international K-beauty retailers, and a small number of UK-based direct-to-consumer brands. The main routes are Korean beauty resellers like YesStyle and Stylevana, Amazon UK (for one vetted listing), and a couple of brands selling direct in GBP.
+Because the format hasn't reached UK high-street shelves yet, availability is limited to specialist importers, international K-beauty retailers, and a small number of UK-based direct-to-consumer brands. The main routes are Korean beauty resellers like YesStyle and Stylevana, and a couple of brands selling direct in GBP.
 
 See our [guide to where to buy jelly sticks in the UK](/where-to-buy/) for the full comparison of six real, currently-available products, or our [best collagen jelly sticks UK](/guides/best-collagen-jelly-sticks-uk/) roundup for the quick picks.

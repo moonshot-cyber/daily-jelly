@@ -267,17 +267,23 @@ export const GUIDE_PRODUCTS = [
     slug: 'hamchorok-rg-pomegranate-collagen-jelly',
     name: 'HAMCHOROK Rg+ Pomegranate Collagen Jelly Stick',
     brand: 'HAMCHOROK',
-    bestFor: "Best if you'd rather use Amazon's own checkout and delivery",
-    quickPick: 'amazon',
+    bestFor: 'Biggest pack, but currently unavailable on Amazon UK',
+    // Amazon UK showed "Currently unavailable" on 27 December 2026. This flag
+    // hides the homepage tile and relabels the product card. If it comes back,
+    // delete it, set quickPick back to 'amazon' and restore the price wording
+    // here, on /where-to-buy and in the guides that mention it.
+    unavailable: true,
+    quickPick: false,
     type: 'Marine (fish) collagen',
     packSize: '30 sticks, 20g each (confirmed from the nutrition label)',
-    dose: 'Pomegranate concentrate, fermented black ginseng concentrate, and low-molecular-weight fish collagen — exact mg not stated on the listing',
+    dose: 'Pomegranate concentrate, fermented black ginseng concentrate, and low-molecular-weight fish collagen. The box states 1,000mg of fish collagen (5% of a 20g stick)',
+    doseMgPerStick: 1000,
     dailyUse: '1 stick a day',
     // Deliberately a band, not Amazon's live price, and no rating data, and no
     // product image: Amazon's Associates IP Licence doesn't cover figures or
     // photos copied from a listing. Every other product here is shown as a
     // band too. Omitting `image` renders the typographic fallback tile.
-    priceGBP: '£36–42 per pack of 30',
+    priceGBP: 'Unavailable on 27 December 2026. Last seen at £36–42 per pack of 30',
     priceLowGBP: 36,
     priceHighGBP: 42,
     pricePerServing: '~£1.20–1.40 per stick',
@@ -286,9 +292,10 @@ export const GUIDE_PRODUCTS = [
     ],
     pros: [
       'The biggest pack on this list: 30 sticks, a full month at one a day',
-      'Dispatched by Amazon, so Prime-speed UK delivery and Amazon\'s own returns process',
+      'The box states its collagen dose: 1,000mg per stick',
     ],
     cons: [
+      'Out of stock: Amazon UK listed it as "Currently unavailable" on 27 December 2026 and doesn\'t say when or if it will return',
       "The second-priciest pack on this list after Cloo9's, though with 30 sticks the cost per stick is among the lower on the list",
       'The Amazon listing itself leans on unproven claims (anti-ageing, immunity) — we don\'t repeat those; go by the ingredients, not the title',
     ],
@@ -303,7 +310,7 @@ export const GUIDE_PRODUCTS = [
 // not a one-off — re-check and expand it periodically rather than treating
 // it as finished. Entries are ONLY included if a genuine mg dose is stated
 // on the listing; several jelly sticks already in GUIDE_PRODUCTS are
-// deliberately excluded here (FOODOLOGY, YIXO, HAMCHOROK) because their
+// deliberately excluded here: HAMCHOROK because it's unavailable, FOODOLOGY and YIXO because their
 // dose isn't stated, and inventing one to compute a cost-per-1000mg figure
 // would be exactly the kind of fabricated number this site doesn't do.
 export const PRICE_INDEX_LAST_CHECKED = 'September 2026';

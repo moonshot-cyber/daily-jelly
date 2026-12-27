@@ -3,7 +3,7 @@ title: "Collagen Jelly Stick Reviews: BB LAB vs HAMCHOROK vs Cloo9 vs YIXO vs NO
 excerpt: "Six real jelly sticks, reviewed head to head — who each one actually suits, and where the price-per-stick maths gets uncomfortable."
 readTime: "7 min"
 publishDate: "2026-09-08"
-dateModified: "2026-10-26"
+dateModified: "2026-12-27"
 cluster: types-and-ingredients
 ---
 
@@ -39,12 +39,14 @@ NOW Foods is a recognisable, established supplement brand, sold through Welzo ra
 
 **Skip it if:** you're specifically chasing the Korean "inner beauty" format and branding — this reads as a conventional Western supplement in jelly form, not a K-beauty snack.
 
-## HAMCHOROK Rg+ Pomegranate Collagen Jelly Stick — the biggest pack
+## HAMCHOROK Rg+ Pomegranate Collagen Jelly Stick — the biggest pack, currently unavailable
 
-At 30 sticks it's the biggest pack on our list, a full month at one a day, and it's the one on our list we link through Amazon UK. Dispatched by Amazon means Prime-speed delivery too. The Amazon listing itself leans hard on unproven claims (anti-ageing, immunity) in its title and bullets — ignore those and judge it on the ingredients (pomegranate concentrate, fermented black ginseng, low-molecular fish collagen), which are genuine.
+**Out of stock:** Amazon UK listed this as "Currently unavailable" on 27 December 2026 and doesn't say when or if it will be back.
+
+At 30 sticks it's the biggest pack on our list, a full month at one a day. The box states 1,000mg of fish collagen per 20g stick, the same as BB LAB. The Amazon listing itself leans hard on unproven claims (anti-ageing, immunity) in its title and bullets — ignore those and judge it on the ingredients (pomegranate concentrate, fermented black ginseng, low-molecular fish collagen), which are genuine.
 
 **Skip it if:** you don't want to wade through overclaimed marketing copy to get to the actual ingredient list — though that's true of most supplement listings on Amazon, not unique to this one.
 
 ## If you only try one
 
-Start with **BB LAB** if you want the authentic Korean original, or **HAMCHOROK** if you'd rather buy somewhere you already have an account and trust the review volume. Full pricing, delivery paths, and a side-by-side compare table are in our [where-to-buy guide](/where-to-buy).
+Start with **BB LAB** if you want the authentic Korean original. We used to suggest **HAMCHOROK** for Amazon shoppers, but it was unavailable there on 27 December 2026. Full pricing, delivery paths, and a side-by-side compare table are in our [where-to-buy guide](/where-to-buy).
