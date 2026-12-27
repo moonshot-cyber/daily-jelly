@@ -269,7 +269,7 @@ export const GUIDE_PRODUCTS = [
     brand: 'HAMCHOROK',
     bestFor: 'Biggest pack, but currently unavailable on Amazon UK',
     // Amazon UK showed "Currently unavailable" on 27 December 2026. This flag
-    // hides the homepage tile and relabels the product card. If it comes back,
+    // relabels the product card and marks its schema out of stock. If it returns,
     // delete it, set quickPick back to 'amazon' and restore the price wording
     // here, on /where-to-buy and in the guides that mention it.
     unavailable: true,
