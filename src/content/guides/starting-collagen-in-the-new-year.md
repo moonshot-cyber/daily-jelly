@@ -4,7 +4,7 @@ excerpt: "There's no biological reason to start collagen on 1 January rather tha
 readTime: "5 min"
 publishDate: "2026-12-28"
 cluster: common-questions
-draft: true
+draft: false
 faqs:
   - q: "Is New Year a good time to start taking collagen?"
     a: "It's as good as any other day, and no better biologically. No collagen trial has tested whether the date you start makes a difference. What New Year can offer is motivation: research on the 'fresh start effect' (Dai, Milkman and Riis, 2014) found people are more likely to begin new health behaviours after temporal landmarks such as the start of a year. Whether a collagen routine does anything depends on keeping it up for the weeks the trials ran, not on when it began."
