@@ -4,7 +4,7 @@ excerpt: "Our current top picks across six real, currently-available collagen je
 metaDescription: "Six collagen jelly sticks you can buy in the UK, compared on dose, collagen type, price per stick and delivery, with picks for overall, vegan, high-dose and value."
 readTime: "6 min"
 publishDate: "2026-09-24"
-dateModified: "2026-11-14"
+dateModified: "2026-12-27"
 cluster: comparisons
 image: "https://d1flfk77wl2xk4.cloudfront.net/Assets/19/869/XXL_p0189986919.jpg"
 imageCredit: "YesStyle"
@@ -17,16 +17,16 @@ faqs:
   - q: "Which collagen jelly stick is best for face and skin in the UK?"
     a: "No jelly stick can legally claim to 'boost' collagen or reduce wrinkles in the UK. The one authorised claim is that Vitamin C contributes to normal collagen formation for the normal function of skin. For the highest collagen dose per stick, Cloo9 offers 5,000mg of marine collagen; for a clinically studied peptide, NOW Foods uses VERISOL at 2,500mg. See our full comparison for prices and delivery options."
   - q: "Can you buy a collagen jelly stick on Amazon UK?"
-    a: "Yes — HAMCHOROK Rg+ Pomegranate Collagen Jelly Stick, roughly £36–42 for 30 sticks, with Prime-speed delivery and Amazon's own returns process. It's also the biggest pack we track."
+    a: "Not the one we track, at the moment. Amazon UK listed HAMCHOROK Rg+ Pomegranate Collagen Jelly Stick as 'Currently unavailable' on 27 December 2026, and doesn't say when or if it will be back. It was roughly £36–42 for 30 sticks when we last saw it in stock."
   - q: "What's the highest-dose collagen jelly stick available in the UK?"
     a: "Cloo9 Collagen Jelly, at 5,000mg of marine collagen per stick as stated by the brand — more than double the next-highest option, though also the most expensive per stick at roughly £2.29. It's the cheapest per 1,000mg of collagen of the six, for the same reason."
   - q: "How much collagen is in a jelly stick?"
-    a: "It varies widely. Of the six sticks we track in the UK, labelled doses range from 1,000mg (BB LAB) to 5,000mg (Cloo9) per stick, while two products (FOODOLOGY and HAMCHOROK) don't state an exact mg figure on the listing. NOW Foods sits in the middle at 2,500mg of VERISOL bovine collagen."
+    a: "It varies widely. Of the six sticks we track in the UK, labelled doses range from 1,000mg (BB LAB and HAMCHOROK) to 5,000mg (Cloo9) per stick, while FOODOLOGY doesn't state an exact mg figure on the listing. NOW Foods sits in the middle at 2,500mg of VERISOL bovine collagen."
 ---
 
-Our current top pick overall is **BB LAB Pomegranate Collagen S** — the closest thing to the original Olive Young-famous jelly stick, with clearly labelled collagen and pomegranate amounts. But "best" depends on what you actually need: a UK-based brand, a vegan option, the highest dose, or simply Amazon's own checkout.
+Our current top pick overall is **BB LAB Pomegranate Collagen S** — the closest thing to the original Olive Young-famous jelly stick, with clearly labelled collagen and pomegranate amounts. But "best" depends on what you actually need: a UK-based brand, a vegan option or the highest dose.
 
-Here are our current picks across six real, currently-available UK-reachable sticks, each checked against the retailer's own listing. If you're new to the format entirely, our [guide to what a collagen jelly stick actually is](/guides/what-are-korean-collagen-jelly-sticks/) covers the basics first.
+Here are our current picks across six real sticks, each checked against the retailer's own listing. Five are UK-reachable; the sixth, HAMCHOROK, was unavailable on Amazon UK when we checked on 27 December 2026. If you're new to the format entirely, our [guide to what a collagen jelly stick actually is](/guides/what-are-korean-collagen-jelly-sticks/) covers the basics first.
 
 ## Quick comparison
 
@@ -40,11 +40,11 @@ Here are our current picks across six real, currently-available UK-reachable sti
 <tr><td>Cloo9 Collagen Jelly</td><td>Marine (Type I)</td><td>5,000mg</td><td>28 sticks</td><td>£64</td><td>~£2.29</td></tr>
 <tr><td>YIXO Vegan Collagen Jelly</td><td>Plant-based blend</td><td>N/A (support blend)</td><td>21 jellies</td><td>£26</td><td>~£1.24 (×3/day)</td></tr>
 <tr><td>NOW Foods Collagen Jelly Beauty Complex</td><td>Bovine (VERISOL)</td><td>2,500mg</td><td>10 sticks</td><td>£16.03</td><td>~£1.60</td></tr>
-<tr><td>HAMCHOROK Rg+ Pomegranate Collagen Jelly</td><td>Marine (fish)</td><td>Not stated</td><td>30 sticks</td><td>£36–42</td><td>~£1.20–1.40</td></tr>
+<tr><td>HAMCHOROK Rg+ Pomegranate Collagen Jelly</td><td>Marine (fish)</td><td>1,000mg</td><td>30 sticks</td><td>Unavailable (was £36–42)</td><td>~£1.20–1.40</td></tr>
 </tbody>
 </table>
 
-Prices are indicative bands checked September 2026 — always re-check the live price before buying. For the full cost-per-1,000mg breakdown against powders and liquid sachets, see our [UK collagen price index](/collagen-price-index/).
+Prices are indicative bands checked September 2026 (HAMCHOROK's stock and dose on 27 December 2026) — always re-check the live price before buying. For the full cost-per-1,000mg breakdown against powders and liquid sachets, see our [UK collagen price index](/collagen-price-index/).
 
 ## Best overall: BB LAB Pomegranate Collagen S
 
@@ -74,7 +74,7 @@ It's also the most expensive per stick at ~£2.29, though if you're comparing by
 
 £26 for 21 jellies · Plant-based collagen-support blend
 
-UK-based and sold direct, so the simplest delivery of any option here alongside the Amazon pick. Important to understand: this is a plant-based collagen-support blend (Vitamin C + Hyaluronic Acid), not real collagen — there's no plant source of animal collagen, and no vegan product can contain actual collagen. That said, it's the only genuinely vegan option on this list.
+UK-based and sold direct, so the simplest delivery of any option here. Important to understand: this is a plant-based collagen-support blend (Vitamin C + Hyaluronic Acid), not real collagen — there's no plant source of animal collagen, and no vegan product can contain actual collagen. That said, it's the only genuinely vegan option on this list.
 
 The dosing is different from every other product here: you eat 3 jellies a day (not 1), making the real daily cost ~£3.71, not the £1.24 per jelly the headline maths might suggest. Read more about the vegan distinction in our [vegan and plant-based collagen guide](/guides/vegan-and-plant-based-collagen-jelly-sticks/).
 
@@ -86,11 +86,13 @@ NOW Foods is an established supplement brand most UK shoppers already recognise,
 
 The collagen here is bovine (Types I and III), not marine — worth noting if you have a preference or if fish is a concern. Available in Sweet Orange or Sweet Plum.
 
-## Best if you're already on Amazon: HAMCHOROK Rg+ Pomegranate Collagen Jelly Stick
+## Currently unavailable: HAMCHOROK Rg+ Pomegranate Collagen Jelly Stick
 
-~£36–42 for 30 sticks · Marine (fish) collagen · Dose not stated on listing
+Was ~£36–42 for 30 sticks · Marine (fish) collagen · 1,000mg per stick
 
-The biggest pack on this list at 30 sticks — a full month at one a day — dispatched by Amazon for Prime-speed UK delivery and Amazon's own returns process. Contains pomegranate concentrate, fermented black ginseng concentrate, and low-molecular-weight fish collagen, though the listing doesn't state an exact mg dose.
+Amazon UK listed this as "Currently unavailable" on 27 December 2026 and doesn't say when or if it will be back, so it isn't one we can recommend buying right now. If you want a similar stick, BB LAB also lists 1,000mg of fish collagen with pomegranate.
+
+It's the biggest pack on this list at 30 sticks, a full month at one a day. Contains pomegranate concentrate, fermented black ginseng concentrate, and low-molecular-weight fish collagen. The box states 5% fish collagen (1,000mg) in each 20g stick. An earlier version of this page said the dose wasn't stated.
 
 A note on the Amazon listing itself: it leans on unproven claims (anti-ageing, immunity) that go beyond what's authorised in the UK. We don't repeat those — go by the ingredients, not the title copy.
 

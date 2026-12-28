@@ -4,7 +4,7 @@ excerpt: "We went through the labels and listings of nine collagen products we c
 metaDescription: "Type I, II or III collagen? What the labels of nine UK-available collagen products actually state, what the types mean, and when the type matters."
 readTime: "6 min"
 publishDate: "2026-11-27"
-dateModified: "2026-12-24"
+dateModified: "2026-12-27"
 cluster: types-and-ingredients
 draft: false
 faqs:
@@ -43,7 +43,7 @@ This table covers every collagen product the site currently tracks or has review
 | Nutrition Geeks Collagen Glow Up | **Types I & III** (proportions not given) | Bovine (Brazilian cattle) | Powder | Brand page, 26 Oct 2026 |
 | Holland & Barrett Collagen UCII T2 40mg | **Type II** ("T2" in the name) | UC-II (undenatured) | Capsule, 40mg | H&B listing title, 25 Nov 2026 |
 | BB LAB Pomegranate Collagen S | Not stated | Fish | Jelly stick, ~1,000mg | YesStyle, Sep 2026 |
-| HAMCHOROK Rg+ Pomegranate Collagen Jelly | Not stated | Low-molecular-weight fish collagen | Jelly stick, mg not given | Amazon UK, Sep 2026 |
+| HAMCHOROK Rg+ Pomegranate Collagen Jelly | Not stated | Low-molecular-weight fish collagen | Jelly stick, 1,000mg | Amazon UK, Sep 2026; dose from the box, 27 Dec 2026 |
 | FOODOLOGY Collagen Centella Jelly | Not stated | Collagen peptides (marine, per our ingredients guide) | Jelly stick, mg not given | YesStyle, Sep 2026 |
 | Elavate Collagen | Partly: **Type II** for the chicken part only | Bovine 7,900mg, marine 150mg, chicken 40mg | Powder, 8,090mg blend | Brand label and ingredients list, 24 Dec 2026 |
 | YIXO Vegan Collagen Jelly | n/a: no collagen | Plant-based "collagen-support" blend | Jelly | Brand page, Sep 2026 |

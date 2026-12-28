@@ -4,7 +4,7 @@ excerpt: "Marine, bovine, and vegan collagen; pomegranate and Centella; the dose
 metaDescription: "What's inside a collagen jelly stick: marine, bovine or vegan collagen, the fruit and botanical extras, and the labelled dose across six UK products."
 readTime: "5 min"
 publishDate: "2026-09-06"
-dateModified: "2026-09-23"
+dateModified: "2026-12-27"
 cluster: types-and-ingredients
 image: "https://www.cloo9.com/cdn/shop/files/Peach_Collagen_Jelly.1_1919611a-4725-44a0-b1d0-2110b5d05e77.jpg?v=1761239312&width=800"
 imageCredit: "Cloo9"
@@ -40,7 +40,7 @@ Collagen jelly sticks use one of three collagen sources — marine (fish), bovin
 | [Cloo9 Collagen Jelly](/where-to-buy) | Marine (fish) | 5,000mg per stick |
 | [YIXO Vegan Collagen Jelly](/where-to-buy) | Plant-based (no true collagen) | Not stated as mg |
 | [NOW Foods Collagen Jelly Beauty Complex](/where-to-buy) | Bovine (VERISOL) | 2.5g (2,500mg) per stick |
-| [HAMCHOROK Rg+ Pomegranate Collagen Jelly](/where-to-buy) | Marine (fish) | Not stated on the listing |
+| [HAMCHOROK Rg+ Pomegranate Collagen Jelly](/where-to-buy) | Marine (fish) | 1,000mg per stick (stated on the box) |
 
 Two things worth flagging about this table. First, a higher number isn't automatically "better" — the VERISOL research behind NOW Foods' product used exactly 2.5g, not 5g, so more collagen isn't necessarily more effect; it's simply what that particular brand chose to put in. Second, where we've written "not stated," that's deliberate — we're not going to guess a number that isn't on the label just to fill a table cell.
 

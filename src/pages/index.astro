@@ -18,7 +18,8 @@ const startHereGuides = CLUSTERS.map((cluster) =>
     .sort((a, b) => new Date(b.data.publishDate).valueOf() - new Date(a.data.publishDate).valueOf())[0]
 ).filter(Boolean);
 const heroProduct = PRODUCTS[0];
-const amazonProduct = GUIDE_PRODUCTS.find(p => p.isAmazon);
+// Our "best overall" pick, hidden if it's ever flagged unavailable.
+const topPick = GUIDE_PRODUCTS.find(p => p.quickPick === 'overall' && !p.unavailable);
 ---
 
 <Base
@@ -57,24 +58,25 @@ const amazonProduct = GUIDE_PRODUCTS.find(p => p.isAmazon);
 
   <div style="margin: 28px 0;">
     <a href="/where-to-buy/" class="btn">See where to buy jelly sticks in the UK →</a>
-    <p style="font-size: 13px; color: var(--text-muted); margin: 10px 0 0;">Compare BB LAB, FOODOLOGY, Cloo9, YIXO, NOW &amp; Amazon UK — delivery paths compared.</p>
+    <p style="font-size: 13px; color: var(--text-muted); margin: 10px 0 0;">Compare BB LAB, FOODOLOGY, Cloo9, YIXO, NOW Foods and HAMCHOROK: prices, doses and delivery.</p>
     <p style="font-size: 13px; color: var(--text-muted); margin: 6px 0 0;">New to collagen supplements generally? Start with our <a href="/collagen/">full collagen guide</a> — formats, types, and doses explained.</p>
   </div>
 
-  {amazonProduct && (
-    <div class="amazon-feature">
+  {topPick && (
+    <div class="product-feature">
       <ProductImage
-        name={amazonProduct.name}
-        brand={amazonProduct.brand}
-        retailer={amazonProduct.imageRetailer}
-        image={amazonProduct.image}
-        href={amazonProduct.ukPath[0].href}
+        name={topPick.name}
+        brand={topPick.brand}
+        retailer={topPick.imageRetailer}
+        image={topPick.image}
+        href={topPick.ukPath[0].href}
       />
-      <div class="amazon-feature__body">
-        <p class="amazon-feature__eyebrow">Available on Amazon UK</p>
-        <p class="amazon-feature__name">{amazonProduct.name}</p>
-        <p class="amazon-feature__meta">{amazonProduct.priceGBP} · {SITE.amazonDisclosure}</p>
-        <a class="btn" href={amazonProduct.ukPath[0].href} target="_blank" rel="noopener sponsored">Check on Amazon UK →</a>
+      <div class="product-feature__body">
+        <p class="product-feature__eyebrow">Our top pick overall</p>
+        <p class="product-feature__name">{topPick.name}</p>
+        <p class="product-feature__meta">{topPick.priceGBP}, checked September 2026 · 1,000mg fish collagen per stick · Ships from overseas</p>
+        <p class="product-feature__meta">Affiliate link: we may earn a small commission at no extra cost to you.</p>
+        <a class="btn" href={topPick.ukPath[0].href} target="_blank" rel="noopener sponsored">Check price at {topPick.ukPath[0].name} →</a>
       </div>
     </div>
   )}

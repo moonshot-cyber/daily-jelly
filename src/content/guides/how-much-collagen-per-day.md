@@ -3,6 +3,7 @@ title: "How Much Collagen Per Day? What 1,000mg, 2,000mg and 3,000mg Labels Actu
 excerpt: "The labels say milligrams; the trials used grams. Here's a plain comparison of what UK collagen products deliver against the doses that were actually studied — and why the meta-analyses say more isn't better."
 readTime: "6 min"
 publishDate: "2026-11-04"
+dateModified: "2026-12-27"
 cluster: types-and-ingredients
 draft: false
 faqs:
@@ -44,11 +45,11 @@ Here are the doses behind the major collagen trials cited across the research, a
 | NOW Foods Collagen Jelly Beauty Complex | 2,500mg (2.5g) | Bovine (VERISOL) |
 | Cloo9 Collagen Jelly | 5,000mg (5g) | Marine (fish) |
 | FOODOLOGY Collagen Centella Jelly | Not stated on listing | As labelled |
-| HAMCHOROK Rg+ Pomegranate | Not stated on listing | Marine (fish) |
+| HAMCHOROK Rg+ Pomegranate | 1,000mg (1g), stated on the box | Marine (fish) |
 
 YIXO is excluded from this table — it's a [vegan collagen-support blend](/guides/vegan-and-plant-based-collagen-jelly-sticks), not collagen itself, so a milligram comparison wouldn't be meaningful.
 
-A few things jump out. BB LAB's 1,000mg per stick is below the lowest dose used in any major published trial (2,500mg). NOW Foods' 2,500mg matches the VERISOL trials exactly — which makes sense, since it actually uses VERISOL as its collagen source. Cloo9's 5,000mg matches the runners' knee trial dose, the only product on this list where a single stick delivers the full studied amount for a joint-related outcome. Two products don't state a dose at all, which is itself worth knowing before you assume they're comparable.
+A few things jump out. The 1,000mg per stick in BB LAB and HAMCHOROK is below the lowest dose used in any major published trial (2,500mg). NOW Foods' 2,500mg matches the VERISOL trials exactly — which makes sense, since it actually uses VERISOL as its collagen source. Cloo9's 5,000mg matches the runners' knee trial dose, the only product on this list where a single stick delivers the full studied amount for a joint-related outcome. FOODOLOGY doesn't state a dose at all, which is itself worth knowing before you assume it's comparable.
 
 For a powder worked through the same way, see [how much collagen is in Elavate per serving](/guides/elavate-collagen-label-dose-price/).
 

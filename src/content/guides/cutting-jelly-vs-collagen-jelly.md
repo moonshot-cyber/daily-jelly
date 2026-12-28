@@ -3,6 +3,7 @@ title: "Cutting Jelly vs Collagen Jelly Sticks: Same Pouch, Different Job"
 excerpt: "TikTok treats them like one product. They aren't. Here's the split for UK shoppers — and why we only cover one of them as a purchase."
 readTime: "6 min"
 publishDate: "2026-09-09"
+dateModified: "2026-12-27"
 cluster: korean-imports
 ---
 
@@ -55,7 +56,7 @@ You don't need to recognise every brand — you need to read one line on the pac
 
 ## Shopping in the UK
 
-If it's the collagen side you're after, our [where-to-buy guide](/where-to-buy) compares six genuine, currently-available collagen jelly sticks with real UK delivery paths — YesStyle, direct-to-consumer UK sites, and one vetted Amazon UK listing. We don't carry a cutting-jelly buying guide, and we're not going to build one just because the format is trending — it sits outside what this site is set up to evaluate responsibly.
+If it's the collagen side you're after, our [where-to-buy guide](/where-to-buy) compares six genuine collagen jelly sticks, sold through YesStyle and direct-to-consumer UK sites. One, sold on Amazon UK, was unavailable there on 27 December 2026. We don't carry a cutting-jelly buying guide, and we're not going to build one just because the format is trending — it sits outside what this site is set up to evaluate responsibly.
 
 ## Claims and reality check
 
