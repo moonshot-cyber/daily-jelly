@@ -5,7 +5,7 @@ metaDescription: "Proto-Col Pure Collagen 120 capsules: 2,500mg VERISOL per four
 readTime: "6 min"
 publishDate: "2026-12-29"
 cluster: comparisons
-draft: true
+draft: false
 faqs:
   - q: "How much collagen is in one Proto-Col Pure Collagen capsule?"
     a: "About 625mg, but that's our arithmetic. The listings we read give 2,500mg of VERISOL collagen peptides per daily serving of four capsules and don't state a per-capsule figure. The '2500mg' in the product name is the four-capsule daily amount, not one capsule."
