@@ -1,0 +1,67 @@
+---
+// Product summary tile for single-product articles (see `product` in
+// src/content/config.ts). Text-only unless the article supplies an image
+// from an approved source; the image is hotlinked, never rehosted, credited,
+// and links to where it came from (for Amazon, back to the Amazon listing).
+import { SITE } from '../lib/config';
+
+interface Fact { label: string; value: string }
+interface Link { name: string; href: string; affiliate?: boolean; amazon?: boolean }
+interface Props {
+  name: string;
+  brand: string;
+  tested?: boolean;
+  facts: Fact[];
+  asOf: string;
+  image?: string;
+  imageCredit?: string;
+  imageHref?: string;
+  links?: Link[];
+}
+const { name, brand, tested = false, facts, asOf, image, imageCredit, imageHref, links = [] } = Astro.props;
+const rel = (l: Link) => (l.affiliate || l.amazon ? 'noopener sponsored' : 'noopener');
+const hasAmazon = links.some((l) => l.amazon) || (image && imageHref?.includes('amazon.'));
+const hasAffiliate = links.some((l) => l.affiliate || l.amazon);
+---
+
+<aside class="product-summary" aria-label={`${name} at a glance`}>
+  <div class="product-summary__media">
+    {image ? (
+      <a class="product-summary__photo" href={imageHref} target="_blank" rel={hasAmazon ? 'noopener sponsored' : 'noopener'}>
+        <img src={image} alt={`${name}, product photo from ${imageCredit}`} loading="eager" width={180} height={180} />
+        <span class="product-photo__credit">Image: {imageCredit}</span>
+      </a>
+    ) : (
+      <span class="photo-tile product-summary__tile" aria-hidden="true">{brand}</span>
+    )}
+  </div>
+
+  <div class="product-summary__body">
+    <p class="product-summary__eyebrow">At a glance</p>
+    <p class="product-summary__name">{name}</p>
+    {tested ? (
+      <span class="product-summary__badge product-summary__badge--tested">Used by us</span>
+    ) : (
+      <span class="product-summary__badge">Not tested by us · label and listings only</span>
+    )}
+
+    <dl class="product-summary__facts">
+      {facts.map((f) => (
+        <div><dt>{f.label}</dt><dd>{f.value}</dd></div>
+      ))}
+    </dl>
+
+    <p class="product-summary__asof">Prices and label as read {asOf}. Check the pack you buy.</p>
+
+    {links.length > 0 && (
+      <div class="product-summary__links">
+        {links.map((l, i) => (
+          <a class={i === 0 ? 'btn' : 'product-summary__alt'} href={l.href} target="_blank" rel={rel(l)}>
+            {i === 0 ? `See it at ${l.name}` : `Also at ${l.name}`}
+          </a>
+        ))}
+      </div>
+    )}
+    {hasAffiliate && <p class="product-summary__disclosure">{hasAmazon ? SITE.amazonDisclosure : 'Some links are affiliate links; see our disclosure.'}</p>}
+  </div>
+</aside>

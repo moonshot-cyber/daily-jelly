@@ -1,6 +1,7 @@
 ---
 import Base from '../../layouts/Base.astro';
 import EmailCapture from '../../components/EmailCapture.astro';
+import ProductSummary from '../../components/ProductSummary.astro';
 import { getCollection } from 'astro:content';
 import { SITE, CLUSTERS } from '../../lib/config';
 import { SHOW_DRAFTS } from '../../lib/preview.mjs';
@@ -85,6 +86,8 @@ const jsonLd = [articleSchema, breadcrumbSchema, ...(faqSchema ? [faqSchema] : [
     {guide.data.readTime} read · Published {guide.data.publishDate}
     {guide.data.dateModified && guide.data.dateModified !== guide.data.publishDate && ` · Updated ${guide.data.dateModified}`}
   </p>
+
+  {guide.data.product && <ProductSummary {...guide.data.product} />}
 
   <div class="post-body">
     <Content />

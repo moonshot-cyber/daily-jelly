@@ -6,6 +6,29 @@ readTime: "6 min"
 publishDate: "2027-01-01"
 cluster: comparisons
 draft: true
+product:
+  name: "Hunter & Gather Grass-Fed Collagen"
+  brand: "Hunter & Gather"
+  tested: false
+  asOf: "29 and 30 December 2026"
+  facts:
+    - label: "Format"
+      value: "Unflavoured bovine collagen powder, Type 1 & 3"
+    - label: "Pack"
+      value: "280g pouch (56 × 5g scoops)"
+    - label: "Serving"
+      value: "5g scoop; 10g a day recommended"
+    - label: "Price"
+      value: "£30.00 for 280g (brand); £18.00 for 140g (Waitrose)"
+    - label: "Per 10g day"
+      value: "About £0.68 to £1.29"
+    - label: "Per 1,000mg collagen protein"
+      value: "About £0.08 to £0.14"
+  links:
+    - name: "Hunter & Gather"
+      href: "https://hunterandgatherfoods.com/products/grass-fed-collagen-peptides-protein-powder"
+    - name: "Waitrose"
+      href: "https://www.waitrose.com/ecom/products/hunter-gather-grass-fed-bovine-collagen/973685-1-2"
 faqs:
   - q: "How much collagen is in a serving of Hunter & Gather Grass-Fed Collagen?"
     a: "The brand's page gives a 5g serving (one level tablespoon) of hydrolysed bovine collagen peptides, with 4.5g of protein, and recommends two servings, 10g, a day. The only ingredient is the collagen. Ocado's listing for the older 400g pack gives a 13g serving instead. We haven't tested it; these are the label figures."

@@ -31,6 +31,34 @@ const guides = defineCollection({
     // or fabricated image. Omit rather than invent one if nothing fits.
     image: z.string().optional(),
     imageCredit: z.string().optional(),
+    // Optional product summary tile, for articles about one specific product
+    // (brand reviews). Renders under the title, above the body. Facts only,
+    // copied from the article's own tables, never new claims. `tested` says
+    // whether we used the product ourselves; untested reviews show a visible
+    // "Not tested by us" badge. The image is optional and must come from an
+    // approved source: Amazon's own Associates tools (SiteStripe/PA API image,
+    // linking back to Amazon), the brand with permission, or our own photo.
+    // An image needs both imageCredit and imageHref (where it links) or the
+    // build fails; with no image the tile renders text-only.
+    product: z.object({
+      name: z.string(),
+      brand: z.string(),
+      tested: z.boolean().default(false),
+      facts: z.array(z.object({ label: z.string(), value: z.string() })).min(1).max(6),
+      asOf: z.string(),
+      image: z.string().url().optional(),
+      imageCredit: z.string().optional(),
+      imageHref: z.string().url().optional(),
+      links: z.array(z.object({
+        name: z.string(),
+        href: z.string().url(),
+        affiliate: z.boolean().default(false),
+        amazon: z.boolean().default(false),
+      })).max(3).optional(),
+    }).refine(
+      (p) => !p.image || (p.imageCredit && p.imageHref),
+      { message: 'product.image needs imageCredit and imageHref' },
+    ).optional(),
     // Optional FAQ block — single source of truth for both the visible FAQ
     // section on the page and its matching FAQPage JSON-LD, so the two can
     // never drift out of sync.
