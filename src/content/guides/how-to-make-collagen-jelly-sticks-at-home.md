@@ -5,7 +5,7 @@ metaDescription: "Homemade collagen jelly: how much collagen powder and gelatine
 readTime: "8 min"
 publishDate: "2026-12-30"
 cluster: common-questions
-draft: true
+draft: false
 faqs:
   - q: "Can you make collagen jelly sticks at home?"
     a: "Yes, in principle. Collagen powder (hydrolysed collagen peptides) doesn't set on its own, so you dissolve it in a liquid that you set with gelatine or agar, then cut it into equal pieces. The bought sticks set with plant and seaweed gums instead. We haven't made a batch ourselves, so this is worked out from pack directions and labels, not kitchen-tested."
