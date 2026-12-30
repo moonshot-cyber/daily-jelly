@@ -216,6 +216,8 @@ Daniel's decision, 2026-12-21: mine collagen communities for the questions real 
 
 **How a lead becomes a brief:** log it in the listening log below with source and date. A question seen in two or more separate threads or review sets may be briefed at low priority, with the Trends terms to check (the tasks run them under "Demand checks"); it moves up only once Search Console, Trends or autocomplete confirms UK demand. A new product from a ranking is briefed only if it can be bought in the UK (Ring 1) or fits an existing imports piece.
 
+**Mumsnet complaints become briefs (Daniel's decision, 2026-12-30).** A complaint or practical problem raised on Mumsnet (taste, smell, mixing, clumping, dose confusion, cost, format, "does it work" doubts) is briefed as a new article topic directly, without waiting for a second thread or a demand check, when: it sits inside "Content scope" (never weight loss or the health-sensitive/deferred rows); no live page or open brief already answers it (if one does, note it in that row or flag a refresh instead); and the brief can be researched from labels, listings, papers or regulators. Write it with status "needs research", name the thread number(s) as the source, list the Trends terms to check, and paraphrase the theme only: forum posts stay leads, never evidence. The first example is the tasteless collagen brief (2026-12-30). Other listening sources keep the two-thread rule above.
+
 ### Listening log
 
 | Date | Source | Lead (question or product) | Seen in | Action |
