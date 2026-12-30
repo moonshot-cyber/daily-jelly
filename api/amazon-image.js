@@ -51,8 +51,18 @@ async function getToken(id, secret) {
   return cachedToken;
 }
 
+// Preview deployments only: ?debug=1 returns the step that failed and
+// Amazon's error code/message as JSON instead of a 404, so the credentials
+// can be checked from a browser. Never shows the secret or the token.
+const DEBUG_ALLOWED = process.env.VERCEL_ENV === 'preview';
+let debugMode = false;
+
 function notFound(res, why) {
   if (why) console.error(`amazon-image: ${why}`);
+  if (debugMode) {
+    res.setHeader('Cache-Control', 'no-store');
+    return res.status(200).json({ ok: false, problem: why || 'invalid ASIN' });
+  }
   // Cache the miss briefly so a broken ASIN or lost access doesn't call the
   // API on every page view, but recovers within the hour.
   res.setHeader('Cache-Control', 'public, max-age=300, s-maxage=3600');
@@ -65,6 +75,7 @@ export default async function handler(req, res) {
     return res.status(405).send('Method not allowed');
   }
 
+  debugMode = DEBUG_ALLOWED && req.query && req.query.debug === '1';
   const asin = String((req.query && req.query.asin) || '').toUpperCase();
   if (!ASIN_PATTERN.test(asin)) return notFound(res);
 
@@ -103,6 +114,10 @@ export default async function handler(req, res) {
       return notFound(res, `no usable image for ${asin}: ${JSON.stringify(body && body.errors || null)}`);
     }
 
+    if (debugMode) {
+      res.setHeader('Cache-Control', 'no-store');
+      return res.status(200).json({ ok: true, asin, partnerTag, imageUrl: url });
+    }
     res.setHeader('Cache-Control', 'public, max-age=3600, s-maxage=82800');
     res.setHeader('Location', url);
     return res.status(302).end();
