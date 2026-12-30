@@ -24,11 +24,11 @@ faqs:
     a: "It varies widely. Of the six sticks we track in the UK, labelled doses range from 1,000mg (BB LAB and HAMCHOROK) to 5,000mg (Cloo9) per stick, while FOODOLOGY doesn't state an exact mg figure on the listing. NOW Foods sits in the middle at 2,500mg of VERISOL bovine collagen."
 ---
 
-Our current top pick overall is **BB LAB Pomegranate Collagen S** — the closest thing to the original Olive Young-famous jelly stick, with clearly labelled collagen and pomegranate amounts. But "best" depends on what you actually need: a UK-based brand, a vegan option or the highest dose.
+<div class="disclosure"><strong>Disclosure:</strong> some of the links to retailers on this page are affiliate links (the YesStyle and Stylevana ones). If you buy through one, we may earn a small commission at no extra cost to you. The Cloo9 and YIXO links are ordinary links that earn us nothing. We don't sell anything ourselves, and commission doesn't decide our picks. More in our <a href="/about/">affiliate disclosure</a>.</div>
+
+Our current top pick overall is <a href="https://www.awin1.com/cread.php?awinmid=15448&amp;awinaffid=3091169&amp;ued=https%3A%2F%2Fwww.yesstyle.com%2Fen%2Fnutrione-bb-lab-pomegranate-collagen-s-20g-x-14-sticks%2Finfo.html%2Fpid.1120234762" target="_blank" rel="sponsored noopener"><strong>BB LAB Pomegranate Collagen S</strong></a> — the closest thing to the original Olive Young-famous jelly stick, with clearly labelled collagen and pomegranate amounts. But "best" depends on what you actually need: a UK-based brand, a vegan option or the highest dose.
 
 Here are our current picks across six real sticks, each checked against the retailer's own listing. Four can be bought from the UK right now. NOW Foods was sold out at Welzo when we checked on 30 December 2026, and HAMCHOROK was unavailable on Amazon UK when we checked on 27 December 2026. If you're new to the format entirely, our [guide to what a collagen jelly stick actually is](/guides/what-are-korean-collagen-jelly-sticks/) covers the basics first.
-
-<div class="disclosure"><strong>Disclosure:</strong> some of the "Check price" links on this page are affiliate links (the YesStyle and Stylevana ones). If you buy through one, we may earn a small commission at no extra cost to you. The Cloo9 and YIXO links are ordinary links that earn us nothing. We don't sell anything ourselves, and commission doesn't decide our picks. More in our <a href="/about/">affiliate disclosure</a>.</div>
 
 ## Quick comparison
 
