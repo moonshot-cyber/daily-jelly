@@ -46,6 +46,12 @@ const guides = defineCollection({
       tested: z.boolean().default(false),
       facts: z.array(z.object({ label: z.string(), value: z.string() })).min(1).max(6),
       asOf: z.string(),
+      // Amazon UK ASIN. When set, the tile shows Amazon's current product
+      // image via api/amazon-image.js (Creators API, fetched at request time,
+      // never stored), linked to the Amazon listing with our Associates tag.
+      // Falls back to the text tile if the API can't supply one. Takes
+      // precedence over `image`.
+      asin: z.string().regex(/^[A-Z0-9]{10}$/, 'asin must be a 10-character Amazon ASIN').optional(),
       image: z.string().url().optional(),
       imageCredit: z.string().optional(),
       imageHref: z.string().url().optional(),
@@ -58,6 +64,9 @@ const guides = defineCollection({
     }).refine(
       (p) => !p.image || (p.imageCredit && p.imageHref),
       { message: 'product.image needs imageCredit and imageHref' },
+    ).refine(
+      (p) => !p.image || !/amazon|media-amazon/.test(p.image),
+      { message: 'Amazon images must use product.asin, not product.image' },
     ).optional(),
     // Optional FAQ block — single source of truth for both the visible FAQ
     // section on the page and its matching FAQPage JSON-LD, so the two can

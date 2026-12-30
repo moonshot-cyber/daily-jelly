@@ -885,3 +885,4 @@ img {
   .product-summary__tile, .product-summary__photo img { width: 130px; height: 130px; font-size: 14px; }
   .product-summary__facts { grid-template-columns: 1fr; }
 }
+.product-summary [hidden] { display: none !important; }

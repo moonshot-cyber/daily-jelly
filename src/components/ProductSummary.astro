@@ -3,7 +3,7 @@
 // src/content/config.ts). Text-only unless the article supplies an image
 // from an approved source; the image is hotlinked, never rehosted, credited,
 // and links to where it came from (for Amazon, back to the Amazon listing).
-import { SITE } from '../lib/config';
+import { SITE, AMAZON_ASSOCIATES_TAG } from '../lib/config';
 
 interface Fact { label: string; value: string }
 interface Link { name: string; href: string; affiliate?: boolean; amazon?: boolean }
@@ -13,20 +13,39 @@ interface Props {
   tested?: boolean;
   facts: Fact[];
   asOf: string;
+  asin?: string;
   image?: string;
   imageCredit?: string;
   imageHref?: string;
   links?: Link[];
 }
-const { name, brand, tested = false, facts, asOf, image, imageCredit, imageHref, links = [] } = Astro.props;
+const { name, brand, tested = false, facts, asOf, asin, image, imageCredit, imageHref, links = [] } = Astro.props;
+const amazonHref = asin ? `https://www.amazon.co.uk/dp/${asin}?tag=${AMAZON_ASSOCIATES_TAG}` : undefined;
 const rel = (l: Link) => (l.affiliate || l.amazon ? 'noopener sponsored' : 'noopener');
-const hasAmazon = links.some((l) => l.amazon) || (image && imageHref?.includes('amazon.'));
-const hasAffiliate = links.some((l) => l.affiliate || l.amazon);
+const hasAmazon = Boolean(asin) || links.some((l) => l.amazon) || Boolean(image && imageHref?.includes('amazon.'));
+const hasAffiliate = hasAmazon || links.some((l) => l.affiliate || l.amazon);
 ---
 
 <aside class="product-summary" aria-label={`${name} at a glance`}>
   <div class="product-summary__media">
-    {image ? (
+    {asin ? (
+      <>
+        {/* Image link comes from api/amazon-image.js at request time. If it
+            fails (404), swap to the text tile; no broken image shows. */}
+        <a class="product-summary__photo" href={amazonHref} target="_blank" rel="noopener sponsored">
+          <img
+            src={`/api/amazon-image?asin=${asin}`}
+            alt={`${name}, product photo from Amazon`}
+            loading="eager"
+            width={180}
+            height={180}
+            onerror="var a=this.closest('a');a.hidden=true;a.nextElementSibling.hidden=false;"
+          />
+          <span class="product-photo__credit">Image: Amazon</span>
+        </a>
+        <span class="photo-tile product-summary__tile" aria-hidden="true" hidden>{brand}</span>
+      </>
+    ) : image ? (
       <a class="product-summary__photo" href={imageHref} target="_blank" rel={hasAmazon ? 'noopener sponsored' : 'noopener'}>
         <img src={image} alt={`${name}, product photo from ${imageCredit}`} loading="eager" width={180} height={180} />
         <span class="product-photo__credit">Image: {imageCredit}</span>
