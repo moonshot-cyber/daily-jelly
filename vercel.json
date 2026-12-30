@@ -1,3 +1,11 @@
 {
-  "trailingSlash": true
+  "trailingSlash": true,
+  "redirects": [
+    {
+      "source": "/:path(.*)",
+      "has": [{ "type": "host", "value": "www.dailyjelly.co.uk" }],
+      "destination": "https://dailyjelly.co.uk/:path",
+      "permanent": true
+    }
+  ]
 }
