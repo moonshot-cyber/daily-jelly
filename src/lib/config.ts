@@ -49,6 +49,12 @@ export const CLUSTERS = [
     slug: 'comparisons',
     name: 'Buying Comparisons',
     intro: 'Jelly sticks measured against the formats, brands and categories already established in the UK.',
+    // Optional link shown first under the intro on page 1 of the hub only.
+    leadLink: {
+      href: '/guides/best-collagen-jelly-sticks-uk/',
+      text: 'the best collagen jelly sticks in the UK',
+      prefix: 'Shopping for jelly sticks? See our picks of',
+    },
     // Optional link shown under the intro on page 1 of the hub only.
     featuredLink: {
       href: '/guides/elavate-collagen-label-dose-price/',
