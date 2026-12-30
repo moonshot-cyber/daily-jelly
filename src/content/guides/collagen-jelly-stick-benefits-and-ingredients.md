@@ -56,4 +56,4 @@ Two things worth flagging about this table. First, a higher number isn't automat
 
 ## The bottom line
 
-None of this tells you whether any specific product "works" beyond the general evidence covered in our [does it actually work](/guides/do-collagen-jelly-sticks-actually-work) piece. What it should do is let you compare products by what's actually in them rather than by packaging alone — a 5,000mg marine collagen stick and a 1,000mg one are not the same purchase, even if both call themselves "collagen jelly."
+None of this tells you whether any specific product "works" beyond the general evidence covered in our [does it actually work](/guides/do-collagen-jelly-sticks-actually-work) piece. What it should do is let you compare products by what's actually in them rather than by packaging alone — a 5,000mg marine collagen stick and a 1,000mg one are not the same purchase, even if both call themselves "collagen jelly." If you're ready to compare products, see our picks of the [best collagen jelly sticks in the UK](/guides/best-collagen-jelly-sticks-uk/).

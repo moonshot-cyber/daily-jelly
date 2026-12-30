@@ -7,7 +7,7 @@ dateModified: "2026-12-27"
 cluster: types-and-ingredients
 ---
 
-Our [where-to-buy guide](/where-to-buy) is built for comparing specs and buying. This is the more opinionated version — six real products, what we actually think of each, and who should skip them.
+Our [where-to-buy guide](/where-to-buy) is built for comparing specs and buying, and our picks of the [best collagen jelly sticks in the UK](/guides/best-collagen-jelly-sticks-uk/) give the short version by category. This is the more opinionated version — six real products, what we actually think of each, and who should skip them.
 
 ## BB LAB Pomegranate Collagen S — the one to start with
 
