@@ -135,13 +135,17 @@ export const GUIDE_PRODUCTS = [
     dose: '~1,000mg fish collagen + 18,600mg pomegranate concentrate per stick (as labelled)',
     doseMgPerStick: 1000,
     dailyUse: '1 stick a day',
-    priceGBP: '£18–24 per pack of 14',
+    // 31 December 2026: the single 14-stick pack was temporarily out of stock
+    // at YesStyle, so Stylevana's three-pack set leads. When YesStyle restocks,
+    // put it back first and restore the single-pack price wording here, on the
+    // homepage and in best-collagen-jelly-sticks-uk.
+    priceGBP: 'Set of three 14-stick packs €56.39 at Stylevana (was €70.53), 31 December 2026. Single 14-stick pack temporarily out of stock at YesStyle; last seen at £18–24',
     priceLowGBP: 18,
     priceHighGBP: 24,
-    pricePerServing: '~£1.30–1.70 per stick',
+    pricePerServing: 'About €1.34 per stick in the Stylevana set (single pack ~£1.30–1.70)',
     ukPath: [
-      { name: 'YesStyle', href: 'https://www.awin1.com/cread.php?awinmid=15448&awinaffid=3091169&ued=https%3A%2F%2Fwww.yesstyle.com%2Fen%2Fnutrione-bb-lab-pomegranate-collagen-s-20g-x-14-sticks%2Finfo.html%2Fpid.1120234762' },
-      { name: 'Stylevana', href: 'https://www.awin1.com/cread.php?awinmid=106621&awinaffid=3091169&ued=https%3A%2F%2Fwww.stylevana.com%2Fen_EU%2Fbb-lab-pomegranate-collagen-s-20g-14-packets-3ea-set.html' },
+      { name: 'Stylevana (set of three 14-stick packs)', href: 'https://www.awin1.com/cread.php?awinmid=106621&awinaffid=3091169&ued=https%3A%2F%2Fwww.stylevana.com%2Fen_EU%2Fbb-lab-pomegranate-collagen-s-20g-14-packets-3ea-set.html' },
+      { name: 'YesStyle (single pack, temporarily out of stock)', href: 'https://www.awin1.com/cread.php?awinmid=15448&awinaffid=3091169&ued=https%3A%2F%2Fwww.yesstyle.com%2Fen%2Fnutrione-bb-lab-pomegranate-collagen-s-20g-x-14-sticks%2Finfo.html%2Fpid.1120234762' },
     ],
     pros: [
       'The Olive Young–famous format — closest thing to "the original" Korean jelly stick',
@@ -149,6 +153,7 @@ export const GUIDE_PRODUCTS = [
     ],
     cons: [
       'No UK high-street stockist — international checkout either way',
+      'Single 14-stick pack temporarily out of stock at YesStyle on 31 December 2026; Stylevana\'s set is three packs (42 sticks), priced in euros',
       'Contains fish collagen — worth checking against any allergy',
     ],
     image: 'https://d1flfk77wl2xk4.cloudfront.net/Assets/19/869/XXL_p0189986919.jpg',
@@ -164,10 +169,10 @@ export const GUIDE_PRODUCTS = [
     packSize: '10 sticks, 25g each',
     dose: "Collagen peptides + Centella Asiatica extract — we couldn't confirm an exact mg figure from the listing, check the pack",
     dailyUse: '1 stick a day',
-    priceGBP: '£14–22 per pack of 10',
-    priceLowGBP: 14,
-    priceHighGBP: 22,
-    pricePerServing: '~£1.40–2.20 per stick',
+    priceGBP: '£14.40 per pack of 10 at YesStyle on 31 December 2026, on a discount from £18.37',
+    priceLowGBP: 14.40,
+    priceHighGBP: 18.37,
+    pricePerServing: '~£1.44 per stick (~£1.84 at the full price)',
     ukPath: [
       { name: 'YesStyle', href: 'https://www.awin1.com/cread.php?awinmid=15448&awinaffid=3091169&ued=https%3A%2F%2Fwww.yesstyle.com%2Fen%2Ffoodology-collagen-centella-jelly-25g-x-10-sticks%2Finfo.html%2Fpid.1134977380' },
     ],
@@ -244,14 +249,17 @@ export const GUIDE_PRODUCTS = [
     slug: 'now-foods-collagen-jelly-beauty-complex',
     name: 'NOW Foods Collagen Jelly Beauty Complex',
     brand: 'NOW Foods',
-    bestFor: 'Best from a retailer you already trust',
+    bestFor: 'Best from a retailer you already trust, but sold out at Welzo',
+    // Welzo showed both flavours sold out on 30 and 31 December 2026. If it
+    // restocks, delete this flag and restore the price and bestFor wording.
+    unavailable: true,
     quickPick: false,
     type: 'Bovine collagen (VERISOL)',
     packSize: '10 sticks (Sweet Orange or Sweet Plum)',
     dose: '2.5g hydrolysed bovine collagen (Types I & III, VERISOL) per stick, as labelled',
     doseMgPerStick: 2500,
     dailyUse: '1 stick a day',
-    priceGBP: '£16.03 per pack of 10',
+    priceGBP: 'Sold out at Welzo on 31 December 2026. Last seen at £16.03 per pack of 10',
     priceLowGBP: 16.03,
     priceHighGBP: 16.03,
     pricePerServing: '~£1.60 per stick',
@@ -263,6 +271,7 @@ export const GUIDE_PRODUCTS = [
       'Bought from a UK pharmacy-style retailer, not an international K-beauty importer',
     ],
     cons: [
+      'Sold out: Welzo showed both flavours as sold out on 31 December 2026, with no restock date',
       'Bovine, not marine, collagen — a different source if that matters to you',
       "Less of the Korean 'inner beauty snack' framing — closer to a conventional supplement in jelly form",
     ],
