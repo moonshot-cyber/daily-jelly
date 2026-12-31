@@ -4,14 +4,14 @@ excerpt: "Our current top picks across six real, currently-available collagen je
 metaDescription: "Six collagen jelly sticks you can buy in the UK, compared on dose, collagen type, price per stick and delivery, with picks for overall, vegan, high-dose and value."
 readTime: "6 min"
 publishDate: "2026-09-24"
-dateModified: "2026-12-30"
+dateModified: "2026-12-31"
 cluster: comparisons
 image: "https://d1flfk77wl2xk4.cloudfront.net/Assets/19/869/XXL_p0189986919.jpg"
 imageCredit: "YesStyle"
 draft: false
 faqs:
   - q: "What is the best collagen jelly stick overall in the UK?"
-    a: "BB LAB Pomegranate Collagen S — the Olive Young-famous format, closest to the original Korean jelly stick, with clearly labelled fish collagen and pomegranate concentrate amounts. £18–24 for a 14-stick pack, sold via YesStyle and Stylevana."
+    a: "BB LAB Pomegranate Collagen S — the Olive Young-famous format, closest to the original Korean jelly stick, with clearly labelled fish collagen and pomegranate concentrate amounts. The single 14-stick pack (£18–24 when we last saw a price) was temporarily out of stock at YesStyle on 31 December 2026. Stylevana had a set of three 14-stick packs (42 sticks) in stock the same day, at €56.39, reduced from €70.53: about €1.34 a stick."
   - q: "What's the best vegan collagen jelly stick in the UK?"
     a: "YIXO Vegan Collagen Jelly — a UK-based brand selling direct, £26 for a 21-jelly pack. It's a plant-based collagen-support blend (Vitamin C and hyaluronic acid), not real collagen, since no plant source of animal collagen exists."
   - q: "Which collagen jelly stick is best for face and skin in the UK?"
@@ -26,9 +26,9 @@ faqs:
 
 <div class="disclosure"><strong>Disclosure:</strong> some of the links to retailers on this page are affiliate links (the YesStyle and Stylevana ones). If you buy through one, we may earn a small commission at no extra cost to you. The Cloo9 and YIXO links are ordinary links that earn us nothing. We don't sell anything ourselves, and commission doesn't decide our picks. More in our <a href="/about/">affiliate disclosure</a>.</div>
 
-Our current top pick overall is <a href="https://www.awin1.com/cread.php?awinmid=15448&amp;awinaffid=3091169&amp;ued=https%3A%2F%2Fwww.yesstyle.com%2Fen%2Fnutrione-bb-lab-pomegranate-collagen-s-20g-x-14-sticks%2Finfo.html%2Fpid.1120234762" target="_blank" rel="sponsored noopener"><strong>BB LAB Pomegranate Collagen S</strong></a> — the closest thing to the original Olive Young-famous jelly stick, with clearly labelled collagen and pomegranate amounts. But "best" depends on what you actually need: a UK-based brand, a vegan option or the highest dose.
+Our current top pick overall is <a href="https://www.awin1.com/cread.php?awinmid=106621&amp;awinaffid=3091169&amp;ued=https%3A%2F%2Fwww.stylevana.com%2Fen_EU%2Fbb-lab-pomegranate-collagen-s-20g-14-packets-3ea-set.html" target="_blank" rel="sponsored noopener"><strong>BB LAB Pomegranate Collagen S</strong></a> — the closest thing to the original Olive Young-famous jelly stick, with clearly labelled collagen and pomegranate amounts. Its single 14-stick pack was temporarily out of stock at YesStyle on 31 December 2026, so for now that link goes to Stylevana, which had a set of three 14-stick packs in stock at €56.39 (reduced from €70.53). But "best" depends on what you actually need: a UK-based brand, a vegan option or the highest dose.
 
-Here are our current picks across six real sticks, each checked against the retailer's own listing. Four can be bought from the UK right now. NOW Foods was sold out at Welzo when we checked on 30 December 2026, and HAMCHOROK was unavailable on Amazon UK when we checked on 27 December 2026. If you're new to the format entirely, our [guide to what a collagen jelly stick actually is](/guides/what-are-korean-collagen-jelly-sticks/) covers the basics first.
+Here are our current picks across six real sticks, each checked against the retailer's own listing. Four can be bought from the UK right now, though BB LAB only as Stylevana's three-pack set at the moment. NOW Foods was still sold out at Welzo when we checked on 31 December 2026, and HAMCHOROK was unavailable on Amazon UK when we checked on 27 December 2026. If you're new to the format entirely, our [guide to what a collagen jelly stick actually is](/guides/what-are-korean-collagen-jelly-sticks/) covers the basics first.
 
 ## Quick comparison
 
@@ -37,8 +37,8 @@ Here are our current picks across six real sticks, each checked against the reta
 <tr><th>Product</th><th>Collagen type</th><th>Dose per stick</th><th>Pack</th><th>Price (per stick)</th></tr>
 </thead>
 <tbody>
-<tr><td>BB LAB Pomegranate Collagen S<br><a href="https://www.awin1.com/cread.php?awinmid=15448&amp;awinaffid=3091169&amp;ued=https%3A%2F%2Fwww.yesstyle.com%2Fen%2Fnutrione-bb-lab-pomegranate-collagen-s-20g-x-14-sticks%2Finfo.html%2Fpid.1120234762" target="_blank" rel="sponsored noopener">Check price →</a></td><td>Marine (fish)</td><td>~1,000mg</td><td>14 sticks</td><td>£18–24 (~£1.30–1.70)</td></tr>
-<tr><td>FOODOLOGY Collagen Centella Jelly<br><a href="https://www.awin1.com/cread.php?awinmid=15448&amp;awinaffid=3091169&amp;ued=https%3A%2F%2Fwww.yesstyle.com%2Fen%2Ffoodology-collagen-centella-jelly-25g-x-10-sticks%2Finfo.html%2Fpid.1134977380" target="_blank" rel="sponsored noopener">Check price →</a></td><td>Collagen peptides</td><td>Not stated</td><td>10 sticks</td><td>£14–22 (~£1.40–2.20)</td></tr>
+<tr><td>BB LAB Pomegranate Collagen S<br><a href="https://www.awin1.com/cread.php?awinmid=106621&amp;awinaffid=3091169&amp;ued=https%3A%2F%2Fwww.stylevana.com%2Fen_EU%2Fbb-lab-pomegranate-collagen-s-20g-14-packets-3ea-set.html" target="_blank" rel="sponsored noopener">Three-pack set at Stylevana →</a><br><span style="font-weight:400">Single pack out of stock at YesStyle</span></td><td>Marine (fish)</td><td>~1,000mg</td><td>14 sticks (set: 3 × 14)</td><td>Set: €56.39 (~€1.34); single pack was £18–24 (~£1.30–1.70)</td></tr>
+<tr><td>FOODOLOGY Collagen Centella Jelly<br><a href="https://www.awin1.com/cread.php?awinmid=15448&amp;awinaffid=3091169&amp;ued=https%3A%2F%2Fwww.yesstyle.com%2Fen%2Ffoodology-collagen-centella-jelly-25g-x-10-sticks%2Finfo.html%2Fpid.1134977380" target="_blank" rel="sponsored noopener">Check price →</a></td><td>Collagen peptides</td><td>Not stated</td><td>10 sticks</td><td>£14.40, down from £18.37 (~£1.44)</td></tr>
 <tr><td>Cloo9 Collagen Jelly<br><a href="https://www.cloo9.com/products/collagen-jelly-peach" target="_blank" rel="noopener">Check price →</a></td><td>Marine (Type I)</td><td>5,000mg</td><td>28 sticks</td><td>£64 (~£2.29)</td></tr>
 <tr><td>YIXO Vegan Collagen Jelly<br><a href="https://yixo.co.uk/pages/collagen-jelly" target="_blank" rel="noopener">Check price →</a></td><td>Plant-based blend</td><td>N/A (blend)</td><td>21 jellies</td><td>£26 (~£1.24, ×3 a day)</td></tr>
 <tr><td>NOW Foods Collagen Jelly<br><span style="font-weight:400">Sold out at Welzo</span></td><td>Bovine (VERISOL)</td><td>2,500mg</td><td>10 sticks</td><td>£16.03 (~£1.60)</td></tr>
@@ -46,21 +46,23 @@ Here are our current picks across six real sticks, each checked against the reta
 </tbody>
 </table>
 
-Prices checked 30 December 2026 for Cloo9 (£64), YIXO (£26) and NOW Foods (£16.03 at Welzo, but sold out in both flavours). YesStyle wouldn't load for us, so the BB LAB and FOODOLOGY bands are still from September 2026; HAMCHOROK's stock and dose were checked on 27 December 2026. Always re-check the live price before buying. For the full cost-per-1,000mg breakdown against powders and liquid sachets, see our [UK collagen price index](/collagen-price-index/).
+Prices checked 30 December 2026 for Cloo9 (£64) and YIXO (£26). On 31 December 2026: FOODOLOGY was £14.40 at YesStyle on a discount from £18.37; BB LAB's single 14-stick pack was temporarily out of stock at YesStyle (its £18–24 band is from September 2026), and Stylevana's set of three 14-stick packs was €56.39, reduced from €70.53, priced in euros on its EU storefront; NOW Foods was still sold out at Welzo (last price £16.03). HAMCHOROK's stock and dose were checked on 27 December 2026. Always re-check the live price before buying. For the full cost-per-1,000mg breakdown against powders and liquid sachets, see our [UK collagen price index](/collagen-price-index/).
 
 ## Best overall: BB LAB Pomegranate Collagen S
 
-£18–24 for 14 sticks · Marine (fish) collagen · ~1,000mg per stick
+Single 14-stick pack temporarily out of stock at YesStyle (31 December 2026) · Set of three 14-stick packs €56.39 at Stylevana · Marine (fish) collagen · ~1,000mg per stick
 
 The Olive Young-famous format — the closest thing to "the original" Korean jelly stick. Fish collagen and pomegranate concentrate amounts are clearly labelled (~1,000mg fish collagen + 18,600mg pomegranate concentrate per stick), which is more transparency than most Korean imports offer. No UK high-street stockist, so it's an international checkout via YesStyle or Stylevana either way.
 
-<a href="https://www.awin1.com/cread.php?awinmid=15448&amp;awinaffid=3091169&amp;ued=https%3A%2F%2Fwww.yesstyle.com%2Fen%2Fnutrione-bb-lab-pomegranate-collagen-s-20g-x-14-sticks%2Finfo.html%2Fpid.1120234762" target="_blank" rel="sponsored noopener">Check price at YesStyle</a> · <a href="https://www.awin1.com/cread.php?awinmid=106621&amp;awinaffid=3091169&amp;ued=https%3A%2F%2Fwww.stylevana.com%2Fen_EU%2Fbb-lab-pomegranate-collagen-s-20g-14-packets-3ea-set.html" target="_blank" rel="sponsored noopener">Check price at Stylevana</a>
+**Stock and price (31 December 2026):** YesStyle showed the single 14-stick pack as temporarily out of stock. Stylevana had its own set of three 14-stick packs (42 sticks) in stock at €56.39, reduced from €70.53, which is about €18.80 a pack or €1.34 a stick. Stylevana prices it in euros on its EU storefront, so the sterling amount depends on the exchange rate at checkout. A three-pack is six weeks at one a day: a bigger outlay than a single pack if you only want to try it.
+
+<a href="https://www.awin1.com/cread.php?awinmid=106621&amp;awinaffid=3091169&amp;ued=https%3A%2F%2Fwww.stylevana.com%2Fen_EU%2Fbb-lab-pomegranate-collagen-s-20g-14-packets-3ea-set.html" target="_blank" rel="sponsored noopener">Check price at Stylevana (set of three 14-stick packs)</a> · <a href="https://www.awin1.com/cread.php?awinmid=15448&amp;awinaffid=3091169&amp;ued=https%3A%2F%2Fwww.yesstyle.com%2Fen%2Fnutrione-bb-lab-pomegranate-collagen-s-20g-x-14-sticks%2Finfo.html%2Fpid.1120234762" target="_blank" rel="sponsored noopener">Check stock at YesStyle (single pack)</a>
 
 The 1,000mg dose is on the lower end compared to Cloo9 or NOW Foods, but BB LAB is what started the format's popularity — it's the one you'll see in every Korean beauty haul video.
 
 ## Best for UK retailer choice: FOODOLOGY Collagen Centella Jelly
 
-£14–22 for 10 sticks · Collagen peptides + Centella Asiatica
+£14.40 for 10 sticks at YesStyle on 31 December 2026, on a discount from £18.37 · Collagen peptides + Centella Asiatica
 
 Stocked across several Korean-beauty resellers, so easier to find in stock than most. The standout ingredient alongside the collagen is Centella Asiatica, a well-known K-beauty skin-soothing botanical. We couldn't confirm an exact mg collagen dose from the listing — check the pack when it arrives.
 
