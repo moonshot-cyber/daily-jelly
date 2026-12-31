@@ -1,5 +1,5 @@
 ---
-title: "Collagen Face Masks: Does Any of Them Get Collagen Into Your Skin?"
+title: "Collagen Face Masks: Do Any of Them Get Collagen Into Your Skin?"
 excerpt: "Medicube's peel-off mask, Biodance's gel masks, mists and eye patches, and the homemade gelatine kind all promise collagen for your face. None of them can get intact collagen into your skin, and some contain very little of it to begin with."
 metaDescription: "Do collagen face masks work? Medicube, Biodance and DIY gelatine masks checked against their own ingredient lists and the skin-penetration evidence."
 readTime: "5 min"
