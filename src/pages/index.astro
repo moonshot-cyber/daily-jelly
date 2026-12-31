@@ -17,6 +17,14 @@ const startHereGuides = CLUSTERS.map((cluster) =>
     .filter((g) => g.data.cluster === cluster.slug)
     .sort((a, b) => new Date(b.data.publishDate).valueOf() - new Date(a.data.publishDate).valueOf())[0]
 ).filter(Boolean);
+// Latest articles: the newest published guides, so a new post is always
+// visible on the homepage. Skips anything already shown in "Start here",
+// so the two sections never repeat a card.
+const startHereSlugs = new Set(startHereGuides.map((g) => g.slug));
+const latestGuides = guides
+  .filter((g) => !startHereSlugs.has(g.slug))
+  .sort((a, b) => new Date(b.data.publishDate).valueOf() - new Date(a.data.publishDate).valueOf())
+  .slice(0, 6);
 const heroProduct = PRODUCTS[0];
 // Our "best overall" pick, hidden if it's ever flagged unavailable.
 const topPick = GUIDE_PRODUCTS.find(p => p.quickPick === 'overall' && !p.unavailable);
@@ -90,5 +98,16 @@ const topPick = GUIDE_PRODUCTS.find(p => p.quickPick === 'overall' && !p.unavail
       <GuideCard slug={guide.slug} title={guide.data.title} excerpt={guide.data.excerpt} readTime={guide.data.readTime} />
     ))}
   </div>
+  {latestGuides.length > 0 && (
+    <>
+      <h2 style="font-size: 22px; margin: 32px 0 16px;">Latest articles</h2>
+      <div>
+        {latestGuides.map(guide => (
+          <GuideCard slug={guide.slug} title={guide.data.title} excerpt={guide.data.excerpt} readTime={guide.data.readTime} />
+        ))}
+      </div>
+      <p style="margin: 20px 0 0;"><a href="/guides/latest/" class="btn btn--outline">All articles, newest first →</a></p>
+    </>
+  )}
   <p style="margin: 20px 0 0;"><a href="/guides/" class="btn btn--outline">See all guides →</a></p>
 </Base>
