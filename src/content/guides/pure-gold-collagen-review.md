@@ -5,7 +5,7 @@ metaDescription: "Pure Gold Collagen 50ml shots: label, price per bottle and per
 readTime: "7 min"
 publishDate: "2026-12-31"
 cluster: comparisons
-draft: true
+draft: false
 faqs:
   - q: "How much collagen is in a Pure Gold Collagen shot?"
     a: "The brand's UK page states 5,000mg of hydrolysed marine (fish) collagen per 50ml bottle, taken once a day. A separate product, Pure Plus, states 8,000mg per 50ml. We haven't tested either; these are the label figures."
