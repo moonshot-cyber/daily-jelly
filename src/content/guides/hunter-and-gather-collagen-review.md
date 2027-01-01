@@ -5,7 +5,7 @@ metaDescription: "Hunter & Gather Grass-Fed Collagen: the label, price per servi
 readTime: "6 min"
 publishDate: "2027-01-01"
 cluster: comparisons
-draft: true
+draft: false
 product:
   name: "Hunter & Gather Grass-Fed Collagen"
   brand: "Hunter & Gather"
