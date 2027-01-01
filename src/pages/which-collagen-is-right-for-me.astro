@@ -29,6 +29,7 @@ const sourceLabel: Record<string, string> = {
   mixed: 'Mixed sources',
   'plant-blend': 'Plant-based blend (no collagen)',
 };
+const brandFromLabel: Record<string, string> = { korea: 'Korea', uk: 'UK', us: 'US', nz: 'New Zealand' };
 const buyAtLabel: Record<string, string> = {
   supermarket: 'Supermarket',
   'high-street': 'High street',
@@ -187,6 +188,16 @@ const jsonLd = [
         </select>
       </label>
       <label class="finder__field">
+        <span>Brand from</span>
+        <select name="brandfrom">
+          <option value="any" selected>Anywhere</option>
+          <option value="korea">Korea</option>
+          <option value="uk">UK</option>
+          <option value="us">US</option>
+          <option value="nz">New Zealand</option>
+        </select>
+      </label>
+      <label class="finder__field">
         <span>Where to buy</span>
         <select name="buy">
           <option value="any" selected>Anywhere, including Korea</option>
@@ -195,7 +206,7 @@ const jsonLd = [
         </select>
       </label>
       <label class="finder__field">
-        <span>What's in it</span>
+        <span>Added ingredients</span>
         <select name="ingredients">
           <option value="any" selected>Don't mind</option>
           <option value="plain">Plain collagen only</option>
@@ -343,6 +354,7 @@ const jsonLd = [
           data-own={p.noWaterNeeded ? '1' : '0'}
           data-flavour={flav}
           data-source={p.source ?? 'unknown'}
+          data-brandfrom={p.brandFrom ?? 'unknown'}
           data-gluten={p.glutenFree === true ? '1' : '0'}
           data-allergens={[...p.allergens.contains, ...p.allergens.mayContain, ...(p.source === 'marine' || p.source === 'mixed' ? ['fish'] : [])].join(' ')}
           data-halal={p.halal === 'brand-states' ? '1' : '0'}
@@ -384,6 +396,7 @@ const jsonLd = [
             <div><dt>What else is in it</dt><dd>{p.singleIngredient === true ? 'Collagen only' : p.extras ?? 'Not stated'}{p.sweetenerNote ? ` · ${p.sweetenerNote}` : ''}</dd></div>
             <div><dt>Allergens</dt><dd>{allergenText(p)}</dd></div>
             <div><dt>Dietary</dt><dd>{dietaryText(p)}</dd></div>
+            <div><dt>Brand from</dt><dd>{p.brandFrom ? brandFromLabel[p.brandFrom] : 'Not confirmed'}{p.brandFromNote ? ` · ${p.brandFromNote}` : ''}</dd></div>
             <div><dt>Where to buy</dt><dd>{p.buyAt.map((b) => buyAtLabel[b]).join(', ')}</dd></div>
           </dl>
           {p.cautions && p.cautions.length > 0 && (
@@ -416,6 +429,7 @@ const jsonLd = [
       <li><strong>Skin or joints.</strong> Every product here is a collagen peptide product; joint-specific capsules (undenatured Type II) are a different kind of product at a much smaller dose, and aren't listed. Our guide to <a href="/guides/collagen-for-joints-vs-collagen-for-skin/">collagen for joints vs skin</a> explains the difference.</li>
       <li><strong>Reviews and star ratings.</strong> We don't show them. Ratings on Trustpilot are for a company, not a product, and often cover delivery and service; Amazon doesn't allow its ratings to be copied onto other sites. Each product's retailer page shows its own reviews.</li>
       <li><strong>Prices change.</strong> Each card says when its prices were read. Check the retailer before you buy.</li>
+      <li><strong>Brand from vs where to buy.</strong> "Brand from" is where the company is based; "Where to buy" is how you get it in the UK. A Korean brand can be bought from a UK-facing shop, and a UK brand's collagen can come from cattle or fish farmed elsewhere (see each card's Source line). Where we haven't confirmed a brand's home, the card says so and the filter leaves it out.</li>
       <li><strong>Allergens.</strong> Each card shows what the label or listings say. Many products have no full allergen statement, so the allergy filter can only hide products known to contain or possibly contain an allergen; it can't confirm the rest are safe. The printed pack is what applies.</li>
       <li><strong>Gluten-free and halal.</strong> These filters only include products where the label, listing or brand says so; "not stated" doesn't mean a product contains gluten or isn't halal. If you have coeliac disease or an allergy, check the printed pack, which is the one that applies.</li>
       <li><strong>Before you start.</strong> If you're pregnant, breastfeeding or take any medication, ask a pharmacist or GP first. Check the label for allergens, especially fish.</li>
@@ -504,6 +518,8 @@ const jsonLd = [
     const dietary = val('dietary');
     if (dietary === 'gluten' && d.gluten !== '1') return false;
     if (dietary === 'halal' && d.halal !== '1') return false;
+    const brandfrom = val('brandfrom');
+    if (brandfrom !== 'any' && d.brandfrom !== brandfrom) return false;
     const buy = val('buy');
     if (buy === 'uk' && d.ukany !== '1') return false;
     if (buy === 'shop' && d.ukshop !== '1') return false;

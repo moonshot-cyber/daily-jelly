@@ -20,6 +20,7 @@
 export type Format = 'jelly-stick' | 'powder' | 'liquid' | 'capsule';
 export type Source = 'marine' | 'bovine' | 'mixed' | 'plant-blend' | null;
 export type Allergen = 'fish' | 'shellfish' | 'milk' | 'soy' | 'nuts' | 'egg' | 'gluten';
+export type BrandFrom = 'korea' | 'uk' | 'us' | 'nz' | null;
 export type BuyAt = 'supermarket' | 'high-street' | 'online-uk' | 'amazon' | 'import';
 
 export interface FinderProduct {
@@ -63,6 +64,9 @@ export interface FinderProduct {
    * The finder treats "conflicting listings" as may-contain, to be safe.
    */
   allergens: { contains: Allergen[]; mayContain: Allergen[]; statement: 'full' | 'partial' | 'none'; note?: string };
+  /** Where the brand is based, as confirmed in our reviews or a named source; null = not confirmed */
+  brandFrom: BrandFrom;
+  brandFromNote?: string;
   /** Safety or label notes a buyer should see */
   cautions?: string[];
   available: boolean;
@@ -101,6 +105,7 @@ export const FINDER_PRODUCTS: FinderProduct[] = [
     singleIngredient: false,
     extras: 'Pomegranate concentrate',
     allergens: { contains: ['fish'], mayContain: [], statement: 'partial', note: 'Fish collagen; the listings we checked don\'t clearly flag allergens' },
+    brandFrom: 'korea',
     vegan: false,
     available: true,
     availabilityNote: 'Single pack temporarily out of stock at YesStyle (31 December 2026); Stylevana three-pack in stock',
@@ -130,6 +135,7 @@ export const FINDER_PRODUCTS: FinderProduct[] = [
     singleIngredient: false,
     extras: 'Centella asiatica extract',
     allergens: { contains: [], mayContain: [], statement: 'none', note: 'Collagen source and allergens not confirmed from the listing' },
+    brandFrom: 'korea',
     vegan: false,
     available: true,
     reviewSlug: 'best-collagen-jelly-sticks-uk',
@@ -158,6 +164,8 @@ export const FINDER_PRODUCTS: FinderProduct[] = [
     buyAt: ['online-uk'],
     singleIngredient: null,
     allergens: { contains: ['fish'], mayContain: [], statement: 'partial' },
+    brandFrom: null,
+    brandFromNote: 'Sold direct to UK buyers; the brand calls it "the UK\'s first collagen jelly", but we haven\'t confirmed where it\'s based',
     vegan: false,
     available: true,
     reviewSlug: 'best-collagen-jelly-sticks-uk',
@@ -186,6 +194,8 @@ export const FINDER_PRODUCTS: FinderProduct[] = [
     singleIngredient: false,
     extras: 'Vitamin C, hyaluronic acid',
     allergens: { contains: [], mayContain: [], statement: 'none' },
+    brandFrom: 'uk',
+    brandFromNote: 'UK-based, selling direct',
     vegan: true,
     available: true,
     reviewSlug: 'vegan-and-plant-based-collagen-jelly-sticks',
@@ -214,6 +224,7 @@ export const FINDER_PRODUCTS: FinderProduct[] = [
     buyAt: ['online-uk'],
     singleIngredient: false,
     allergens: { contains: [], mayContain: [], statement: 'none' },
+    brandFrom: 'us',
     vegan: false,
     available: false,
     availabilityNote: 'Sold out at Welzo (31 December 2026)',
@@ -242,6 +253,7 @@ export const FINDER_PRODUCTS: FinderProduct[] = [
     singleIngredient: false,
     extras: 'Pomegranate and fermented black ginseng concentrates',
     allergens: { contains: ['fish'], mayContain: [], statement: 'partial' },
+    brandFrom: 'korea',
     vegan: false,
     available: false,
     availabilityNote: 'Unavailable on Amazon UK (27 December 2026)',
@@ -271,6 +283,8 @@ export const FINDER_PRODUCTS: FinderProduct[] = [
     buyAt: ['online-uk'],
     singleIngredient: true,
     allergens: { contains: [], mayContain: [], statement: 'none', note: 'Brand says "free from common allergens" but gives no allergen statement' },
+    brandFrom: null,
+    brandFromNote: 'The brand\'s site doesn\'t say where it\'s based',
     vegan: false,
     available: true,
     reviewSlug: 'nutrition-geeks-collagen-dose-price-label',
@@ -301,6 +315,8 @@ export const FINDER_PRODUCTS: FinderProduct[] = [
     glutenFree: 'may-contain',
     glutenNote: 'Tesco: may contain traces of milk, soy, nuts and cereals containing gluten',
     allergens: { contains: [], mayContain: ['milk', 'soy', 'nuts', 'gluten'], statement: 'full', note: 'Per Tesco\'s listing' },
+    brandFrom: 'uk',
+    brandFromNote: 'SlimFast UK & Europe is owned by Supreme, a Manchester company',
     vegan: false,
     cautions: ['Sold under weight management; the listing says to see a doctor first if pregnant, breastfeeding or on medication'],
     available: true,
@@ -328,6 +344,7 @@ export const FINDER_PRODUCTS: FinderProduct[] = [
     buyAt: ['supermarket', 'high-street', 'online-uk'],
     singleIngredient: true,
     allergens: { contains: [], mayContain: ['milk'], statement: 'full', note: 'Per the brand\'s UK page and the supermarkets' },
+    brandFrom: 'us',
     vegan: false,
     cautions: ['Serving is above the top of the trial range'],
     available: true,
@@ -357,6 +374,7 @@ export const FINDER_PRODUCTS: FinderProduct[] = [
     glutenFree: true,
     glutenNote: 'Waitrose says free from cereals containing gluten',
     allergens: { contains: [], mayContain: [], statement: 'partial', note: 'Brand page has no allergen statement; Ocado\'s listing for the older 400g pack says free from the top 14 allergens' },
+    brandFrom: 'uk',
     vegan: false,
     available: true,
     reviewSlug: 'hunter-and-gather-collagen-review',
@@ -383,6 +401,7 @@ export const FINDER_PRODUCTS: FinderProduct[] = [
     buyAt: ['supermarket', 'online-uk'],
     singleIngredient: true,
     allergens: { contains: [], mayContain: [], statement: 'none', note: 'No allergen or cross-contamination statement on the pages we read' },
+    brandFrom: 'uk',
     vegan: false,
     available: true,
     reviewSlug: 'ancient-and-brave-true-collagen-review',
@@ -412,6 +431,8 @@ export const FINDER_PRODUCTS: FinderProduct[] = [
     glutenFree: true,
     glutenNote: 'Brand page says free from gluten, dairy, soy, eggs and nuts',
     allergens: { contains: [], mayContain: ['milk', 'shellfish'], statement: 'partial', note: 'Listings conflict: the brand says free from dairy, soy, eggs, nuts and gluten, but Boots lists dairy and crustaceans' },
+    brandFrom: 'nz',
+    brandFromNote: 'A New Zealand brand, also sold in the UK',
     vegan: false,
     cautions: ['Serving is above the top of the trial range'],
     available: true,
@@ -440,6 +461,8 @@ export const FINDER_PRODUCTS: FinderProduct[] = [
     buyAt: ['online-uk'],
     singleIngredient: true,
     allergens: { contains: ['fish'], mayContain: ['shellfish'], statement: 'full' },
+    brandFrom: null,
+    brandFromNote: 'Its products are made in Norway and the UK; we haven\'t confirmed where the brand is based',
     vegan: false,
         available: true,
     reviewSlug: 'tasteless-collagen-unflavoured-powders-uk',
@@ -469,6 +492,8 @@ export const FINDER_PRODUCTS: FinderProduct[] = [
     glutenFree: true,
     glutenNote: 'Brand page says it contains no gluten; made on a line that also handles milk, soy, egg, celery, sulphites, molluscs and crustaceans',
     allergens: { contains: ['fish'], mayContain: ['milk', 'soy', 'egg', 'shellfish'], statement: 'full', note: 'Made on a line that also handles milk, soy, egg, celery, sulphites, molluscs and crustaceans' },
+    brandFrom: 'uk',
+    brandFromNote: 'Birmingham-based',
     vegan: false,
     available: true,
     reviewSlug: 'absolute-collagen-review-cost-per-serving',
@@ -498,6 +523,8 @@ export const FINDER_PRODUCTS: FinderProduct[] = [
     extras: 'Vitamin C, hyaluronic acid, biotin, probiotics, vitamins and minerals',
     sweetenerNote: 'Stevia and sucralose in the flavoured versions',
     allergens: { contains: ['fish', 'soy'], mayContain: [], statement: 'partial', note: 'Soy is in the vanilla flavour; also contains beef and chicken collagen' },
+    brandFrom: 'uk',
+    brandFromNote: 'The brand says it\'s made in York',
     vegan: false,
         available: true,
     reviewSlug: 'elavate-collagen-label-dose-price',
@@ -531,6 +558,7 @@ export const FINDER_PRODUCTS: FinderProduct[] = [
     halal: 'brand-states',
     halalNote: 'Zooki\'s page says it is halal; no certification seen on retailer listings',
     allergens: { contains: ['fish'], mayContain: [], statement: 'partial' },
+    brandFrom: 'uk',
     vegan: false,
     available: true,
     reviewSlug: 'zooki-marine-collagen-review',
@@ -561,6 +589,7 @@ export const FINDER_PRODUCTS: FinderProduct[] = [
     halal: 'brand-states',
     halalNote: 'Revive\'s page says "halal suitable"; no certification seen on retailer listings',
     allergens: { contains: ['fish'], mayContain: [], statement: 'partial', note: 'Fish collagen; Revive\'s own page doesn\'t list allergens' },
+    brandFrom: 'uk',
     vegan: false,
     cautions: ['Contains vitamin A (retinol): not for pregnancy'],
     available: true,
@@ -589,6 +618,8 @@ export const FINDER_PRODUCTS: FinderProduct[] = [
     extras: 'Vitamins C, E, B6, biotin, zinc, copper, hyaluronic acid and more',
     sweetenerNote: 'Sucralose and stevia',
     allergens: { contains: ['fish', 'soy', 'shellfish'], mayContain: [], statement: 'full', note: 'Listed in bold on the label' },
+    brandFrom: 'uk',
+    brandFromNote: 'Made by Minerva Research Labs of London',
     vegan: false,
         available: true,
     reviewSlug: 'pure-gold-collagen-review',
@@ -619,6 +650,7 @@ export const FINDER_PRODUCTS: FinderProduct[] = [
     glutenFree: true,
     glutenNote: 'Escentual describes it as gluten and dairy free; no allergen statement on any listing',
     allergens: { contains: [], mayContain: [], statement: 'none', note: 'No allergen statement on any listing; Escentual describes it as gluten and dairy free' },
+    brandFrom: 'uk',
     vegan: false,
     available: true,
     availabilityNote: 'Stock is patchy: sold out at some retailers (25 December 2026)',
@@ -648,6 +680,8 @@ export const FINDER_PRODUCTS: FinderProduct[] = [
     glutenFree: true,
     glutenNote: 'Brand page says gluten-free',
     allergens: { contains: ['fish'], mayContain: [], statement: 'partial', note: 'Ocado lists fish; the brand says gluten-free and dairy-free' },
+    brandFrom: 'uk',
+    brandFromNote: 'Made for BetterCo Ltd of Edinburgh',
     vegan: false,
     cautions: ['High-dose biotin can interfere with some blood tests', 'Dose is below the bottom of the trial range'],
     available: true,
