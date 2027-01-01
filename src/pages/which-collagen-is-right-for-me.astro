@@ -122,11 +122,25 @@ const jsonLd = [
   <form id="finder" class="finder" aria-describedby="finder-count">
     <div class="finder__grid">
       <label class="finder__field">
-        <span>What brings you here?</span>
+        <span>What's your end goal?</span>
         <select name="goal">
-          <option value="any" selected>General interest</option>
+          <option value="any" selected>General wellbeing</option>
+          <option value="skin">Skin</option>
+          <option value="joints">Joints</option>
+          <option value="gym">Gym and training</option>
+          <option value="diet">Dieting or weight management</option>
+          <option value="alternatives">An alternative to supplements</option>
           <option value="peptides">I've heard about peptides</option>
-          <option value="gym">Training in the gym</option>
+        </select>
+      </label>
+      <label class="finder__field">
+        <span>Your age</span>
+        <select name="age">
+          <option value="any" selected>Prefer not to say</option>
+          <option value="young">18 to 29</option>
+          <option value="mid">30s and 40s</option>
+          <option value="fifties">50s</option>
+          <option value="older">60 and over</option>
         </select>
       </label>
       <label class="finder__field">
@@ -234,7 +248,7 @@ const jsonLd = [
     collagen. What's sold as "vegan collagen" is a blend meant to support the body's own collagen production. See
     <a href="/guides/vegan-and-plant-based-collagen-jelly-sticks/">vegan collagen jelly sticks explained</a>.
   </p>
-  <p id="finder-peptides-note" class="finder__note" hidden>
+  <p class="finder__note" data-show="goal=peptides" hidden>
     <strong>Collagen peptides and "peptides":</strong> every product here is collagen peptides. "Hydrolysed collagen"
     means collagen broken into short chains (peptides) so it can be digested, which is what nearly every UK collagen
     supplement is; see <a href="/guides/what-hydrolysed-collagen-means-on-a-uk-label/">what "hydrolysed collagen" means</a>
@@ -244,7 +258,7 @@ const jsonLd = [
     them outside medicines law (<a href="https://news.stv.tv/scotland/the-peptide-boom-call-for-review-of-legal-loophole-allowing-unregulated-injectables-to-be-sold-online" target="_blank" rel="noopener">STV News, March 2026</a>).
     We don't cover or recommend those.
   </p>
-  <p id="finder-gym-note" class="finder__note" hidden>
+  <p class="finder__note" data-show="goal=gym" hidden>
     <strong>Collagen and training:</strong> the muscle trials paired 10g to 15g of collagen peptides a day with
     resistance training. In the clearest one, older men taking 15g a day gained more muscle and strength than those
     taking a placebo; nothing suggests collagen alone, without training, does the same. In the best head-to-head trial,
@@ -252,6 +266,51 @@ const jsonLd = [
     dose first. No UK claim is authorised for collagen and muscle. More in
     <a href="/guides/is-collagen-good-for-men/">is collagen good for men?</a> and
     <a href="/guides/collagen-in-your-60s-and-beyond/">collagen in your 60s and beyond</a>.
+  </p>
+  <p class="finder__note" data-show="goal=skin" hidden>
+    <strong>Collagen and skin:</strong> the skin trials we cover used from 2.5g a day (the VERISOL trial ran for 8 weeks),
+    and the evidence reviews are mixed; no UK claim is authorised for collagen and skin. The only authorised claim is
+    that vitamin C contributes to normal collagen formation for the normal function of skin. See
+    <a href="/guides/does-collagen-improve-skin-elasticity/">does collagen improve skin elasticity?</a> and
+    <a href="/guides/25-studies-one-question-does-eating-collagen-reach-your-skin/">25 studies, one question</a>.
+  </p>
+  <p class="finder__note" data-show="goal=joints" hidden>
+    <strong>Collagen and joints:</strong> the joint trials we cover used 3g to 10g of collagen peptides a day, over months
+    rather than weeks: a Korean knee trial at 3g, a runners' knee trial at 5g and a trial in athletes at 10g for 24 weeks.
+    Joint-specific capsules (undenatured Type II) are a different product at a much smaller dose, and aren't listed here.
+    No UK claim is authorised for collagen and joints. See
+    <a href="/guides/korean-collagen-knee-osteoarthritis-trial/">the knee trial</a> and
+    <a href="/guides/collagen-for-joints-vs-collagen-for-skin/">collagen for joints vs skin</a>.
+  </p>
+  <p class="finder__note" data-show="goal=diet" hidden>
+    <strong>Dieting and weight:</strong> this site doesn't cover weight loss, and no UK claim is authorised for collagen
+    and weight. One product here (SlimFast) is sold under weight management; we report its collagen only and haven't
+    assessed that. If you're taking weight-loss medication, ask your pharmacist or GP before adding a supplement.
+  </p>
+  <p class="finder__note" data-show="goal=alternatives" hidden>
+    <strong>Alternatives to supplements:</strong> bone broth does contain collagen. The UK broths we read state 3.5g to 6g
+    a pack, at two to three times the price per gram of a supplement, and no trial has tested broth for skin or joints
+    (<a href="/guides/bone-broth-vs-collagen-supplements/">bone broth vs collagen supplements</a>). Plant-based
+    "vegan collagen" contains no collagen (<a href="/guides/vegan-and-plant-based-collagen-jelly-sticks/">explained here</a>).
+    Vitamin C is the one nutrient with an authorised claim linked to collagen: see
+    <a href="/guides/why-collagen-and-vitamin-c-are-sold-together/">why collagen and vitamin C are sold together</a>.
+  </p>
+  <p class="finder__note" data-show="age=young age=mid" hidden>
+    <strong>Your age:</strong> no trial has compared starting collagen at 25, 35 or 45, and the trials that found results
+    included a wide range of ages. Taking it consistently matters more than when in life you start. None of the products
+    here is made differently for a particular age group. More in
+    <a href="/guides/starting-collagen-in-your-30s/">starting collagen in your 30s</a>.
+  </p>
+  <p class="finder__note" data-show="age=fifties" hidden>
+    <strong>Your age:</strong> collagen loss speeds up after menopause, but no trial has tested whether a supplement
+    addresses that, and the evidence for this age group is thinner than the marketing suggests. None of the products here
+    is made differently for a particular age group. More in <a href="/guides/collagen-after-50/">collagen after 50</a>.
+  </p>
+  <p class="finder__note" data-show="age=older" hidden>
+    <strong>Your age:</strong> the most age-relevant evidence from 60 onwards is about joint pain and muscle strength,
+    not skin, at 3g to 15g a day (the muscle trial paired 15g with resistance training). That's more than a single jelly
+    stick holds, so the "Collagen a day" question may help. If you take regular medication, ask your pharmacist first.
+    More in <a href="/guides/collagen-in-your-60s-and-beyond/">collagen in your 60s and beyond</a>.
   </p>
   <p id="finder-allergy-note" class="finder__note" hidden>
     <strong>Allergies: please check the pack.</strong> This hides products whose label or listings say they contain or
@@ -394,8 +453,7 @@ const jsonLd = [
   const veganNote = document.getElementById('finder-vegan-note') as HTMLParagraphElement;
   const halalNote = document.getElementById('finder-halal-note') as HTMLParagraphElement;
   const allergyNote = document.getElementById('finder-allergy-note') as HTMLParagraphElement;
-  const peptidesNote = document.getElementById('finder-peptides-note') as HTMLParagraphElement;
-  const gymNote = document.getElementById('finder-gym-note') as HTMLParagraphElement;
+  const notes = Array.from(document.querySelectorAll<HTMLParagraphElement>('.finder__note[data-show]'));
   const cards = Array.from(list.querySelectorAll<HTMLLIElement>('.finder-card'));
 
   const selects = Array.from(form.querySelectorAll<HTMLSelectElement>('select'));
@@ -465,10 +523,12 @@ const jsonLd = [
     veganNote.hidden = val('source') !== 'plant';
     halalNote.hidden = val('dietary') !== 'halal';
     allergyNote.hidden = val('allergy') === 'any';
-    peptidesNote.hidden = val('goal') !== 'peptides';
-    gymNote.hidden = val('goal') !== 'gym';
+    for (const n of notes) {
+      const wanted = (n.dataset.show ?? '').split(' ').map((x) => x.split('='));
+      n.hidden = !wanted.some(([k, v]) => val(k) === v);
+    }
     // Highlight the questions someone has answered.
-    for (const sel of selects) sel.classList.toggle('is-set', sel.name !== 'sort' && sel.name !== 'goal' && sel.value !== 'any');
+    for (const sel of selects) sel.classList.toggle('is-set', !['sort', 'goal', 'age'].includes(sel.name) && sel.value !== 'any');
   }
 
   form.addEventListener('change', (e) => {
