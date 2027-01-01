@@ -42,6 +42,17 @@ const flavourText = (p: FinderProduct) =>
   : p.flavoured === 'both' ? (p.flavourNote ?? 'Flavoured and unflavoured versions')
   : 'Flavour not stated';
 
+const dietaryText = (p: FinderProduct) => {
+  const parts: string[] = [];
+  if (p.vegan) parts.push('Vegan (contains no collagen)');
+  else parts.push('Not vegetarian or vegan');
+  if (p.glutenFree === true) parts.push(`Gluten-free: ${p.glutenNote}`);
+  else if (p.glutenFree === 'may-contain') parts.push(p.glutenNote ?? 'May contain gluten');
+  else parts.push('Gluten: not stated');
+  parts.push(p.halal === 'brand-states' ? `Halal: ${p.halalNote}` : 'Halal: not stated');
+  return parts.join(' · ');
+};
+
 const products = [...FINDER_PRODUCTS].sort((a, b) => (a.costPerDayLow ?? 99) - (b.costPerDayLow ?? 99));
 
 const faqs = [
@@ -125,12 +136,20 @@ const jsonLd = [
         </select>
       </label>
       <label class="finder__field">
-        <span>Need to avoid</span>
-        <select name="diet">
-          <option value="any" selected>Nothing</option>
-          <option value="no-fish">Fish</option>
-          <option value="no-beef">Beef</option>
-          <option value="vegan">All animal products</option>
+        <span>Collagen source</span>
+        <select name="source">
+          <option value="any" selected>Any</option>
+          <option value="marine">Fish (marine)</option>
+          <option value="bovine">Beef (bovine)</option>
+          <option value="plant">No animal products (vegan)</option>
+        </select>
+      </label>
+      <label class="finder__field">
+        <span>Dietary needs</span>
+        <select name="dietary">
+          <option value="any" selected>None</option>
+          <option value="gluten">Gluten-free (stated)</option>
+          <option value="halal">Halal (stated by brand)</option>
         </select>
       </label>
       <label class="finder__field">
@@ -171,14 +190,18 @@ const jsonLd = [
     collagen. What's sold as "vegan collagen" is a blend meant to support the body's own collagen production. See
     <a href="/guides/vegan-and-plant-based-collagen-jelly-sticks/">vegan collagen jelly sticks explained</a>.
   </p>
+  <p id="finder-halal-note" class="finder__note" hidden>
+    <strong>A note on halal:</strong> this shows products whose brand says they're halal. We haven't seen a certification
+    mark on any product we've checked, and for bovine collagen that depends on how the cattle were slaughtered. Fish
+    collagen is often treated differently. If it matters to you, look for a recognised certification mark on the pack;
+    our <a href="/guides/are-collagen-jelly-sticks-halal/">halal guide</a> explains what to look for.
+  </p>
   <p id="finder-empty" class="finder__note" hidden>No products match all of those answers. Try setting one of them back to "No preference".</p>
 
   <ol id="finder-results" class="finder__results">
     {products.map((p) => {
       const badge = doseBadge(p);
       const reviewLive = published.has(p.reviewSlug);
-      const excludesFish = p.source === 'bovine' || p.source === 'plant-blend';
-      const excludesBeef = p.source === 'marine' || p.source === 'plant-blend';
       const flav = p.flavoured === 'both' ? 'both' : p.flavoured === true ? 'flavoured' : p.flavoured === false ? 'unflavoured' : 'unknown';
       const ukShop = p.buyAt.some((b) => b === 'supermarket' || b === 'high-street');
       const ukAny = p.buyAt.some((b) => b !== 'import');
@@ -189,9 +212,9 @@ const jsonLd = [
           data-format={p.format}
           data-own={p.noWaterNeeded ? '1' : '0'}
           data-flavour={flav}
-          data-nofish={excludesFish ? '1' : '0'}
-          data-nobeef={excludesBeef ? '1' : '0'}
-          data-vegan={p.vegan ? '1' : '0'}
+          data-source={p.source ?? 'unknown'}
+          data-gluten={p.glutenFree === true ? '1' : '0'}
+          data-halal={p.halal === 'brand-states' ? '1' : '0'}
           data-ukshop={ukShop ? '1' : '0'}
           data-ukany={ukAny ? '1' : '0'}
           data-ingredients={ingr}
@@ -214,6 +237,7 @@ const jsonLd = [
             <div><dt>Source</dt><dd>{p.source ? sourceLabel[p.source] : 'Not confirmed'}{p.sourceNote && p.source ? ` · ${p.sourceNote}` : ''}</dd></div>
             <div><dt>Flavour</dt><dd>{flavourText(p)}</dd></div>
             <div><dt>What else is in it</dt><dd>{p.singleIngredient === true ? 'Collagen only' : p.extras ?? 'Not stated'}{p.sweetenerNote ? ` · ${p.sweetenerNote}` : ''}</dd></div>
+            <div><dt>Dietary</dt><dd>{dietaryText(p)}</dd></div>
             <div><dt>Where to buy</dt><dd>{p.buyAt.map((b) => buyAtLabel[b]).join(', ')}</dd></div>
           </dl>
           {p.cautions && p.cautions.length > 0 && (
@@ -245,6 +269,7 @@ const jsonLd = [
       <li><strong>Skin or joints.</strong> Every product here is a collagen peptide product; joint-specific capsules (undenatured Type II) are a different kind of product at a much smaller dose, and aren't listed. Our guide to <a href="/guides/collagen-for-joints-vs-collagen-for-skin/">collagen for joints vs skin</a> explains the difference.</li>
       <li><strong>Reviews and star ratings.</strong> We don't show them. Ratings on Trustpilot are for a company, not a product, and often cover delivery and service; Amazon doesn't allow its ratings to be copied onto other sites. Each product's retailer page shows its own reviews.</li>
       <li><strong>Prices change.</strong> Each card says when its prices were read. Check the retailer before you buy.</li>
+      <li><strong>Gluten-free and halal.</strong> These filters only include products where the label, listing or brand says so; "not stated" doesn't mean a product contains gluten or isn't halal. If you have coeliac disease or an allergy, check the printed pack, which is the one that applies.</li>
       <li><strong>Before you start.</strong> If you're pregnant, breastfeeding or take any medication, ask a pharmacist or GP first. Check the label for allergens, especially fish.</li>
     </ul>
   </div>
@@ -293,6 +318,7 @@ const jsonLd = [
   const count = document.getElementById('finder-count') as HTMLParagraphElement;
   const empty = document.getElementById('finder-empty') as HTMLParagraphElement;
   const veganNote = document.getElementById('finder-vegan-note') as HTMLParagraphElement;
+  const halalNote = document.getElementById('finder-halal-note') as HTMLParagraphElement;
   const cards = Array.from(list.querySelectorAll<HTMLLIElement>('.finder-card'));
 
   const selects = Array.from(form.querySelectorAll<HTMLSelectElement>('select'));
@@ -308,10 +334,13 @@ const jsonLd = [
     if (take === 'mixed' && d.own !== '0') return false;
     const flavour = val('flavour');
     if (flavour !== 'any' && d.flavour !== flavour && d.flavour !== 'both') return false;
-    const diet = val('diet');
-    if (diet === 'no-fish' && d.nofish !== '1') return false;
-    if (diet === 'no-beef' && d.nobeef !== '1') return false;
-    if (diet === 'vegan' && d.vegan !== '1') return false;
+    const source = val('source');
+    if (source === 'marine' && d.source !== 'marine') return false;
+    if (source === 'bovine' && d.source !== 'bovine') return false;
+    if (source === 'plant' && d.source !== 'plant-blend') return false;
+    const dietary = val('dietary');
+    if (dietary === 'gluten' && d.gluten !== '1') return false;
+    if (dietary === 'halal' && d.halal !== '1') return false;
     const buy = val('buy');
     if (buy === 'uk' && d.ukany !== '1') return false;
     if (buy === 'shop' && d.ukshop !== '1') return false;
@@ -342,7 +371,8 @@ const jsonLd = [
     }
     count.textContent = `Showing ${shown} of ${cards.length} products.`;
     empty.hidden = shown !== 0;
-    veganNote.hidden = val('diet') !== 'vegan';
+    veganNote.hidden = val('source') !== 'plant';
+    halalNote.hidden = val('dietary') !== 'halal';
     // Highlight the questions someone has answered.
     for (const sel of selects) sel.classList.toggle('is-set', sel.name !== 'sort' && sel.value !== 'any');
   }

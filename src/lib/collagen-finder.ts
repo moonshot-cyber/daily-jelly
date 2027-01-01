@@ -48,6 +48,12 @@ export interface FinderProduct {
   extras?: string;
   sweetenerNote?: string;
   vegan: boolean;
+  /** true = label or listing says gluten-free; 'may-contain' = listing warns of gluten traces; null = not stated */
+  glutenFree?: boolean | 'may-contain' | null;
+  glutenNote?: string;
+  /** 'brand-states' = the brand says halal; no product we've checked shows certification */
+  halal?: 'brand-states' | null;
+  halalNote?: string;
   /** Safety or label notes a buyer should see */
   cautions?: string[];
   available: boolean;
@@ -279,6 +285,8 @@ export const FINDER_PRODUCTS: FinderProduct[] = [
     singleIngredient: false,
     extras: 'Essential amino acids, fibre, vitamin C, chromium',
     sweetenerNote: 'Sucralose and acesulfame K',
+    glutenFree: 'may-contain',
+    glutenNote: 'Tesco: may contain traces of milk, soy, nuts and cereals containing gluten',
     vegan: false,
     cautions: ['Sold under weight management; the listing says to see a doctor first if pregnant, breastfeeding or on medication'],
     available: true,
@@ -330,6 +338,8 @@ export const FINDER_PRODUCTS: FinderProduct[] = [
     priceNote: '£30.00 for 280g (brand); £18.00 for 140g (Waitrose); less on subscription and at Ocado (29–30 December 2026)',
     buyAt: ['supermarket', 'online-uk'],
     singleIngredient: true,
+    glutenFree: true,
+    glutenNote: 'Waitrose says free from cereals containing gluten',
     vegan: false,
     available: true,
     reviewSlug: 'hunter-and-gather-collagen-review',
@@ -380,6 +390,8 @@ export const FINDER_PRODUCTS: FinderProduct[] = [
     priceNote: '£30.00 for 283g (Sainsbury\'s); £26.99 to £29.99 elsewhere (30 December 2026 to 1 January 2027)',
     buyAt: ['supermarket', 'online-uk'],
     singleIngredient: true,
+    glutenFree: true,
+    glutenNote: 'Brand page says free from gluten, dairy, soy, eggs and nuts',
     vegan: false,
     cautions: ['Serving is above the top of the trial range'],
     available: true,
@@ -434,6 +446,8 @@ export const FINDER_PRODUCTS: FinderProduct[] = [
     buyAt: ['online-uk'],
     singleIngredient: false,
     extras: 'Vitamin C 60mg',
+    glutenFree: true,
+    glutenNote: 'Brand page says it contains no gluten; made on a line that also handles milk, soy, egg, celery, sulphites, molluscs and crustaceans',
     vegan: false,
     cautions: ['Contains fish'],
     available: true,
@@ -494,6 +508,8 @@ export const FINDER_PRODUCTS: FinderProduct[] = [
     singleIngredient: false,
     extras: 'Vitamin C, vitamin E',
     sweetenerNote: 'No sweeteners listed',
+    halal: 'brand-states',
+    halalNote: 'Zooki\'s page says it is halal; no certification seen on retailer listings',
     vegan: false,
     cautions: ['Contains fish'],
     available: true,
@@ -522,6 +538,8 @@ export const FINDER_PRODUCTS: FinderProduct[] = [
     singleIngredient: false,
     extras: 'Keratin, vitamins A, C, D3, B6, B12',
     sweetenerNote: 'Erythritol and stevia',
+    halal: 'brand-states',
+    halalNote: 'Revive\'s page says "halal suitable"; no certification seen on retailer listings',
     vegan: false,
     cautions: ['Contains vitamin A (retinol): not for pregnancy', 'Contains fish'],
     available: true,
@@ -577,6 +595,8 @@ export const FINDER_PRODUCTS: FinderProduct[] = [
     priceNote: '£29.95 for 120 (Superdrug Marketplace, Well Pharmacy); £22.46 on sale (Face the Future, stored copy) (25 December 2026)',
     buyAt: ['high-street', 'online-uk'],
     singleIngredient: true,
+    glutenFree: true,
+    glutenNote: 'Escentual describes it as gluten and dairy free; no allergen statement on any listing',
     vegan: false,
     available: true,
     availabilityNote: 'Stock is patchy: sold out at some retailers (25 December 2026)',
@@ -603,6 +623,8 @@ export const FINDER_PRODUCTS: FinderProduct[] = [
     buyAt: ['online-uk'],
     singleIngredient: false,
     extras: 'Vitamin C, biotin, vitamin E, hyaluronic acid, turmeric',
+    glutenFree: true,
+    glutenNote: 'Brand page says gluten-free',
     vegan: false,
     cautions: ['Contains fish', 'High-dose biotin can interfere with some blood tests', 'Dose is below the bottom of the trial range'],
     available: true,
