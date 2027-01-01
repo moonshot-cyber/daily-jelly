@@ -1,0 +1,336 @@
+---
+import Base from '../layouts/Base.astro';
+import Disclosure from '../components/Disclosure.astro';
+import { getCollection } from 'astro:content';
+import { SITE } from '../lib/config';
+import { FINDER_PRODUCTS, FINDER_LAST_UPDATED, TRIAL_RANGE_MG, type FinderProduct } from '../lib/collagen-finder';
+
+// Only link reviews that are live, so a product whose article is still a
+// draft shows "review coming soon" instead of a 404.
+const published = new Set((await getCollection('guides', (g) => !g.data.draft)).map((g) => g.slug));
+
+const pageURL = new URL('/which-collagen-is-right-for-me/', SITE.url).toString();
+
+const gbp = (n: number) => (n < 0.1 ? `£${n.toFixed(3).replace(/0$/, '')}` : `£${n.toFixed(2)}`);
+const range = (lo: number | null, hi: number | null) =>
+  lo == null ? 'Not stated' : hi == null || lo === hi ? gbp(lo) : `${gbp(lo)}–${gbp(hi).slice(1)}`;
+
+const doseBadge = (p: FinderProduct) => {
+  if (p.source === 'plant-blend') return { cls: 'none', text: 'Contains no collagen' };
+  if (p.collagenMgPerDay == null) return { cls: 'none', text: 'Collagen amount not stated' };
+  if (p.collagenMgPerDay < TRIAL_RANGE_MG.low) return { cls: 'low', text: 'Below the trial range' };
+  if (p.collagenMgPerDay > TRIAL_RANGE_MG.high) return { cls: 'high', text: 'Above the trial range' };
+  return { cls: 'in', text: 'Within the trial range' };
+};
+
+const sourceLabel: Record<string, string> = {
+  marine: 'Marine (fish)',
+  bovine: 'Bovine (beef)',
+  mixed: 'Mixed sources',
+  'plant-blend': 'Plant-based blend (no collagen)',
+};
+const buyAtLabel: Record<string, string> = {
+  supermarket: 'Supermarket',
+  'high-street': 'High street',
+  'online-uk': 'Online (UK)',
+  amazon: 'Amazon UK',
+  import: 'Imported (ships from overseas)',
+};
+const flavourText = (p: FinderProduct) =>
+  p.flavoured === true ? `Flavoured${p.flavourNote ? `: ${p.flavourNote}` : ''}`
+  : p.flavoured === false ? (p.flavourNote ?? 'Unflavoured')
+  : p.flavoured === 'both' ? (p.flavourNote ?? 'Flavoured and unflavoured versions')
+  : 'Flavour not stated';
+
+const products = [...FINDER_PRODUCTS].sort((a, b) => (a.costPerDayLow ?? 99) - (b.costPerDayLow ?? 99));
+
+const faqs = [
+  {
+    q: 'Which collagen is best?',
+    a: "There's no single best one, and we don't rank products on results, because the evidence can't separate one brand from another. What differs is format, dose, source, price and how you take it. This finder filters the products we've checked on those, so you can pick what suits you.",
+  },
+  {
+    q: 'Does it matter what time of day I take collagen?',
+    a: "We haven't found evidence that it does. Taking it consistently, every day, matters more than when. Our guide to the best time of day to take collagen explains why.",
+  },
+  {
+    q: 'Is there a vegan collagen?',
+    a: 'No. Collagen comes from animals. Products sold as "vegan collagen" are blends meant to support the body\'s own collagen, usually with vitamin C, and contain no collagen themselves.',
+  },
+];
+
+const jsonLd = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Home', item: SITE.url },
+      { '@type': 'ListItem', position: 2, name: 'Which collagen is right for me?', item: pageURL },
+    ],
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: faqs.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
+  },
+];
+---
+
+<Base
+  title="Which Collagen Is Right for Me? A Filter for UK Collagen Products"
+  description="Filter UK collagen jelly sticks, powders, liquids and capsules by format, flavour, fish or beef, where to buy, price per day and collagen per pound. Label facts, no rankings."
+  activeNav="where-to-buy"
+  jsonLd={jsonLd}
+>
+  <nav aria-label="Breadcrumb" style="font-size: 13px; color: var(--text-muted); margin-bottom: 14px;">
+    <a href="/" style="color: var(--text-muted);">Home</a> / <span>Which collagen is right for me?</span>
+  </nav>
+  <p style="font-size: 12px; text-transform: uppercase; letter-spacing: 0.06em; color: var(--text-muted); margin: 0 0 10px;">Tool · updated {FINDER_LAST_UPDATED}</p>
+  <h1 style="font-size: 30px; margin: 0 0 10px; max-width: 640px;">Which collagen is right for me?</h1>
+  <p style="color: var(--text-muted); margin: 0 0 12px; font-size: 15px; max-width: 600px;">
+    Answer as many or as few questions as you like, and the list narrows to the products that fit. Every
+    figure comes from the product's label and retailer listings, checked for our reviews. We haven't tested
+    these products, and we don't rank them on results: the evidence can't tell one brand from another.
+    What it can tell you is whether a product's daily dose sits inside the 2.5g to 15g range the trials used.
+  </p>
+
+  <Disclosure />
+
+  <form id="finder" class="finder" aria-describedby="finder-count">
+    <fieldset>
+      <legend>What format would you like?</legend>
+      <label><input type="radio" name="format" value="any" checked /> No preference</label>
+      <label><input type="radio" name="format" value="jelly-stick" /> Jelly stick</label>
+      <label><input type="radio" name="format" value="powder" /> Powder</label>
+      <label><input type="radio" name="format" value="liquid" /> Liquid sachet or shot</label>
+      <label><input type="radio" name="format" value="capsule" /> Capsules</label>
+    </fieldset>
+
+    <fieldset>
+      <legend>How would you like to take it?</legend>
+      <label><input type="radio" name="take" value="any" checked /> Either</label>
+      <label><input type="radio" name="take" value="own" /> On its own, no mixing or water (good on the move)</label>
+      <label><input type="radio" name="take" value="mixed" /> Stirred into a drink, smoothie or food</label>
+    </fieldset>
+
+    <fieldset>
+      <legend>Flavoured or unflavoured?</legend>
+      <label><input type="radio" name="flavour" value="any" checked /> Either</label>
+      <label><input type="radio" name="flavour" value="flavoured" /> Flavoured</label>
+      <label><input type="radio" name="flavour" value="unflavoured" /> Unflavoured</label>
+    </fieldset>
+
+    <fieldset>
+      <legend>Anything you need to avoid?</legend>
+      <label><input type="radio" name="diet" value="any" checked /> No</label>
+      <label><input type="radio" name="diet" value="no-fish" /> Fish (allergy or preference)</label>
+      <label><input type="radio" name="diet" value="no-beef" /> Beef</label>
+      <label><input type="radio" name="diet" value="vegan" /> All animal products (vegan or vegetarian)</label>
+    </fieldset>
+
+    <fieldset>
+      <legend>Where would you like to buy it?</legend>
+      <label><input type="radio" name="buy" value="any" checked /> Anywhere, including ordering from Korea</label>
+      <label><input type="radio" name="buy" value="uk" /> From a UK seller (shop or online)</label>
+      <label><input type="radio" name="buy" value="shop" /> In a supermarket or high-street shop</label>
+    </fieldset>
+
+    <fieldset>
+      <legend>What's in it?</legend>
+      <label><input type="radio" name="ingredients" value="any" checked /> Don't mind</label>
+      <label><input type="radio" name="ingredients" value="plain" /> Plain collagen only, nothing added</label>
+      <label><input type="radio" name="ingredients" value="extras" /> Collagen with added vitamins or other extras</label>
+    </fieldset>
+
+    <fieldset>
+      <legend>What matters most to you?</legend>
+      <label><input type="radio" name="sort" value="day" checked /> Lowest cost per day</label>
+      <label><input type="radio" name="sort" value="value" /> Most collagen for my money (cost per 1,000mg)</label>
+      <label><input type="radio" name="sort" value="dose" /> Most collagen per day</label>
+    </fieldset>
+
+    <p class="finder__row">
+      <label><input type="checkbox" name="unavailable" /> Include products that are out of stock</label>
+      <button type="reset" class="btn btn--outline finder__reset">Start again</button>
+    </p>
+  </form>
+
+  <p id="finder-count" class="finder__count" aria-live="polite"></p>
+  <p id="finder-vegan-note" class="finder__note" hidden>
+    <strong>A note on vegan collagen:</strong> collagen only comes from animals, so no product here contains vegan
+    collagen. What's sold as "vegan collagen" is a blend meant to support the body's own collagen production. See
+    <a href="/guides/vegan-and-plant-based-collagen-jelly-sticks/">vegan collagen jelly sticks explained</a>.
+  </p>
+  <p id="finder-empty" class="finder__note" hidden>No products match all of those answers. Try setting one of them back to "No preference".</p>
+
+  <ol id="finder-results" class="finder__results">
+    {products.map((p) => {
+      const badge = doseBadge(p);
+      const reviewLive = published.has(p.reviewSlug);
+      const excludesFish = p.source === 'bovine' || p.source === 'plant-blend';
+      const excludesBeef = p.source === 'marine' || p.source === 'plant-blend';
+      const flav = p.flavoured === 'both' ? 'both' : p.flavoured === true ? 'flavoured' : p.flavoured === false ? 'unflavoured' : 'unknown';
+      const ukShop = p.buyAt.some((b) => b === 'supermarket' || b === 'high-street');
+      const ukAny = p.buyAt.some((b) => b !== 'import');
+      const ingr = p.singleIngredient === true ? 'plain' : p.singleIngredient === false ? 'extras' : 'unknown';
+      return (
+        <li
+          class="finder-card"
+          data-format={p.format}
+          data-own={p.noWaterNeeded ? '1' : '0'}
+          data-flavour={flav}
+          data-nofish={excludesFish ? '1' : '0'}
+          data-nobeef={excludesBeef ? '1' : '0'}
+          data-vegan={p.vegan ? '1' : '0'}
+          data-ukshop={ukShop ? '1' : '0'}
+          data-ukany={ukAny ? '1' : '0'}
+          data-ingredients={ingr}
+          data-available={p.available ? '1' : '0'}
+          data-day={p.costPerDayLow ?? ''}
+          data-value={p.costPer1000mgLow ?? ''}
+          data-dose={p.collagenMgPerDay ?? ''}
+        >
+          <div class="finder-card__head">
+            <h2 class="finder-card__name">{p.name}</h2>
+            <span class="finder-card__format">{p.formatLabel}</span>
+          </div>
+          {!p.available && <p class="finder-card__stock">Out of stock: {p.availabilityNote}</p>}
+          <dl class="finder-card__facts">
+            <div><dt>Collagen a day</dt><dd>{p.collagenMgPerDay != null ? `${p.collagenMgPerDay.toLocaleString('en-GB')}mg` : 'Not stated'} <span class={`dose-badge dose-badge--${badge.cls}`}>{badge.text}</span></dd></div>
+            <div><dt>Serving</dt><dd>{p.servingNote}</dd></div>
+            <div><dt>How you take it</dt><dd>{p.howToTake}</dd></div>
+            <div><dt>Cost per day</dt><dd>{range(p.costPerDayLow, p.costPerDayHigh)}</dd></div>
+            <div><dt>Per 1,000mg collagen</dt><dd>{p.source === 'plant-blend' ? 'Not comparable (no collagen)' : range(p.costPer1000mgLow, p.costPer1000mgHigh)}</dd></div>
+            <div><dt>Source</dt><dd>{p.source ? sourceLabel[p.source] : 'Not confirmed'}{p.sourceNote && p.source ? ` · ${p.sourceNote}` : ''}</dd></div>
+            <div><dt>Flavour</dt><dd>{flavourText(p)}</dd></div>
+            <div><dt>What else is in it</dt><dd>{p.singleIngredient === true ? 'Collagen only' : p.extras ?? 'Not stated'}{p.sweetenerNote ? ` · ${p.sweetenerNote}` : ''}</dd></div>
+            <div><dt>Where to buy</dt><dd>{p.buyAt.map((b) => buyAtLabel[b]).join(', ')}</dd></div>
+          </dl>
+          {p.cautions && p.cautions.length > 0 && (
+            <p class="finder-card__caution"><strong>Check:</strong> {p.cautions.join('. ')}.</p>
+          )}
+          {p.available && p.availabilityNote && <p class="finder-card__small">{p.availabilityNote}.</p>}
+          <p class="finder-card__small">Prices: {p.priceNote}.</p>
+          <p class="finder-card__links">
+            {reviewLive
+              ? <a href={`/guides/${p.reviewSlug}/`}>{p.reviewLabel ?? 'Read our review'} →</a>
+              : <span class="finder-card__small">Review coming soon</span>}
+            {p.buyLink && p.available && (
+              <a href={p.buyLink.href} target="_blank" rel={p.buyLink.sponsored || p.buyLink.amazon ? 'noopener sponsored' : 'noopener'}>Check price at {p.buyLink.name}</a>
+            )}
+          </p>
+        </li>
+      );
+    })}
+  </ol>
+
+  <noscript><p class="finder__note">The filters need JavaScript. Without it, every product is listed above, cheapest per day first.</p></noscript>
+
+  <h2 style="font-size: 20px; margin: 36px 0 12px;">How to read the results</h2>
+  <div class="post-body" style="font-size: 15px;">
+    <ul>
+      <li><strong>Trial range.</strong> The collagen trials we cover used 2.5g to 15g a day. "Within the trial range" means the label's daily serving falls inside that; it doesn't mean the product has been tested or will work. More in <a href="/guides/how-much-collagen-per-day/">how much collagen per day</a>.</li>
+      <li><strong>Cost per day vs per 1,000mg.</strong> Cost per day is what one day's serving costs. Cost per 1,000mg is what you pay for each gram of collagen, the fairer way to compare a 1g stick with a 20g scoop. See the <a href="/collagen-price-index/">UK collagen price index</a>.</li>
+      <li><strong>Time of day.</strong> There's no filter for it, because we haven't found evidence that it matters: taking it every day matters more. See <a href="/guides/best-time-of-day-to-take-collagen/">the best time of day to take collagen</a>.</li>
+      <li><strong>Skin or joints.</strong> Every product here is a collagen peptide product; joint-specific capsules (undenatured Type II) are a different kind of product at a much smaller dose, and aren't listed. Our guide to <a href="/guides/collagen-for-joints-vs-collagen-for-skin/">collagen for joints vs skin</a> explains the difference.</li>
+      <li><strong>Reviews and star ratings.</strong> We don't show them. Ratings on Trustpilot are for a company, not a product, and often cover delivery and service; Amazon doesn't allow its ratings to be copied onto other sites. Each product's retailer page shows its own reviews.</li>
+      <li><strong>Prices change.</strong> Each card says when its prices were read. Check the retailer before you buy.</li>
+      <li><strong>Before you start.</strong> If you're pregnant, breastfeeding or take any medication, ask a pharmacist or GP first. Check the label for allergens, especially fish.</li>
+    </ul>
+  </div>
+
+  <h2 style="font-size: 20px; margin: 32px 0 12px;">Common questions</h2>
+  <div class="post-body" style="font-size: 15px;">
+    {faqs.map((f) => (<><h3 style="font-size: 16px; margin: 18px 0 6px;">{f.q}</h3><p>{f.a}</p></>))}
+  </div>
+  <p style="margin: 28px 0 0; font-size: 14px;">Jelly sticks only? See <a href="/where-to-buy/">where to buy collagen jelly sticks</a> and the <a href="/guides/best-collagen-jelly-sticks-uk/">best collagen jelly sticks in the UK</a>.</p>
+</Base>
+
+<style>
+  .finder { display: grid; gap: 14px; margin: 8px 0 20px; padding: 18px; background: var(--bg-soft); border: 1px solid var(--border); border-radius: var(--radius); }
+  .finder fieldset { border: 0; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 6px 14px; }
+  .finder legend { font-weight: 600; font-size: 15px; margin-bottom: 6px; width: 100%; }
+  .finder label { font-size: 14px; display: inline-flex; align-items: center; gap: 6px; cursor: pointer; }
+  .finder__row { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 10px; margin: 4px 0 0; }
+  .finder__reset { font-size: 13px; padding: 6px 14px; cursor: pointer; }
+  .finder__count { font-size: 14px; color: var(--text-muted); margin: 0 0 10px; }
+  .finder__note { font-size: 14px; padding: 12px 14px; background: var(--accent-light); border-radius: var(--radius); margin: 0 0 14px; }
+  .finder__results { list-style: none; margin: 0; padding: 0; display: grid; gap: 14px; }
+  .finder-card { border: 1px solid var(--border); border-radius: var(--radius); padding: 16px 18px; background: var(--bg-card); }
+  .finder-card[hidden] { display: none; }
+  .finder-card__head { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px 12px; align-items: baseline; }
+  .finder-card__name { font-size: 18px; margin: 0; }
+  .finder-card__format { font-size: 12px; text-transform: uppercase; letter-spacing: 0.05em; color: var(--text-muted); }
+  .finder-card__stock { font-size: 13px; color: var(--accent); margin: 6px 0 0; font-weight: 600; }
+  .finder-card__facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 8px 18px; margin: 12px 0 8px; }
+  .finder-card__facts dt { font-size: 12px; text-transform: uppercase; letter-spacing: 0.04em; color: var(--text-muted); }
+  .finder-card__facts dd { margin: 2px 0 0; font-size: 14px; }
+  .finder-card__caution { font-size: 13px; margin: 6px 0; }
+  .finder-card__small { font-size: 12px; color: var(--text-muted); margin: 4px 0; }
+  .finder-card__links { display: flex; flex-wrap: wrap; gap: 8px 18px; margin: 10px 0 0; font-size: 14px; }
+  .dose-badge { display: inline-block; font-size: 11px; padding: 1px 8px; border-radius: var(--radius-pill); margin-left: 4px; background: var(--tag-bg); color: var(--text-muted); }
+  .dose-badge--in { background: var(--green-light); color: var(--green); }
+  .dose-badge--low, .dose-badge--high { background: var(--accent-light); color: var(--accent); }
+</style>
+
+<script>
+  const form = document.getElementById('finder') as HTMLFormElement;
+  const list = document.getElementById('finder-results') as HTMLOListElement;
+  const count = document.getElementById('finder-count') as HTMLParagraphElement;
+  const empty = document.getElementById('finder-empty') as HTMLParagraphElement;
+  const veganNote = document.getElementById('finder-vegan-note') as HTMLParagraphElement;
+  const cards = Array.from(list.querySelectorAll<HTMLLIElement>('.finder-card'));
+
+  const val = (name: string) => (form.querySelector(`input[name="${name}"]:checked`) as HTMLInputElement | null)?.value ?? 'any';
+  const num = (v: string | undefined) => (v === undefined || v === '' ? null : Number(v));
+
+  function matches(c: HTMLLIElement) {
+    const d = c.dataset;
+    const format = val('format');
+    if (format !== 'any' && d.format !== format) return false;
+    const take = val('take');
+    if (take === 'own' && d.own !== '1') return false;
+    if (take === 'mixed' && d.own !== '0') return false;
+    const flavour = val('flavour');
+    if (flavour !== 'any' && d.flavour !== flavour && d.flavour !== 'both') return false;
+    const diet = val('diet');
+    if (diet === 'no-fish' && d.nofish !== '1') return false;
+    if (diet === 'no-beef' && d.nobeef !== '1') return false;
+    if (diet === 'vegan' && d.vegan !== '1') return false;
+    const buy = val('buy');
+    if (buy === 'uk' && d.ukany !== '1') return false;
+    if (buy === 'shop' && d.ukshop !== '1') return false;
+    const ingr = val('ingredients');
+    if (ingr !== 'any' && d.ingredients !== ingr) return false;
+    const showUnavailable = (form.querySelector('input[name="unavailable"]') as HTMLInputElement).checked;
+    if (!showUnavailable && d.available !== '1') return false;
+    return true;
+  }
+
+  function update() {
+    const sort = val('sort');
+    const key = sort === 'value' ? 'value' : sort === 'dose' ? 'dose' : 'day';
+    const sorted = [...cards].sort((a, b) => {
+      const x = num(a.dataset[key]);
+      const y = num(b.dataset[key]);
+      if (x === null && y === null) return 0;
+      if (x === null) return 1;
+      if (y === null) return -1;
+      return key === 'dose' ? y - x : x - y;
+    });
+    let shown = 0;
+    for (const c of sorted) {
+      const ok = matches(c);
+      c.hidden = !ok;
+      if (ok) shown++;
+      list.appendChild(c);
+    }
+    count.textContent = `Showing ${shown} of ${cards.length} products.`;
+    empty.hidden = shown !== 0;
+    veganNote.hidden = val('diet') !== 'vegan';
+  }
+
+  form.addEventListener('change', update);
+  form.addEventListener('reset', () => setTimeout(update, 0));
+  update();
+</script>

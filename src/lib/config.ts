@@ -44,6 +44,11 @@ export const CLUSTERS = [
     slug: 'right-for-me',
     name: 'Is It Right For Me?',
     intro: 'Audience-specific evidence and questions — age, sex, diet, and who the research actually applies to.',
+    leadLink: {
+      href: '/which-collagen-is-right-for-me/',
+      text: 'which collagen is right for me',
+      prefix: 'Choosing a product? Filter the ones we\'ve checked by format, flavour, source and price:',
+    },
   },
   {
     slug: 'comparisons',
