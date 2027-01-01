@@ -42,6 +42,18 @@ const flavourText = (p: FinderProduct) =>
   : p.flavoured === 'both' ? (p.flavourNote ?? 'Flavoured and unflavoured versions')
   : 'Flavour not stated';
 
+const allergenName: Record<string, string> = { fish: 'fish', shellfish: 'shellfish', milk: 'milk', soy: 'soy', nuts: 'nuts', egg: 'egg', gluten: 'gluten' };
+const allergenText = (p: FinderProduct) => {
+  const a = p.allergens;
+  const parts: string[] = [];
+  if (a.contains.length) parts.push(`Contains ${a.contains.map((x) => allergenName[x]).join(', ')}`);
+  if (a.mayContain.length) parts.push(`May contain ${a.mayContain.map((x) => allergenName[x]).join(', ')}`);
+  if (a.note) parts.push(a.note);
+  if (a.statement === 'none') parts.push('No allergen statement found: check the pack');
+  else if (a.statement === 'partial') parts.push('No full allergen statement found');
+  return parts.join(' · ');
+};
+
 const dietaryText = (p: FinderProduct) => {
   const parts: string[] = [];
   if (p.vegan) parts.push('Vegan (contains no collagen)');
@@ -169,6 +181,19 @@ const jsonLd = [
         </select>
       </label>
       <label class="finder__field">
+        <span>Allergy</span>
+        <select name="allergy">
+          <option value="any" selected>None</option>
+          <option value="fish">Fish</option>
+          <option value="shellfish">Shellfish (crustaceans or molluscs)</option>
+          <option value="milk">Milk</option>
+          <option value="soy">Soy</option>
+          <option value="nuts">Nuts</option>
+          <option value="egg">Egg</option>
+          <option value="gluten">Gluten</option>
+        </select>
+      </label>
+      <label class="finder__field">
         <span>Sort by</span>
         <select name="sort">
           <option value="day" selected>Lowest cost per day</option>
@@ -189,6 +214,13 @@ const jsonLd = [
     <strong>A note on vegan collagen:</strong> collagen only comes from animals, so no product here contains vegan
     collagen. What's sold as "vegan collagen" is a blend meant to support the body's own collagen production. See
     <a href="/guides/vegan-and-plant-based-collagen-jelly-sticks/">vegan collagen jelly sticks explained</a>.
+  </p>
+  <p id="finder-allergy-note" class="finder__note" hidden>
+    <strong>Allergies: please check the pack.</strong> This hides products whose label or listings say they contain or
+    may contain that allergen, or where listings disagree. It can't confirm the rest are free from it: many of these
+    products have no full allergen statement. Check the printed pack every time, and if you have a serious allergy,
+    ask your GP, allergist or pharmacist before trying a new supplement. For fish, see our
+    <a href="/guides/collagen-jelly-stick-side-effects-fish-allergies/">collagen and fish allergy guide</a>.
   </p>
   <p id="finder-halal-note" class="finder__note" hidden>
     <strong>A note on halal:</strong> this shows products whose brand says they're halal. We haven't seen a certification
@@ -214,6 +246,7 @@ const jsonLd = [
           data-flavour={flav}
           data-source={p.source ?? 'unknown'}
           data-gluten={p.glutenFree === true ? '1' : '0'}
+          data-allergens={[...p.allergens.contains, ...p.allergens.mayContain, ...(p.source === 'marine' || p.source === 'mixed' ? ['fish'] : [])].join(' ')}
           data-halal={p.halal === 'brand-states' ? '1' : '0'}
           data-ukshop={ukShop ? '1' : '0'}
           data-ukany={ukAny ? '1' : '0'}
@@ -237,6 +270,7 @@ const jsonLd = [
             <div><dt>Source</dt><dd>{p.source ? sourceLabel[p.source] : 'Not confirmed'}{p.sourceNote && p.source ? ` · ${p.sourceNote}` : ''}</dd></div>
             <div><dt>Flavour</dt><dd>{flavourText(p)}</dd></div>
             <div><dt>What else is in it</dt><dd>{p.singleIngredient === true ? 'Collagen only' : p.extras ?? 'Not stated'}{p.sweetenerNote ? ` · ${p.sweetenerNote}` : ''}</dd></div>
+            <div><dt>Allergens</dt><dd>{allergenText(p)}</dd></div>
             <div><dt>Dietary</dt><dd>{dietaryText(p)}</dd></div>
             <div><dt>Where to buy</dt><dd>{p.buyAt.map((b) => buyAtLabel[b]).join(', ')}</dd></div>
           </dl>
@@ -269,6 +303,7 @@ const jsonLd = [
       <li><strong>Skin or joints.</strong> Every product here is a collagen peptide product; joint-specific capsules (undenatured Type II) are a different kind of product at a much smaller dose, and aren't listed. Our guide to <a href="/guides/collagen-for-joints-vs-collagen-for-skin/">collagen for joints vs skin</a> explains the difference.</li>
       <li><strong>Reviews and star ratings.</strong> We don't show them. Ratings on Trustpilot are for a company, not a product, and often cover delivery and service; Amazon doesn't allow its ratings to be copied onto other sites. Each product's retailer page shows its own reviews.</li>
       <li><strong>Prices change.</strong> Each card says when its prices were read. Check the retailer before you buy.</li>
+      <li><strong>Allergens.</strong> Each card shows what the label or listings say. Many products have no full allergen statement, so the allergy filter can only hide products known to contain or possibly contain an allergen; it can't confirm the rest are safe. The printed pack is what applies.</li>
       <li><strong>Gluten-free and halal.</strong> These filters only include products where the label, listing or brand says so; "not stated" doesn't mean a product contains gluten or isn't halal. If you have coeliac disease or an allergy, check the printed pack, which is the one that applies.</li>
       <li><strong>Before you start.</strong> If you're pregnant, breastfeeding or take any medication, ask a pharmacist or GP first. Check the label for allergens, especially fish.</li>
     </ul>
@@ -319,6 +354,7 @@ const jsonLd = [
   const empty = document.getElementById('finder-empty') as HTMLParagraphElement;
   const veganNote = document.getElementById('finder-vegan-note') as HTMLParagraphElement;
   const halalNote = document.getElementById('finder-halal-note') as HTMLParagraphElement;
+  const allergyNote = document.getElementById('finder-allergy-note') as HTMLParagraphElement;
   const cards = Array.from(list.querySelectorAll<HTMLLIElement>('.finder-card'));
 
   const selects = Array.from(form.querySelectorAll<HTMLSelectElement>('select'));
@@ -346,6 +382,10 @@ const jsonLd = [
     if (buy === 'shop' && d.ukshop !== '1') return false;
     const ingr = val('ingredients');
     if (ingr !== 'any' && d.ingredients !== ingr) return false;
+    const allergy = val('allergy');
+    if (allergy !== 'any' && (d.allergens ?? '').split(' ').includes(allergy)) return false;
+    // An unconfirmed collagen source could be fish, so hide it for a fish allergy.
+    if (allergy === 'fish' && d.source === 'unknown') return false;
     const showUnavailable = (form.querySelector('input[name="unavailable"]') as HTMLInputElement).checked;
     if (!showUnavailable && d.available !== '1') return false;
     return true;
@@ -373,6 +413,7 @@ const jsonLd = [
     empty.hidden = shown !== 0;
     veganNote.hidden = val('source') !== 'plant';
     halalNote.hidden = val('dietary') !== 'halal';
+    allergyNote.hidden = val('allergy') === 'any';
     // Highlight the questions someone has answered.
     for (const sel of selects) sel.classList.toggle('is-set', sel.name !== 'sort' && sel.value !== 'any');
   }
