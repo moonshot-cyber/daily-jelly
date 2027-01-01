@@ -93,7 +93,7 @@ img {
 }
 .site-nav {
   display: flex;
-  gap: 26px;
+  gap: 16px;
   flex-wrap: wrap;
 }
 .site-nav a {

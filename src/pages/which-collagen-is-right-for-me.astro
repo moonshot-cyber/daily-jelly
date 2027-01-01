@@ -89,7 +89,7 @@ const jsonLd = [
     '@type': 'BreadcrumbList',
     itemListElement: [
       { '@type': 'ListItem', position: 1, name: 'Home', item: SITE.url },
-      { '@type': 'ListItem', position: 2, name: 'Which collagen is right for me?', item: pageURL },
+      { '@type': 'ListItem', position: 2, name: 'Collagen Finder', item: pageURL },
     ],
   },
   {
@@ -103,11 +103,11 @@ const jsonLd = [
 <Base
   title="Which Collagen Is Right for Me? A Filter for UK Collagen Products"
   description="Filter UK collagen jelly sticks, powders, liquids and capsules by format, flavour, fish or beef, where to buy, price per day and collagen per pound. Label facts, no rankings."
-  activeNav="where-to-buy"
+  activeNav="finder"
   jsonLd={jsonLd}
 >
   <nav aria-label="Breadcrumb" style="font-size: 13px; color: var(--text-muted); margin-bottom: 14px;">
-    <a href="/" style="color: var(--text-muted);">Home</a> / <span>Which collagen is right for me?</span>
+    <a href="/" style="color: var(--text-muted);">Home</a> / <span>Collagen Finder</span>
   </nav>
   <p style="font-size: 12px; text-transform: uppercase; letter-spacing: 0.06em; color: var(--text-muted); margin: 0 0 10px;">Tool · updated {FINDER_LAST_UPDATED}</p>
   <h1 style="font-size: 30px; margin: 0 0 10px; max-width: 640px;">Which collagen is right for me?</h1>

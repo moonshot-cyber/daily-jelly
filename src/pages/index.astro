@@ -90,6 +90,14 @@ const topPick = GUIDE_PRODUCTS.find(p => p.quickPick === 'overall' && !p.unavail
     </div>
   )}
 
+  <a class="finder-cta" href="/which-collagen-is-right-for-me/">
+    <span class="finder-cta__text">
+      <strong>Not sure which collagen to choose?</strong>
+      Filter 20 jelly sticks, powders, liquids and capsules by format, flavour, source, allergens, dose and price.
+    </span>
+    <span class="finder-cta__btn">Use the Collagen Finder →</span>
+  </a>
+
   <EmailCapture compact />
 
   <h2 style="font-size: 22px; margin: 8px 0 16px;">Start here</h2>
@@ -111,3 +119,11 @@ const topPick = GUIDE_PRODUCTS.find(p => p.quickPick === 'overall' && !p.unavail
   )}
   <p style="margin: 20px 0 0;"><a href="/guides/" class="btn btn--outline">See all guides →</a></p>
 </Base>
+
+<style>
+  .finder-cta { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 20px; margin: 8px 0 28px; padding: 18px 20px; background: var(--accent-light); border: 1px solid var(--accent); border-radius: var(--radius); color: var(--text); text-decoration: none; }
+  .finder-cta:hover { background: #EEDADD; }
+  .finder-cta__text { font-size: 15px; max-width: 560px; }
+  .finder-cta__text strong { display: block; font-size: 17px; margin-bottom: 2px; }
+  .finder-cta__btn { display: inline-flex; padding: 9px 18px; border-radius: var(--radius-pill); background: var(--accent); color: var(--text-light); font-weight: 600; font-size: 14px; white-space: nowrap; }
+</style>
