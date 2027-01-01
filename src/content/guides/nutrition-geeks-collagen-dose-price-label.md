@@ -6,7 +6,7 @@ readTime: "6 min"
 publishDate: "2026-11-03"
 cluster: comparisons
 draft: false
-dateModified: "2026-12-30"
+dateModified: "2027-01-01"
 faqs:
   - q: "How much collagen is in Nutrition Geeks Collagen Glow Up?"
     a: "Each 14g serving (2 flat tablespoons) is hydrolysed bovine collagen peptides, the only ingredient, and the nutrition panel gives 12.6g of protein per serving. The brand's page shows a third-party result confirming 14g of collagen per serving against its label claim. We haven't tested it; this is the label."
@@ -14,6 +14,14 @@ faqs:
     a: "One ingredient: hydrolysed bovine collagen peptides. The label gives a 14g serving (two flat tablespoons) containing 12.6g of protein, with 50 kcal and no fat, carbohydrate or sugar, plus a full amino acid breakdown. The brand says it is sourced from grass-fed Brazilian cattle and is not suitable for vegetarians or vegans."
   - q: "How much does Nutrition Geeks collagen cost per serving?"
     a: "A 420g pack is described as one month's supply, which is 30 servings of 14g. At £16.99 for a single pack, the price on the add-to-basket button when we read the brand's page on 30 December 2026, that's about 57p a serving. The page's pack selector also showed £15.29 for one pack (about 51p a serving), £13.33 a pack for three and £12.50 a pack for six (about 44p and 42p), without saying which are one-off and which are subscription prices. Prices change, so check the brand's page."
+  - q: "How do you take Nutrition Geeks collagen?"
+    a: "The brand's directions are to add 2 flat tablespoons (14g) to food or drinks once a day. It suggests mixing it into hot drinks such as coffee, or adding it to porridge or smoothies, and says it works in both hot and cold options. The page doesn't say what time of day to take it."
+  - q: "Does Nutrition Geeks sell collagen tablets or capsules?"
+    a: "Not that we could find. When we checked the brand's website on 1 January 2027, the only collagen product we found was Collagen Glow Up powder. If you'd prefer tablets, our guide to collagen tablets vs jelly sticks covers how many tablets it takes to reach a typical dose."
+  - q: "How many calories are in Nutrition Geeks collagen?"
+    a: "50kcal (211kJ) per 14g serving, according to the label, with no fat, carbohydrate or sugar. Almost all of it is protein: 12.6g per serving."
+  - q: "Is Nutrition Geeks collagen third-party tested?"
+    a: "The brand's page shows a third-party test result dated 20 November 2026, naming Light Labs and Marfleet Analytical Services, reporting that the collagen protein meets its label claim of 14g per serving. An earlier result, dated 24 August 2026, showed the same. We've only seen the page's summary, not the full lab report, and a label-accuracy test checks what's in the bag, not what the product does."
   - q: "Does Nutrition Geeks collagen contain vitamin C?"
     a: "No. The ingredients list shows hydrolysed bovine collagen peptides only. The brand offers a separate vitamin C product as a free gift with its six-pack bundle, but that isn't in the collagen powder."
   - q: "Does Nutrition Geeks collagen work? Is it any good?"
@@ -22,7 +30,7 @@ faqs:
     a: "No. It is bovine collagen, and the brand's own page says it is not suitable for vegetarians or vegans."
 ---
 
-Nutrition Geeks Collagen Glow Up has 14g of collagen peptides per serving (2 flat tablespoons), with 12.6g of protein on the nutrition panel. It doesn't contain vitamin C. A single £16.99 pack works out at about 57p a serving.
+**Each serving of Nutrition Geeks Collagen Glow Up is 14g of collagen peptides**: 2 flat tablespoons of powder, taken once a day. It doesn't contain vitamin C, and a single £16.99 pack works out at about 57p a serving. (The nutrition panel counts 12.6g of each 14g serving as protein; the difference is [explained below](#how-much-collagen-is-in-nutrition-geeks).)
 
 **We haven't tested this product.** Everything below comes from the brand's label and product page, last read on 30 December 2026 (first read on 26 October 2026), plus our own arithmetic. Nothing here is a verdict on whether it works, and we have no first-hand experience of how it tastes or mixes.
 
@@ -30,7 +38,7 @@ Nutrition Geeks Collagen Glow Up has 14g of collagen peptides per serving (2 fla
 
 <div class="claim-box">
 <ul>
-<li><strong>What it is:</strong> an unflavoured powder of hydrolysed bovine collagen peptides, the only ingredient</li>
+<li><strong>What it is:</strong> an unflavoured powder of hydrolysed bovine collagen peptides, the only ingredient. We found no Nutrition Geeks collagen tablets or capsules on the brand's site (1 January 2027)</li>
 <li><strong>Pack:</strong> 420g, which the brand calls a one-month supply (30 servings of 14g)</li>
 <li><strong>Serving:</strong> 2 flat tablespoons (14g), once a day</li>
 <li><strong>Collagen per serving:</strong> 14g of collagen peptides; 12.6g of protein on the nutrition panel</li>
@@ -61,6 +69,18 @@ The label also lists 15 other amino acids. Glycine, proline and hydroxyproline a
 The two figures measure different things: 14g is the weight of collagen peptide powder in a serving, and 12.6g is how much of that the nutrition panel counts as protein. When we first read the page in October, the front of the pack in the product photo read "14,000mg collagen peptides". We've used the 12.6g as the collagen figure in the price maths below because it is the number on the panel; using 14g instead would lower each cost per 1,000mg by about 10%.
 
 The page says the collagen is Type I and Type III, sourced from "grass-fed, pasture-raised Brazilian cattle", and the powder is "virtually odourless and tasteless". It doesn't give the proportions of Type I and III.
+
+## How to take Nutrition Geeks collagen
+
+The brand's directions, as its product page gave them on 30 December 2026:
+
+- **How much:** "Add 2 flat tablespoons (14g) to food or drinks once per day."
+- **What to mix it with:** "Mix into hot drinks such as coffee, or add to meals like porridge or smoothies." The page says it "works well in both hot and cold options".
+- **When:** the page doesn't say. We haven't found evidence that time of day matters for collagen; our guide to the [best time of day to take collagen](/guides/best-time-of-day-to-take-collagen) explains why.
+
+Hot drinks don't damage hydrolysed collagen at drinking temperatures, which our guide to [collagen in coffee](/guides/can-you-take-collagen-with-coffee) covers. If you're weighing it against other unflavoured powders, our [tasteless collagen guide](/guides/tasteless-collagen-unflavoured-powders-uk) compares what each brand says about taste and mixing.
+
+**Tablets or capsules?** As far as we could find, Nutrition Geeks sells its collagen only as this powder: we found no Nutrition Geeks collagen tablets or capsules when we checked its site on 1 January 2027. For what tablets typically hold, see [collagen tablets vs jelly sticks](/guides/collagen-tablets-vs-collagen-jelly-sticks).
 
 ## Does Nutrition Geeks collagen contain vitamin C?
 
