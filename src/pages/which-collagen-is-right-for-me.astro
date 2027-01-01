@@ -181,6 +181,17 @@ const jsonLd = [
         </select>
       </label>
       <label class="finder__field">
+        <span>Collagen a day</span>
+        <select name="dose">
+          <option value="any" selected>Any amount</option>
+          <option value="trial">Within the trial range (2.5g–15g)</option>
+          <option value="lt2500">Under 2.5g</option>
+          <option value="2500-5000">2.5g to 5g</option>
+          <option value="5000-10000">Over 5g, up to 10g</option>
+          <option value="gt10000">Over 10g</option>
+        </select>
+      </label>
+      <label class="finder__field">
         <span>Allergy</span>
         <select name="allergy">
           <option value="any" selected>None</option>
@@ -198,7 +209,7 @@ const jsonLd = [
         <select name="sort">
           <option value="day" selected>Lowest cost per day</option>
           <option value="value">Most collagen for the money</option>
-          <option value="dose">Most collagen per day</option>
+          <option value="dose">Highest collagen dose first</option>
         </select>
       </label>
     </div>
@@ -298,6 +309,7 @@ const jsonLd = [
   <div class="post-body" style="font-size: 15px;">
     <ul>
       <li><strong>Trial range.</strong> The collagen trials we cover used 2.5g to 15g a day. "Within the trial range" means the label's daily serving falls inside that; it doesn't mean the product has been tested or will work. More in <a href="/guides/how-much-collagen-per-day/">how much collagen per day</a>.</li>
+      <li><strong>Collagen a day.</strong> The amount in the label's recommended daily serving, which is sometimes more than one scoop or capsule (Hunter & Gather recommends two 5g scoops; Proto-Col is four capsules). Where the label gives protein rather than collagen, we use the protein figure, as our reviews do. Products that don't state an amount are left out when you filter by dose.</li>
       <li><strong>Cost per day vs per 1,000mg.</strong> Cost per day is what one day's serving costs. Cost per 1,000mg is what you pay for each gram of collagen, the fairer way to compare a 1g stick with a 20g scoop. See the <a href="/collagen-price-index/">UK collagen price index</a>.</li>
       <li><strong>Time of day.</strong> There's no filter for it, because we haven't found evidence that it matters: taking it every day matters more. See <a href="/guides/best-time-of-day-to-take-collagen/">the best time of day to take collagen</a>.</li>
       <li><strong>Skin or joints.</strong> Every product here is a collagen peptide product; joint-specific capsules (undenatured Type II) are a different kind of product at a much smaller dose, and aren't listed. Our guide to <a href="/guides/collagen-for-joints-vs-collagen-for-skin/">collagen for joints vs skin</a> explains the difference.</li>
@@ -382,6 +394,16 @@ const jsonLd = [
     if (buy === 'shop' && d.ukshop !== '1') return false;
     const ingr = val('ingredients');
     if (ingr !== 'any' && d.ingredients !== ingr) return false;
+    const dose = val('dose');
+    if (dose !== 'any') {
+      const mg = num(d.dose);
+      if (mg === null) return false;
+      if (dose === 'trial' && (mg < 2500 || mg > 15000)) return false;
+      if (dose === 'lt2500' && mg >= 2500) return false;
+      if (dose === '2500-5000' && (mg < 2500 || mg > 5000)) return false;
+      if (dose === '5000-10000' && (mg <= 5000 || mg > 10000)) return false;
+      if (dose === 'gt10000' && mg <= 10000) return false;
+    }
     const allergy = val('allergy');
     if (allergy !== 'any' && (d.allergens ?? '').split(' ').includes(allergy)) return false;
     // An unconfirmed collagen source could be fish, so hide it for a fish allergy.
