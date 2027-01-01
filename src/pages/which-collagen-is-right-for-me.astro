@@ -1,0 +1,587 @@
+---
+import Base from '../layouts/Base.astro';
+import Disclosure from '../components/Disclosure.astro';
+import { getCollection } from 'astro:content';
+import { SITE } from '../lib/config';
+import { FINDER_PRODUCTS, FINDER_LAST_UPDATED, TRIAL_RANGE_MG, type FinderProduct } from '../lib/collagen-finder';
+
+// Only link reviews that are live, so a product whose article is still a
+// draft shows "review coming soon" instead of a 404.
+const published = new Set((await getCollection('guides', (g) => !g.data.draft)).map((g) => g.slug));
+
+const pageURL = new URL('/which-collagen-is-right-for-me/', SITE.url).toString();
+
+const gbp = (n: number) => (n < 0.1 ? `£${n.toFixed(3).replace(/0$/, '')}` : `£${n.toFixed(2)}`);
+const range = (lo: number | null, hi: number | null) =>
+  lo == null ? 'Not stated' : hi == null || lo === hi ? gbp(lo) : `${gbp(lo)}–${gbp(hi).slice(1)}`;
+
+const doseBadge = (p: FinderProduct) => {
+  if (p.source === 'plant-blend') return { cls: 'none', text: 'Contains no collagen' };
+  if (p.collagenMgPerDay == null) return { cls: 'none', text: 'Collagen amount not stated' };
+  if (p.collagenMgPerDay < TRIAL_RANGE_MG.low) return { cls: 'low', text: 'Below the trial range' };
+  if (p.collagenMgPerDay > TRIAL_RANGE_MG.high) return { cls: 'high', text: 'Above the trial range' };
+  return { cls: 'in', text: 'Within the trial range' };
+};
+
+const sourceLabel: Record<string, string> = {
+  marine: 'Marine (fish)',
+  bovine: 'Bovine (beef)',
+  mixed: 'Mixed sources',
+  'plant-blend': 'Plant-based blend (no collagen)',
+};
+const brandFromLabel: Record<string, string> = { korea: 'Korea', uk: 'UK', us: 'US', nz: 'New Zealand' };
+const buyAtLabel: Record<string, string> = {
+  supermarket: 'Supermarket',
+  'high-street': 'High street',
+  'online-uk': 'Online (UK)',
+  amazon: 'Amazon UK',
+  import: 'Imported (ships from overseas)',
+};
+const flavourText = (p: FinderProduct) =>
+  p.flavoured === true ? `Flavoured${p.flavourNote ? `: ${p.flavourNote}` : ''}`
+  : p.flavoured === false ? (p.flavourNote ?? 'Unflavoured')
+  : p.flavoured === 'both' ? (p.flavourNote ?? 'Flavoured and unflavoured versions')
+  : 'Flavour not stated';
+
+const allergenName: Record<string, string> = { fish: 'fish', shellfish: 'shellfish', milk: 'milk', soy: 'soy', nuts: 'nuts', egg: 'egg', gluten: 'gluten' };
+const allergenText = (p: FinderProduct) => {
+  const a = p.allergens;
+  const parts: string[] = [];
+  if (a.contains.length) parts.push(`Contains ${a.contains.map((x) => allergenName[x]).join(', ')}`);
+  if (a.mayContain.length) parts.push(`May contain ${a.mayContain.map((x) => allergenName[x]).join(', ')}`);
+  if (a.note) parts.push(a.note);
+  if (a.statement === 'none') parts.push('No allergen statement found: check the pack');
+  else if (a.statement === 'partial') parts.push('No full allergen statement found');
+  return parts.join(' · ');
+};
+
+const dietaryText = (p: FinderProduct) => {
+  const parts: string[] = [];
+  if (p.vegan) parts.push('Vegan (contains no collagen)');
+  else parts.push('Not vegetarian or vegan');
+  if (p.glutenFree === true) parts.push(`Gluten-free: ${p.glutenNote}`);
+  else if (p.glutenFree === 'may-contain') parts.push(p.glutenNote ?? 'May contain gluten');
+  else parts.push('Gluten: not stated');
+  parts.push(p.halal === 'brand-states' ? `Halal: ${p.halalNote}` : 'Halal: not stated');
+  return parts.join(' · ');
+};
+
+const products = [...FINDER_PRODUCTS].sort((a, b) => (a.costPerDayLow ?? 99) - (b.costPerDayLow ?? 99));
+
+const faqs = [
+  {
+    q: 'Which collagen is best?',
+    a: "There's no single best one, and we don't rank products on results, because the evidence can't separate one brand from another. What differs is format, dose, source, price and how you take it. This finder filters the products we've checked on those, so you can pick what suits you.",
+  },
+  {
+    q: 'Does it matter what time of day I take collagen?',
+    a: "We haven't found evidence that it does. Taking it consistently, every day, matters more than when. Our guide to the best time of day to take collagen explains why.",
+  },
+  {
+    q: 'Is there a vegan collagen?',
+    a: 'No. Collagen comes from animals. Products sold as "vegan collagen" are blends meant to support the body\'s own collagen, usually with vitamin C, and contain no collagen themselves.',
+  },
+];
+
+const jsonLd = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Home', item: SITE.url },
+      { '@type': 'ListItem', position: 2, name: 'Which collagen is right for me?', item: pageURL },
+    ],
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: faqs.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
+  },
+];
+---
+
+<Base
+  title="Which Collagen Is Right for Me? A Filter for UK Collagen Products"
+  description="Filter UK collagen jelly sticks, powders, liquids and capsules by format, flavour, fish or beef, where to buy, price per day and collagen per pound. Label facts, no rankings."
+  activeNav="where-to-buy"
+  jsonLd={jsonLd}
+>
+  <nav aria-label="Breadcrumb" style="font-size: 13px; color: var(--text-muted); margin-bottom: 14px;">
+    <a href="/" style="color: var(--text-muted);">Home</a> / <span>Which collagen is right for me?</span>
+  </nav>
+  <p style="font-size: 12px; text-transform: uppercase; letter-spacing: 0.06em; color: var(--text-muted); margin: 0 0 10px;">Tool · updated {FINDER_LAST_UPDATED}</p>
+  <h1 style="font-size: 30px; margin: 0 0 10px; max-width: 640px;">Which collagen is right for me?</h1>
+  <p style="color: var(--text-muted); margin: 0 0 12px; font-size: 15px; max-width: 600px;">
+    Answer as many or as few questions as you like, and the list narrows to the products that fit. Every
+    figure comes from the product's label and retailer listings, checked for our reviews. We haven't tested
+    these products, and we don't rank them on results: the evidence can't tell one brand from another.
+    What it can tell you is whether a product's daily dose sits inside the 2.5g to 15g range the trials used.
+  </p>
+
+  <Disclosure />
+
+  <form id="finder" class="finder" aria-describedby="finder-count">
+    <div class="finder__grid">
+      <label class="finder__field">
+        <span>What's your end goal?</span>
+        <select name="goal">
+          <option value="any" selected>General wellbeing</option>
+          <option value="skin">Skin</option>
+          <option value="joints">Joints</option>
+          <option value="gym">Gym and training</option>
+          <option value="diet">Dieting or weight management</option>
+          <option value="alternatives">An alternative to supplements</option>
+          <option value="peptides">I've heard about peptides</option>
+        </select>
+      </label>
+      <label class="finder__field">
+        <span>Your age</span>
+        <select name="age">
+          <option value="any" selected>Prefer not to say</option>
+          <option value="young">18 to 29</option>
+          <option value="mid">30s and 40s</option>
+          <option value="fifties">50s</option>
+          <option value="older">60 and over</option>
+        </select>
+      </label>
+      <label class="finder__field">
+        <span>Format</span>
+        <select name="format">
+          <option value="any" selected>No preference</option>
+          <option value="jelly-stick">Jelly stick</option>
+          <option value="powder">Powder</option>
+          <option value="liquid">Liquid sachet or shot</option>
+          <option value="capsule">Capsules</option>
+        </select>
+      </label>
+      <label class="finder__field">
+        <span>How you'll take it</span>
+        <select name="take">
+          <option value="any" selected>Either</option>
+          <option value="own">On its own, no water (on the move)</option>
+          <option value="mixed">Stirred into a drink or food</option>
+        </select>
+      </label>
+      <label class="finder__field">
+        <span>Flavour</span>
+        <select name="flavour">
+          <option value="any" selected>Either</option>
+          <option value="flavoured">Flavoured</option>
+          <option value="unflavoured">Unflavoured</option>
+        </select>
+      </label>
+      <label class="finder__field">
+        <span>Collagen source (ingredients)</span>
+        <select name="source">
+          <option value="any" selected>Any</option>
+          <option value="marine">Fish (marine)</option>
+          <option value="bovine">Beef (bovine)</option>
+          <option value="plant">No animal products (vegan)</option>
+        </select>
+      </label>
+      <label class="finder__field">
+        <span>Dietary needs</span>
+        <select name="dietary">
+          <option value="any" selected>None</option>
+          <option value="gluten">Gluten-free (stated)</option>
+          <option value="halal">Halal (stated by brand)</option>
+        </select>
+      </label>
+      <label class="finder__field">
+        <span>Brand from</span>
+        <select name="brandfrom">
+          <option value="any" selected>Anywhere</option>
+          <option value="korea">Korea</option>
+          <option value="uk">UK</option>
+          <option value="us">US</option>
+          <option value="nz">New Zealand</option>
+        </select>
+      </label>
+      <label class="finder__field">
+        <span>Where to buy</span>
+        <select name="buy">
+          <option value="any" selected>Anywhere, including Korea</option>
+          <option value="uk">A UK seller (shop or online)</option>
+          <option value="shop">A supermarket or high-street shop</option>
+        </select>
+      </label>
+      <label class="finder__field">
+        <span>Added ingredients</span>
+        <select name="ingredients">
+          <option value="any" selected>Don't mind</option>
+          <option value="plain">Plain collagen only</option>
+          <option value="extras">With added vitamins or extras</option>
+        </select>
+      </label>
+      <label class="finder__field">
+        <span>Collagen a day</span>
+        <select name="dose">
+          <option value="any" selected>Any amount</option>
+          <option value="trial">Within the trial range (2.5g–15g)</option>
+          <option value="lt2500">Under 2.5g</option>
+          <option value="2500-5000">2.5g to 5g</option>
+          <option value="5000-10000">Over 5g, up to 10g</option>
+          <option value="gt10000">Over 10g</option>
+        </select>
+      </label>
+      <label class="finder__field">
+        <span>Allergy</span>
+        <select name="allergy">
+          <option value="any" selected>None</option>
+          <option value="fish">Fish</option>
+          <option value="shellfish">Shellfish (crustaceans or molluscs)</option>
+          <option value="milk">Milk</option>
+          <option value="soy">Soy</option>
+          <option value="nuts">Nuts</option>
+          <option value="egg">Egg</option>
+          <option value="gluten">Gluten</option>
+        </select>
+      </label>
+      <label class="finder__field">
+        <span>Sort by</span>
+        <select name="sort">
+          <option value="day" selected>Lowest cost per day</option>
+          <option value="value">Most collagen for the money</option>
+          <option value="dose">Highest collagen dose first</option>
+        </select>
+      </label>
+    </div>
+
+    <p class="finder__row">
+      <label class="finder__check"><input type="checkbox" name="unavailable" /> Include out-of-stock products</label>
+      <button type="reset" class="btn btn--outline finder__reset">Start again</button>
+    </p>
+  </form>
+
+  <p id="finder-count" class="finder__count" aria-live="polite"></p>
+  <p id="finder-vegan-note" class="finder__note" hidden>
+    <strong>A note on vegan collagen:</strong> collagen only comes from animals, so no product here contains vegan
+    collagen. What's sold as "vegan collagen" is a blend meant to support the body's own collagen production. See
+    <a href="/guides/vegan-and-plant-based-collagen-jelly-sticks/">vegan collagen jelly sticks explained</a>.
+  </p>
+  <p class="finder__note" data-show="goal=peptides" hidden>
+    <strong>Collagen peptides and "peptides":</strong> every product here is collagen peptides. "Hydrolysed collagen"
+    means collagen broken into short chains (peptides) so it can be digested, which is what nearly every UK collagen
+    supplement is; see <a href="/guides/what-hydrolysed-collagen-means-on-a-uk-label/">what "hydrolysed collagen" means</a>
+    and <a href="/guides/collagen-peptides-vs-collagen-jelly-sticks/">collagen peptides vs jelly sticks</a>. The
+    "peptides" promoted on social media, such as BPC-157 or TB-500, are something else: unlicensed injectables sold
+    "for research purposes only", not food supplements, and the UK medicines regulator says that label doesn't put
+    them outside medicines law (<a href="https://news.stv.tv/scotland/the-peptide-boom-call-for-review-of-legal-loophole-allowing-unregulated-injectables-to-be-sold-online" target="_blank" rel="noopener">STV News, March 2026</a>).
+    We don't cover or recommend those.
+  </p>
+  <p class="finder__note" data-show="goal=gym" hidden>
+    <strong>Collagen and training:</strong> the muscle trials paired 10g to 15g of collagen peptides a day with
+    resistance training. In the clearest one, older men taking 15g a day gained more muscle and strength than those
+    taking a placebo; nothing suggests collagen alone, without training, does the same. In the best head-to-head trial,
+    collagen wasn't significantly different from whey protein, so it isn't shown to beat it. We've sorted by highest
+    dose first. No UK claim is authorised for collagen and muscle. More in
+    <a href="/guides/is-collagen-good-for-men/">is collagen good for men?</a> and
+    <a href="/guides/collagen-in-your-60s-and-beyond/">collagen in your 60s and beyond</a>.
+  </p>
+  <p class="finder__note" data-show="goal=skin" hidden>
+    <strong>Collagen and skin:</strong> the skin trials we cover used from 2.5g a day (the VERISOL trial ran for 8 weeks),
+    and the evidence reviews are mixed; no UK claim is authorised for collagen and skin. The only authorised claim is
+    that vitamin C contributes to normal collagen formation for the normal function of skin. See
+    <a href="/guides/does-collagen-improve-skin-elasticity/">does collagen improve skin elasticity?</a> and
+    <a href="/guides/25-studies-one-question-does-eating-collagen-reach-your-skin/">25 studies, one question</a>.
+  </p>
+  <p class="finder__note" data-show="goal=joints" hidden>
+    <strong>Collagen and joints:</strong> the joint trials we cover used 3g to 10g of collagen peptides a day, over months
+    rather than weeks: a Korean knee trial at 3g, a runners' knee trial at 5g and a trial in athletes at 10g for 24 weeks.
+    Joint-specific capsules (undenatured Type II) are a different product at a much smaller dose, and aren't listed here.
+    No UK claim is authorised for collagen and joints. See
+    <a href="/guides/korean-collagen-knee-osteoarthritis-trial/">the knee trial</a> and
+    <a href="/guides/collagen-for-joints-vs-collagen-for-skin/">collagen for joints vs skin</a>.
+  </p>
+  <p class="finder__note" data-show="goal=diet" hidden>
+    <strong>Dieting and weight:</strong> this site doesn't cover weight loss, and no UK claim is authorised for collagen
+    and weight. One product here (SlimFast) is sold under weight management; we report its collagen only and haven't
+    assessed that. If you're taking weight-loss medication, ask your pharmacist or GP before adding a supplement.
+  </p>
+  <p class="finder__note" data-show="goal=alternatives" hidden>
+    <strong>Alternatives to supplements:</strong> bone broth does contain collagen. The UK broths we read state 3.5g to 6g
+    a pack, at two to three times the price per gram of a supplement, and no trial has tested broth for skin or joints
+    (<a href="/guides/bone-broth-vs-collagen-supplements/">bone broth vs collagen supplements</a>). Plant-based
+    "vegan collagen" contains no collagen (<a href="/guides/vegan-and-plant-based-collagen-jelly-sticks/">explained here</a>).
+    Vitamin C is the one nutrient with an authorised claim linked to collagen: see
+    <a href="/guides/why-collagen-and-vitamin-c-are-sold-together/">why collagen and vitamin C are sold together</a>.
+  </p>
+  <p class="finder__note" data-show="age=young age=mid" hidden>
+    <strong>Your age:</strong> no trial has compared starting collagen at 25, 35 or 45, and the trials that found results
+    included a wide range of ages. Taking it consistently matters more than when in life you start. None of the products
+    here is made differently for a particular age group. More in
+    <a href="/guides/starting-collagen-in-your-30s/">starting collagen in your 30s</a>.
+  </p>
+  <p class="finder__note" data-show="age=fifties" hidden>
+    <strong>Your age:</strong> collagen loss speeds up after menopause, but no trial has tested whether a supplement
+    addresses that, and the evidence for this age group is thinner than the marketing suggests. None of the products here
+    is made differently for a particular age group. More in <a href="/guides/collagen-after-50/">collagen after 50</a>.
+  </p>
+  <p class="finder__note" data-show="age=older" hidden>
+    <strong>Your age:</strong> the most age-relevant evidence from 60 onwards is about joint pain and muscle strength,
+    not skin, at 3g to 15g a day (the muscle trial paired 15g with resistance training). That's more than a single jelly
+    stick holds, so the "Collagen a day" question may help. If you take regular medication, ask your pharmacist first.
+    More in <a href="/guides/collagen-in-your-60s-and-beyond/">collagen in your 60s and beyond</a>.
+  </p>
+  <p id="finder-allergy-note" class="finder__note" hidden>
+    <strong>Allergies: please check the pack.</strong> This hides products whose label or listings say they contain or
+    may contain that allergen, or where listings disagree. It can't confirm the rest are free from it: many of these
+    products have no full allergen statement. Check the printed pack every time, and if you have a serious allergy,
+    ask your GP, allergist or pharmacist before trying a new supplement. For fish, see our
+    <a href="/guides/collagen-jelly-stick-side-effects-fish-allergies/">collagen and fish allergy guide</a>.
+  </p>
+  <p id="finder-halal-note" class="finder__note" hidden>
+    <strong>A note on halal:</strong> this shows products whose brand says they're halal. We haven't seen a certification
+    mark on any product we've checked, and for bovine collagen that depends on how the cattle were slaughtered. Fish
+    collagen is often treated differently. If it matters to you, look for a recognised certification mark on the pack;
+    our <a href="/guides/are-collagen-jelly-sticks-halal/">halal guide</a> explains what to look for.
+  </p>
+  <p id="finder-empty" class="finder__note" hidden>No products match all of those answers. Try setting one of them back to "No preference".</p>
+
+  <ol id="finder-results" class="finder__results">
+    {products.map((p) => {
+      const badge = doseBadge(p);
+      const reviewLive = published.has(p.reviewSlug);
+      const buyRel = p.buyLink?.sponsored || p.buyLink?.amazon ? 'noopener sponsored' : 'noopener';
+      const flav = p.flavoured === 'both' ? 'both' : p.flavoured === true ? 'flavoured' : p.flavoured === false ? 'unflavoured' : 'unknown';
+      const ukShop = p.buyAt.some((b) => b === 'supermarket' || b === 'high-street');
+      const ukAny = p.buyAt.some((b) => b !== 'import');
+      const ingr = p.singleIngredient === true ? 'plain' : p.singleIngredient === false ? 'extras' : 'unknown';
+      return (
+        <li
+          class="finder-card"
+          data-format={p.format}
+          data-own={p.noWaterNeeded ? '1' : '0'}
+          data-flavour={flav}
+          data-source={p.source ?? 'unknown'}
+          data-brandfrom={p.brandFrom ?? 'unknown'}
+          data-gluten={p.glutenFree === true ? '1' : '0'}
+          data-allergens={[...p.allergens.contains, ...p.allergens.mayContain, ...(p.source === 'marine' || p.source === 'mixed' ? ['fish'] : [])].join(' ')}
+          data-halal={p.halal === 'brand-states' ? '1' : '0'}
+          data-ukshop={ukShop ? '1' : '0'}
+          data-ukany={ukAny ? '1' : '0'}
+          data-ingredients={ingr}
+          data-available={p.available ? '1' : '0'}
+          data-day={p.costPerDayLow ?? ''}
+          data-value={p.costPer1000mgLow ?? ''}
+          data-dose={p.collagenMgPerDay ?? ''}
+        >
+          <div class="finder-card__head">
+            <h2 class="finder-card__name">
+              {reviewLive
+                ? <a href={`/guides/${p.reviewSlug}/`}>{p.name}</a>
+                : p.buyLink && p.available
+                  ? <a href={p.buyLink.href} target="_blank" rel={buyRel}>{p.name}</a>
+                  : p.name}
+            </h2>
+            <span class="finder-card__format">{p.formatLabel}</span>
+          </div>
+          {!p.available && <p class="finder-card__stock">Out of stock: {p.availabilityNote}</p>}
+          <div class="finder-card__actions">
+            {p.buyLink && p.available && (
+              <a class="pill pill--solid" href={p.buyLink.href} target="_blank" rel={buyRel}>Check price at {p.buyLink.name} ↗</a>
+            )}
+            {reviewLive
+              ? <a class="pill pill--outline" href={`/guides/${p.reviewSlug}/`}>{p.reviewLabel ?? 'Read our review'} →</a>
+              : <span class="pill pill--muted">Review coming soon</span>}
+          </div>
+          <dl class="finder-card__facts">
+            <div><dt>Collagen a day</dt><dd>{p.collagenMgPerDay != null ? `${p.collagenMgPerDay.toLocaleString('en-GB')}mg` : 'Not stated'} <span class={`dose-badge dose-badge--${badge.cls}`}>{badge.text}</span></dd></div>
+            <div><dt>Serving</dt><dd>{p.servingNote}</dd></div>
+            <div><dt>How you take it</dt><dd>{p.howToTake}</dd></div>
+            <div><dt>Cost per day</dt><dd>{range(p.costPerDayLow, p.costPerDayHigh)}</dd></div>
+            <div><dt>Per 1,000mg collagen</dt><dd>{p.source === 'plant-blend' ? 'Not comparable (no collagen)' : range(p.costPer1000mgLow, p.costPer1000mgHigh)}</dd></div>
+            <div><dt>Source</dt><dd>{p.source ? sourceLabel[p.source] : 'Not confirmed'}{p.sourceNote && p.source ? ` · ${p.sourceNote}` : ''}</dd></div>
+            <div><dt>Flavour</dt><dd>{flavourText(p)}</dd></div>
+            <div><dt>What else is in it</dt><dd>{p.singleIngredient === true ? 'Collagen only' : p.extras ?? 'Not stated'}{p.sweetenerNote ? ` · ${p.sweetenerNote}` : ''}</dd></div>
+            <div><dt>Allergens</dt><dd>{allergenText(p)}</dd></div>
+            <div><dt>Dietary</dt><dd>{dietaryText(p)}</dd></div>
+            <div><dt>Brand from</dt><dd>{p.brandFrom ? brandFromLabel[p.brandFrom] : 'Not confirmed'}{p.brandFromNote ? ` · ${p.brandFromNote}` : ''}</dd></div>
+            <div><dt>Where to buy</dt><dd>{p.buyAt.map((b) => buyAtLabel[b]).join(', ')}</dd></div>
+          </dl>
+          {p.cautions && p.cautions.length > 0 && (
+            <p class="finder-card__caution"><strong>Check:</strong> {p.cautions.join('. ')}.</p>
+          )}
+          {p.available && p.availabilityNote && <p class="finder-card__small">{p.availabilityNote}.</p>}
+          <p class="finder-card__small">Prices: {p.priceNote}.</p>
+          <div class="finder-card__actions finder-card__actions--bottom" aria-hidden="true">
+            {p.buyLink && p.available && (
+              <a tabindex="-1" class="pill pill--solid" href={p.buyLink.href} target="_blank" rel={buyRel}>Check price at {p.buyLink.name} ↗</a>
+            )}
+            {reviewLive
+              ? <a tabindex="-1" class="pill pill--outline" href={`/guides/${p.reviewSlug}/`}>{p.reviewLabel ?? 'Read our review'} →</a>
+              : <span class="pill pill--muted">Review coming soon</span>}
+          </div>
+        </li>
+      );
+    })}
+  </ol>
+
+  <noscript><p class="finder__note">The filters need JavaScript. Without it, every product is listed above, cheapest per day first.</p></noscript>
+
+  <h2 style="font-size: 20px; margin: 36px 0 12px;">How to read the results</h2>
+  <div class="post-body" style="font-size: 15px;">
+    <ul>
+      <li><strong>Trial range.</strong> The collagen trials we cover used 2.5g to 15g a day. "Within the trial range" means the label's daily serving falls inside that; it doesn't mean the product has been tested or will work. More in <a href="/guides/how-much-collagen-per-day/">how much collagen per day</a>.</li>
+      <li><strong>Collagen a day.</strong> The amount in the label's recommended daily serving, which is sometimes more than one scoop or capsule (Hunter & Gather recommends two 5g scoops; Proto-Col is four capsules). Where the label gives protein rather than collagen, we use the protein figure, as our reviews do. Products that don't state an amount are left out when you filter by dose.</li>
+      <li><strong>Cost per day vs per 1,000mg.</strong> Cost per day is what one day's serving costs. Cost per 1,000mg is what you pay for each gram of collagen, the fairer way to compare a 1g stick with a 20g scoop. See the <a href="/collagen-price-index/">UK collagen price index</a>.</li>
+      <li><strong>Time of day.</strong> There's no filter for it, because we haven't found evidence that it matters: taking it every day matters more. See <a href="/guides/best-time-of-day-to-take-collagen/">the best time of day to take collagen</a>.</li>
+      <li><strong>Skin or joints.</strong> Every product here is a collagen peptide product; joint-specific capsules (undenatured Type II) are a different kind of product at a much smaller dose, and aren't listed. Our guide to <a href="/guides/collagen-for-joints-vs-collagen-for-skin/">collagen for joints vs skin</a> explains the difference.</li>
+      <li><strong>Reviews and star ratings.</strong> We don't show them. Ratings on Trustpilot are for a company, not a product, and often cover delivery and service; Amazon doesn't allow its ratings to be copied onto other sites. Each product's retailer page shows its own reviews.</li>
+      <li><strong>Prices change.</strong> Each card says when its prices were read. Check the retailer before you buy.</li>
+      <li><strong>Brand from vs where to buy.</strong> "Brand from" is where the company is based; "Where to buy" is how you get it in the UK. A Korean brand can be bought from a UK-facing shop, and a UK brand's collagen can come from cattle or fish farmed elsewhere (see each card's Source line). Where we haven't confirmed a brand's home, the card says so and the filter leaves it out.</li>
+      <li><strong>Allergens.</strong> Each card shows what the label or listings say. Many products have no full allergen statement, so the allergy filter can only hide products known to contain or possibly contain an allergen; it can't confirm the rest are safe. The printed pack is what applies.</li>
+      <li><strong>Gluten-free and halal.</strong> These filters only include products where the label, listing or brand says so; "not stated" doesn't mean a product contains gluten or isn't halal. If you have coeliac disease or an allergy, check the printed pack, which is the one that applies.</li>
+      <li><strong>Before you start.</strong> If you're pregnant, breastfeeding or take any medication, ask a pharmacist or GP first. Check the label for allergens, especially fish.</li>
+    </ul>
+  </div>
+
+  <h2 style="font-size: 20px; margin: 32px 0 12px;">Common questions</h2>
+  <div class="post-body" style="font-size: 15px;">
+    {faqs.map((f) => (<><h3 style="font-size: 16px; margin: 18px 0 6px;">{f.q}</h3><p>{f.a}</p></>))}
+  </div>
+  <p style="margin: 28px 0 0; font-size: 14px;">Jelly sticks only? See <a href="/where-to-buy/">where to buy collagen jelly sticks</a> and the <a href="/guides/best-collagen-jelly-sticks-uk/">best collagen jelly sticks in the UK</a>.</p>
+</Base>
+
+<style>
+  .finder { margin: 8px 0 20px; padding: 18px; background: var(--bg-soft); border: 1px solid var(--border); border-radius: var(--radius); }
+  .finder__grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 14px 16px; }
+  .finder__field { display: flex; flex-direction: column; gap: 5px; font-size: 13px; }
+  .finder__field span { font-weight: 600; font-size: 13px; color: var(--text); }
+  .finder__field select { font: inherit; font-size: 14px; padding: 8px 32px 8px 10px; border: 1px solid var(--border); border-radius: var(--radius); background: var(--bg-card) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%236B6560' stroke-width='1.6'/%3E%3C/svg%3E") no-repeat right 10px center; appearance: none; -webkit-appearance: none; color: var(--text); cursor: pointer; }
+  .finder__field select:focus { outline: 2px solid var(--accent); outline-offset: 1px; }
+  .finder__field select.is-set { border-color: var(--accent); background-color: var(--accent-light); }
+  .finder__check { font-size: 14px; display: inline-flex; align-items: center; gap: 6px; cursor: pointer; }
+  .finder__row { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 10px; margin: 16px 0 0; }
+  .finder__reset { font-size: 13px; padding: 6px 14px; cursor: pointer; }
+  .finder__count { font-size: 14px; color: var(--text-muted); margin: 0 0 10px; }
+  .finder__note { font-size: 14px; padding: 12px 14px; background: var(--accent-light); border-radius: var(--radius); margin: 0 0 14px; }
+  .finder__results { list-style: none; margin: 0; padding: 0; display: grid; gap: 14px; }
+  .finder-card { border: 1px solid var(--border); border-radius: var(--radius); padding: 16px 18px; background: var(--bg-card); }
+  .finder-card[hidden] { display: none; }
+  .finder-card__head { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px 12px; align-items: baseline; }
+  .finder-card__name { font-size: 18px; margin: 0; }
+  .finder-card__format { font-size: 12px; text-transform: uppercase; letter-spacing: 0.05em; color: var(--text-muted); }
+  .finder-card__stock { font-size: 13px; color: var(--accent); margin: 6px 0 0; font-weight: 600; }
+  .finder-card__facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 8px 18px; margin: 12px 0 8px; }
+  .finder-card__facts dt { font-size: 12px; text-transform: uppercase; letter-spacing: 0.04em; color: var(--text-muted); }
+  .finder-card__facts dd { margin: 2px 0 0; font-size: 14px; }
+  .finder-card__caution { font-size: 13px; margin: 6px 0; }
+  .finder-card__small { font-size: 12px; color: var(--text-muted); margin: 4px 0; }
+  .finder-card__name a { color: var(--text); text-decoration: none; }
+  .finder-card__name a:hover { color: var(--accent); text-decoration: underline; text-underline-offset: 3px; }
+  .finder-card__actions { display: flex; flex-wrap: wrap; gap: 10px; margin: 12px 0 4px; }
+  .pill { display: inline-flex; align-items: center; gap: 6px; padding: 9px 18px; border-radius: var(--radius-pill); font-size: 14px; font-weight: 600; line-height: 1.2; text-decoration: none; border: 1.5px solid var(--accent); transition: background 0.15s, color 0.15s; }
+  .pill--solid { background: var(--accent); color: var(--text-light); }
+  .pill--solid:hover { background: var(--accent-hover); border-color: var(--accent-hover); color: var(--text-light); }
+  .pill--outline { background: transparent; color: var(--accent); }
+  .pill--outline:hover { background: var(--accent-light); color: var(--accent-hover); }
+  .pill--muted { border-color: var(--border); color: var(--text-muted); font-weight: 400; }
+  .finder-card__actions--bottom { display: none; }
+  @media (max-width: 600px) {
+    .pill { flex: 1 1 100%; justify-content: center; }
+    .finder-card__actions--bottom { display: flex; margin-top: 14px; }
+  }
+  .dose-badge { display: inline-block; font-size: 11px; padding: 1px 8px; border-radius: var(--radius-pill); margin-left: 4px; background: var(--tag-bg); color: var(--text-muted); }
+  .dose-badge--in { background: var(--green-light); color: var(--green); }
+  .dose-badge--low, .dose-badge--high { background: var(--accent-light); color: var(--accent); }
+</style>
+
+<script>
+  const form = document.getElementById('finder') as HTMLFormElement;
+  const list = document.getElementById('finder-results') as HTMLOListElement;
+  const count = document.getElementById('finder-count') as HTMLParagraphElement;
+  const empty = document.getElementById('finder-empty') as HTMLParagraphElement;
+  const veganNote = document.getElementById('finder-vegan-note') as HTMLParagraphElement;
+  const halalNote = document.getElementById('finder-halal-note') as HTMLParagraphElement;
+  const allergyNote = document.getElementById('finder-allergy-note') as HTMLParagraphElement;
+  const notes = Array.from(document.querySelectorAll<HTMLParagraphElement>('.finder__note[data-show]'));
+  const cards = Array.from(list.querySelectorAll<HTMLLIElement>('.finder-card'));
+
+  const selects = Array.from(form.querySelectorAll<HTMLSelectElement>('select'));
+  const val = (name: string) => (form.elements.namedItem(name) as HTMLSelectElement | null)?.value ?? 'any';
+  const num = (v: string | undefined) => (v === undefined || v === '' ? null : Number(v));
+
+  function matches(c: HTMLLIElement) {
+    const d = c.dataset;
+    const format = val('format');
+    if (format !== 'any' && d.format !== format) return false;
+    const take = val('take');
+    if (take === 'own' && d.own !== '1') return false;
+    if (take === 'mixed' && d.own !== '0') return false;
+    const flavour = val('flavour');
+    if (flavour !== 'any' && d.flavour !== flavour && d.flavour !== 'both') return false;
+    const source = val('source');
+    if (source === 'marine' && d.source !== 'marine') return false;
+    if (source === 'bovine' && d.source !== 'bovine') return false;
+    if (source === 'plant' && d.source !== 'plant-blend') return false;
+    const dietary = val('dietary');
+    if (dietary === 'gluten' && d.gluten !== '1') return false;
+    if (dietary === 'halal' && d.halal !== '1') return false;
+    const brandfrom = val('brandfrom');
+    if (brandfrom !== 'any' && d.brandfrom !== brandfrom) return false;
+    const buy = val('buy');
+    if (buy === 'uk' && d.ukany !== '1') return false;
+    if (buy === 'shop' && d.ukshop !== '1') return false;
+    const ingr = val('ingredients');
+    if (ingr !== 'any' && d.ingredients !== ingr) return false;
+    const dose = val('dose');
+    if (dose !== 'any') {
+      const mg = num(d.dose);
+      if (mg === null) return false;
+      if (dose === 'trial' && (mg < 2500 || mg > 15000)) return false;
+      if (dose === 'lt2500' && mg >= 2500) return false;
+      if (dose === '2500-5000' && (mg < 2500 || mg > 5000)) return false;
+      if (dose === '5000-10000' && (mg <= 5000 || mg > 10000)) return false;
+      if (dose === 'gt10000' && mg <= 10000) return false;
+    }
+    const allergy = val('allergy');
+    if (allergy !== 'any' && (d.allergens ?? '').split(' ').includes(allergy)) return false;
+    // An unconfirmed collagen source could be fish, so hide it for a fish allergy.
+    if (allergy === 'fish' && d.source === 'unknown') return false;
+    const showUnavailable = (form.querySelector('input[name="unavailable"]') as HTMLInputElement).checked;
+    if (!showUnavailable && d.available !== '1') return false;
+    return true;
+  }
+
+  function update() {
+    const sort = val('sort');
+    const key = sort === 'value' ? 'value' : sort === 'dose' ? 'dose' : 'day';
+    const sorted = [...cards].sort((a, b) => {
+      const x = num(a.dataset[key]);
+      const y = num(b.dataset[key]);
+      if (x === null && y === null) return 0;
+      if (x === null) return 1;
+      if (y === null) return -1;
+      return key === 'dose' ? y - x : x - y;
+    });
+    let shown = 0;
+    for (const c of sorted) {
+      const ok = matches(c);
+      c.hidden = !ok;
+      if (ok) shown++;
+      list.appendChild(c);
+    }
+    count.textContent = `Showing ${shown} of ${cards.length} products.`;
+    empty.hidden = shown !== 0;
+    veganNote.hidden = val('source') !== 'plant';
+    halalNote.hidden = val('dietary') !== 'halal';
+    allergyNote.hidden = val('allergy') === 'any';
+    for (const n of notes) {
+      const wanted = (n.dataset.show ?? '').split(' ').map((x) => x.split('='));
+      n.hidden = !wanted.some(([k, v]) => val(k) === v);
+    }
+    // Highlight the questions someone has answered.
+    for (const sel of selects) sel.classList.toggle('is-set', !['sort', 'goal', 'age'].includes(sel.name) && sel.value !== 'any');
+  }
+
+  form.addEventListener('change', (e) => {
+    // Choosing "Training in the gym" switches the sort to highest dose first;
+    // the Sort dropdown shows it, so it can be changed back.
+    const t = e.target as HTMLSelectElement;
+    if (t.name === 'goal' && t.value === 'gym') (form.elements.namedItem('sort') as HTMLSelectElement).value = 'dose';
+    update();
+  });
+  form.addEventListener('reset', () => setTimeout(update, 0));
+  update();
+</script>
