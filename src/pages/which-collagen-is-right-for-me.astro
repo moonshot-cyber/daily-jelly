@@ -122,6 +122,14 @@ const jsonLd = [
   <form id="finder" class="finder" aria-describedby="finder-count">
     <div class="finder__grid">
       <label class="finder__field">
+        <span>What brings you here?</span>
+        <select name="goal">
+          <option value="any" selected>General interest</option>
+          <option value="peptides">I've heard about peptides</option>
+          <option value="gym">Training in the gym</option>
+        </select>
+      </label>
+      <label class="finder__field">
         <span>Format</span>
         <select name="format">
           <option value="any" selected>No preference</option>
@@ -225,6 +233,25 @@ const jsonLd = [
     <strong>A note on vegan collagen:</strong> collagen only comes from animals, so no product here contains vegan
     collagen. What's sold as "vegan collagen" is a blend meant to support the body's own collagen production. See
     <a href="/guides/vegan-and-plant-based-collagen-jelly-sticks/">vegan collagen jelly sticks explained</a>.
+  </p>
+  <p id="finder-peptides-note" class="finder__note" hidden>
+    <strong>Collagen peptides and "peptides":</strong> every product here is collagen peptides. "Hydrolysed collagen"
+    means collagen broken into short chains (peptides) so it can be digested, which is what nearly every UK collagen
+    supplement is; see <a href="/guides/what-hydrolysed-collagen-means-on-a-uk-label/">what "hydrolysed collagen" means</a>
+    and <a href="/guides/collagen-peptides-vs-collagen-jelly-sticks/">collagen peptides vs jelly sticks</a>. The
+    "peptides" promoted on social media, such as BPC-157 or TB-500, are something else: unlicensed injectables sold
+    "for research purposes only", not food supplements, and the UK medicines regulator says that label doesn't put
+    them outside medicines law (<a href="https://news.stv.tv/scotland/the-peptide-boom-call-for-review-of-legal-loophole-allowing-unregulated-injectables-to-be-sold-online" target="_blank" rel="noopener">STV News, March 2026</a>).
+    We don't cover or recommend those.
+  </p>
+  <p id="finder-gym-note" class="finder__note" hidden>
+    <strong>Collagen and training:</strong> the muscle trials paired 10g to 15g of collagen peptides a day with
+    resistance training. In the clearest one, older men taking 15g a day gained more muscle and strength than those
+    taking a placebo; nothing suggests collagen alone, without training, does the same. In the best head-to-head trial,
+    collagen wasn't significantly different from whey protein, so it isn't shown to beat it. We've sorted by highest
+    dose first. No UK claim is authorised for collagen and muscle. More in
+    <a href="/guides/is-collagen-good-for-men/">is collagen good for men?</a> and
+    <a href="/guides/collagen-in-your-60s-and-beyond/">collagen in your 60s and beyond</a>.
   </p>
   <p id="finder-allergy-note" class="finder__note" hidden>
     <strong>Allergies: please check the pack.</strong> This hides products whose label or listings say they contain or
@@ -367,6 +394,8 @@ const jsonLd = [
   const veganNote = document.getElementById('finder-vegan-note') as HTMLParagraphElement;
   const halalNote = document.getElementById('finder-halal-note') as HTMLParagraphElement;
   const allergyNote = document.getElementById('finder-allergy-note') as HTMLParagraphElement;
+  const peptidesNote = document.getElementById('finder-peptides-note') as HTMLParagraphElement;
+  const gymNote = document.getElementById('finder-gym-note') as HTMLParagraphElement;
   const cards = Array.from(list.querySelectorAll<HTMLLIElement>('.finder-card'));
 
   const selects = Array.from(form.querySelectorAll<HTMLSelectElement>('select'));
@@ -436,11 +465,19 @@ const jsonLd = [
     veganNote.hidden = val('source') !== 'plant';
     halalNote.hidden = val('dietary') !== 'halal';
     allergyNote.hidden = val('allergy') === 'any';
+    peptidesNote.hidden = val('goal') !== 'peptides';
+    gymNote.hidden = val('goal') !== 'gym';
     // Highlight the questions someone has answered.
-    for (const sel of selects) sel.classList.toggle('is-set', sel.name !== 'sort' && sel.value !== 'any');
+    for (const sel of selects) sel.classList.toggle('is-set', sel.name !== 'sort' && sel.name !== 'goal' && sel.value !== 'any');
   }
 
-  form.addEventListener('change', update);
+  form.addEventListener('change', (e) => {
+    // Choosing "Training in the gym" switches the sort to highest dose first;
+    // the Sort dropdown shows it, so it can be changed back.
+    const t = e.target as HTMLSelectElement;
+    if (t.name === 'goal' && t.value === 'gym') (form.elements.namedItem('sort') as HTMLSelectElement).value = 'dose';
+    update();
+  });
   form.addEventListener('reset', () => setTimeout(update, 0));
   update();
 </script>
