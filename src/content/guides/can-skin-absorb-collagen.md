@@ -19,7 +19,7 @@ faqs:
 
 Not whole collagen. It is far too large to get through the skin's outer layer. Smaller fragments of collagen are less clear-cut, and a few laboratory studies report that some get partway through, but nothing we found shows that this turns into a visible effect on a person's skin. What collagen on the surface can plausibly do is moisturise. Eating collagen is a different route with a different, and also contested, evidence base.
 
-This is the evidence companion to [Collagen Stick or Wand? Two Different Products](/guides/collagen-sticks-vs-collagen-wands), which explains what topical collagen products are.
+This is the evidence companion to [Collagen Face Sticks vs Collagen Wands](/guides/collagen-sticks-vs-collagen-wands), which explains what topical collagen products are.
 
 ## How big is collagen?
 

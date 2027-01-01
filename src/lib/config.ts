@@ -29,6 +29,15 @@ export const CLUSTERS = [
     // name/intro when absent.
     metaTitle: 'Collagen Jelly Ingredients, Types and Doses',
     metaDescription: 'What\'s in a collagen jelly stick: marine, bovine and vegan collagen, the dose per stick, and how the six products we track compare.',
+    // Optional short section shown above the guide list on page 1 of the hub
+    // only. Paragraphs are trusted HTML, so they can carry links.
+    introSection: {
+      heading: 'What is in a collagen jelly supplement?',
+      paragraphs: [
+        'Mostly fruit concentrate or flavouring, a gelling agent and collagen peptides. Of the six products we track, four use fish (marine) collagen, one uses bovine collagen, and one is a vegan blend that contains no collagen at all.',
+        'The collagen dose varies a lot. The sticks that state one give 1,000mg, 2,500mg or 5,000mg each. Some also add ingredients such as vitamin C or hyaluronic acid, so read the label rather than the front of the box. Our <a href="/guides/collagen-jelly-stick-benefits-and-ingredients/">ingredients guide</a> compares them, and our <a href="/guides/collagen-jelly-stick-side-effects-fish-allergies/">fish allergy guide</a> covers who should be careful.',
+      ],
+    },
   },
   {
     slug: 'common-questions',
