@@ -97,60 +97,70 @@ const jsonLd = [
   <Disclosure />
 
   <form id="finder" class="finder" aria-describedby="finder-count">
-    <fieldset>
-      <legend>What format would you like?</legend>
-      <label><input type="radio" name="format" value="any" checked /> No preference</label>
-      <label><input type="radio" name="format" value="jelly-stick" /> Jelly stick</label>
-      <label><input type="radio" name="format" value="powder" /> Powder</label>
-      <label><input type="radio" name="format" value="liquid" /> Liquid sachet or shot</label>
-      <label><input type="radio" name="format" value="capsule" /> Capsules</label>
-    </fieldset>
-
-    <fieldset>
-      <legend>How would you like to take it?</legend>
-      <label><input type="radio" name="take" value="any" checked /> Either</label>
-      <label><input type="radio" name="take" value="own" /> On its own, no mixing or water (good on the move)</label>
-      <label><input type="radio" name="take" value="mixed" /> Stirred into a drink, smoothie or food</label>
-    </fieldset>
-
-    <fieldset>
-      <legend>Flavoured or unflavoured?</legend>
-      <label><input type="radio" name="flavour" value="any" checked /> Either</label>
-      <label><input type="radio" name="flavour" value="flavoured" /> Flavoured</label>
-      <label><input type="radio" name="flavour" value="unflavoured" /> Unflavoured</label>
-    </fieldset>
-
-    <fieldset>
-      <legend>Anything you need to avoid?</legend>
-      <label><input type="radio" name="diet" value="any" checked /> No</label>
-      <label><input type="radio" name="diet" value="no-fish" /> Fish (allergy or preference)</label>
-      <label><input type="radio" name="diet" value="no-beef" /> Beef</label>
-      <label><input type="radio" name="diet" value="vegan" /> All animal products (vegan or vegetarian)</label>
-    </fieldset>
-
-    <fieldset>
-      <legend>Where would you like to buy it?</legend>
-      <label><input type="radio" name="buy" value="any" checked /> Anywhere, including ordering from Korea</label>
-      <label><input type="radio" name="buy" value="uk" /> From a UK seller (shop or online)</label>
-      <label><input type="radio" name="buy" value="shop" /> In a supermarket or high-street shop</label>
-    </fieldset>
-
-    <fieldset>
-      <legend>What's in it?</legend>
-      <label><input type="radio" name="ingredients" value="any" checked /> Don't mind</label>
-      <label><input type="radio" name="ingredients" value="plain" /> Plain collagen only, nothing added</label>
-      <label><input type="radio" name="ingredients" value="extras" /> Collagen with added vitamins or other extras</label>
-    </fieldset>
-
-    <fieldset>
-      <legend>What matters most to you?</legend>
-      <label><input type="radio" name="sort" value="day" checked /> Lowest cost per day</label>
-      <label><input type="radio" name="sort" value="value" /> Most collagen for my money (cost per 1,000mg)</label>
-      <label><input type="radio" name="sort" value="dose" /> Most collagen per day</label>
-    </fieldset>
+    <div class="finder__grid">
+      <label class="finder__field">
+        <span>Format</span>
+        <select name="format">
+          <option value="any" selected>No preference</option>
+          <option value="jelly-stick">Jelly stick</option>
+          <option value="powder">Powder</option>
+          <option value="liquid">Liquid sachet or shot</option>
+          <option value="capsule">Capsules</option>
+        </select>
+      </label>
+      <label class="finder__field">
+        <span>How you'll take it</span>
+        <select name="take">
+          <option value="any" selected>Either</option>
+          <option value="own">On its own, no water (on the move)</option>
+          <option value="mixed">Stirred into a drink or food</option>
+        </select>
+      </label>
+      <label class="finder__field">
+        <span>Flavour</span>
+        <select name="flavour">
+          <option value="any" selected>Either</option>
+          <option value="flavoured">Flavoured</option>
+          <option value="unflavoured">Unflavoured</option>
+        </select>
+      </label>
+      <label class="finder__field">
+        <span>Need to avoid</span>
+        <select name="diet">
+          <option value="any" selected>Nothing</option>
+          <option value="no-fish">Fish</option>
+          <option value="no-beef">Beef</option>
+          <option value="vegan">All animal products</option>
+        </select>
+      </label>
+      <label class="finder__field">
+        <span>Where to buy</span>
+        <select name="buy">
+          <option value="any" selected>Anywhere, including Korea</option>
+          <option value="uk">A UK seller (shop or online)</option>
+          <option value="shop">A supermarket or high-street shop</option>
+        </select>
+      </label>
+      <label class="finder__field">
+        <span>What's in it</span>
+        <select name="ingredients">
+          <option value="any" selected>Don't mind</option>
+          <option value="plain">Plain collagen only</option>
+          <option value="extras">With added vitamins or extras</option>
+        </select>
+      </label>
+      <label class="finder__field">
+        <span>Sort by</span>
+        <select name="sort">
+          <option value="day" selected>Lowest cost per day</option>
+          <option value="value">Most collagen for the money</option>
+          <option value="dose">Most collagen per day</option>
+        </select>
+      </label>
+    </div>
 
     <p class="finder__row">
-      <label><input type="checkbox" name="unavailable" /> Include products that are out of stock</label>
+      <label class="finder__check"><input type="checkbox" name="unavailable" /> Include out-of-stock products</label>
       <button type="reset" class="btn btn--outline finder__reset">Start again</button>
     </p>
   </form>
@@ -247,11 +257,15 @@ const jsonLd = [
 </Base>
 
 <style>
-  .finder { display: grid; gap: 14px; margin: 8px 0 20px; padding: 18px; background: var(--bg-soft); border: 1px solid var(--border); border-radius: var(--radius); }
-  .finder fieldset { border: 0; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 6px 14px; }
-  .finder legend { font-weight: 600; font-size: 15px; margin-bottom: 6px; width: 100%; }
-  .finder label { font-size: 14px; display: inline-flex; align-items: center; gap: 6px; cursor: pointer; }
-  .finder__row { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 10px; margin: 4px 0 0; }
+  .finder { margin: 8px 0 20px; padding: 18px; background: var(--bg-soft); border: 1px solid var(--border); border-radius: var(--radius); }
+  .finder__grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 14px 16px; }
+  .finder__field { display: flex; flex-direction: column; gap: 5px; font-size: 13px; }
+  .finder__field span { font-weight: 600; font-size: 13px; color: var(--text); }
+  .finder__field select { font: inherit; font-size: 14px; padding: 8px 32px 8px 10px; border: 1px solid var(--border); border-radius: var(--radius); background: var(--bg-card) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%236B6560' stroke-width='1.6'/%3E%3C/svg%3E") no-repeat right 10px center; appearance: none; -webkit-appearance: none; color: var(--text); cursor: pointer; }
+  .finder__field select:focus { outline: 2px solid var(--accent); outline-offset: 1px; }
+  .finder__field select.is-set { border-color: var(--accent); background-color: var(--accent-light); }
+  .finder__check { font-size: 14px; display: inline-flex; align-items: center; gap: 6px; cursor: pointer; }
+  .finder__row { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 10px; margin: 16px 0 0; }
   .finder__reset { font-size: 13px; padding: 6px 14px; cursor: pointer; }
   .finder__count { font-size: 14px; color: var(--text-muted); margin: 0 0 10px; }
   .finder__note { font-size: 14px; padding: 12px 14px; background: var(--accent-light); border-radius: var(--radius); margin: 0 0 14px; }
@@ -281,7 +295,8 @@ const jsonLd = [
   const veganNote = document.getElementById('finder-vegan-note') as HTMLParagraphElement;
   const cards = Array.from(list.querySelectorAll<HTMLLIElement>('.finder-card'));
 
-  const val = (name: string) => (form.querySelector(`input[name="${name}"]:checked`) as HTMLInputElement | null)?.value ?? 'any';
+  const selects = Array.from(form.querySelectorAll<HTMLSelectElement>('select'));
+  const val = (name: string) => (form.elements.namedItem(name) as HTMLSelectElement | null)?.value ?? 'any';
   const num = (v: string | undefined) => (v === undefined || v === '' ? null : Number(v));
 
   function matches(c: HTMLLIElement) {
@@ -328,6 +343,8 @@ const jsonLd = [
     count.textContent = `Showing ${shown} of ${cards.length} products.`;
     empty.hidden = shown !== 0;
     veganNote.hidden = val('diet') !== 'vegan';
+    // Highlight the questions someone has answered.
+    for (const sel of selects) sel.classList.toggle('is-set', sel.name !== 'sort' && sel.value !== 'any');
   }
 
   form.addEventListener('change', update);
