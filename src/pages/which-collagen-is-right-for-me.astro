@@ -331,6 +331,7 @@ const jsonLd = [
     {products.map((p) => {
       const badge = doseBadge(p);
       const reviewLive = published.has(p.reviewSlug);
+      const buyRel = p.buyLink?.sponsored || p.buyLink?.amazon ? 'noopener sponsored' : 'noopener';
       const flav = p.flavoured === 'both' ? 'both' : p.flavoured === true ? 'flavoured' : p.flavoured === false ? 'unflavoured' : 'unknown';
       const ukShop = p.buyAt.some((b) => b === 'supermarket' || b === 'high-street');
       const ukAny = p.buyAt.some((b) => b !== 'import');
@@ -354,10 +355,24 @@ const jsonLd = [
           data-dose={p.collagenMgPerDay ?? ''}
         >
           <div class="finder-card__head">
-            <h2 class="finder-card__name">{p.name}</h2>
+            <h2 class="finder-card__name">
+              {reviewLive
+                ? <a href={`/guides/${p.reviewSlug}/`}>{p.name}</a>
+                : p.buyLink && p.available
+                  ? <a href={p.buyLink.href} target="_blank" rel={buyRel}>{p.name}</a>
+                  : p.name}
+            </h2>
             <span class="finder-card__format">{p.formatLabel}</span>
           </div>
           {!p.available && <p class="finder-card__stock">Out of stock: {p.availabilityNote}</p>}
+          <div class="finder-card__actions">
+            {p.buyLink && p.available && (
+              <a class="pill pill--solid" href={p.buyLink.href} target="_blank" rel={buyRel}>Check price at {p.buyLink.name} ↗</a>
+            )}
+            {reviewLive
+              ? <a class="pill pill--outline" href={`/guides/${p.reviewSlug}/`}>{p.reviewLabel ?? 'Read our review'} →</a>
+              : <span class="pill pill--muted">Review coming soon</span>}
+          </div>
           <dl class="finder-card__facts">
             <div><dt>Collagen a day</dt><dd>{p.collagenMgPerDay != null ? `${p.collagenMgPerDay.toLocaleString('en-GB')}mg` : 'Not stated'} <span class={`dose-badge dose-badge--${badge.cls}`}>{badge.text}</span></dd></div>
             <div><dt>Serving</dt><dd>{p.servingNote}</dd></div>
@@ -376,14 +391,14 @@ const jsonLd = [
           )}
           {p.available && p.availabilityNote && <p class="finder-card__small">{p.availabilityNote}.</p>}
           <p class="finder-card__small">Prices: {p.priceNote}.</p>
-          <p class="finder-card__links">
-            {reviewLive
-              ? <a href={`/guides/${p.reviewSlug}/`}>{p.reviewLabel ?? 'Read our review'} →</a>
-              : <span class="finder-card__small">Review coming soon</span>}
+          <div class="finder-card__actions finder-card__actions--bottom" aria-hidden="true">
             {p.buyLink && p.available && (
-              <a href={p.buyLink.href} target="_blank" rel={p.buyLink.sponsored || p.buyLink.amazon ? 'noopener sponsored' : 'noopener'}>Check price at {p.buyLink.name}</a>
+              <a tabindex="-1" class="pill pill--solid" href={p.buyLink.href} target="_blank" rel={buyRel}>Check price at {p.buyLink.name} ↗</a>
             )}
-          </p>
+            {reviewLive
+              ? <a tabindex="-1" class="pill pill--outline" href={`/guides/${p.reviewSlug}/`}>{p.reviewLabel ?? 'Read our review'} →</a>
+              : <span class="pill pill--muted">Review coming soon</span>}
+          </div>
         </li>
       );
     })}
@@ -439,7 +454,20 @@ const jsonLd = [
   .finder-card__facts dd { margin: 2px 0 0; font-size: 14px; }
   .finder-card__caution { font-size: 13px; margin: 6px 0; }
   .finder-card__small { font-size: 12px; color: var(--text-muted); margin: 4px 0; }
-  .finder-card__links { display: flex; flex-wrap: wrap; gap: 8px 18px; margin: 10px 0 0; font-size: 14px; }
+  .finder-card__name a { color: var(--text); text-decoration: none; }
+  .finder-card__name a:hover { color: var(--accent); text-decoration: underline; text-underline-offset: 3px; }
+  .finder-card__actions { display: flex; flex-wrap: wrap; gap: 10px; margin: 12px 0 4px; }
+  .pill { display: inline-flex; align-items: center; gap: 6px; padding: 9px 18px; border-radius: var(--radius-pill); font-size: 14px; font-weight: 600; line-height: 1.2; text-decoration: none; border: 1.5px solid var(--accent); transition: background 0.15s, color 0.15s; }
+  .pill--solid { background: var(--accent); color: var(--text-light); }
+  .pill--solid:hover { background: var(--accent-hover); border-color: var(--accent-hover); color: var(--text-light); }
+  .pill--outline { background: transparent; color: var(--accent); }
+  .pill--outline:hover { background: var(--accent-light); color: var(--accent-hover); }
+  .pill--muted { border-color: var(--border); color: var(--text-muted); font-weight: 400; }
+  .finder-card__actions--bottom { display: none; }
+  @media (max-width: 600px) {
+    .pill { flex: 1 1 100%; justify-content: center; }
+    .finder-card__actions--bottom { display: flex; margin-top: 14px; }
+  }
   .dose-badge { display: inline-block; font-size: 11px; padding: 1px 8px; border-radius: var(--radius-pill); margin-left: 4px; background: var(--tag-bg); color: var(--text-muted); }
   .dose-badge--in { background: var(--green-light); color: var(--green); }
   .dose-badge--low, .dose-badge--high { background: var(--accent-light); color: var(--accent); }
