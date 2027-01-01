@@ -11,6 +11,7 @@ product:
   brand: "SlimFast"
   tested: false
   asOf: "1 January 2027"
+  asin: "B0H7JS36GF"
   facts:
     - label: "Format"
       value: "Flavoured clear protein powder, mixed with 300ml cold water"
@@ -27,6 +28,9 @@ product:
   links:
     - name: "Tesco"
       href: "https://www.tesco.com/groceries/en-GB/products/330781640"
+    - name: "Amazon UK"
+      href: "https://www.amazon.co.uk/dp/B0H7JS36GF?tag=dailyjelly-21"
+      amazon: true
 faqs:
   - q: "How much collagen is in SlimFast Clear Collagen Protein?"
     a: "The Tesco listing gives 18.8g of collagen per 25g serving, from hydrolysed bovine collagen peptides, with 19g of protein in total. A 375g tub is 15 servings. We haven't tested it; these are the label figures."
@@ -97,6 +101,6 @@ On collagen per pound, SlimFast Clear Collagen Protein is among the cheapest pro
 
 ## What we couldn't check
 
-We haven't tried it, so we can't comment on taste, how well it mixes or how it compares in practice. We couldn't find SlimFast's own product page, and we only found the Tropical Twist flavour on sale. SlimFast also sells a Collagen Plus Creatine powder, which this guide doesn't cover. Prices are from 1 January 2027 and will change, particularly as the Clubcard offer ends.
+We haven't tried it, so we can't comment on taste, how well it mixes or how it compares in practice. We couldn't find SlimFast's own product page, and we only found the Tropical Twist flavour on sale. SlimFast also sells a Collagen Plus Creatine powder, which this guide doesn't cover. Amazon UK also lists it ("Slimfast Collagen Protein • 19g Protein • 85 Cal • Tropical Twist Flavour"), but we couldn't read the listing, so there's no Amazon price here; the tile's Amazon link is an affiliate link. Prices are from 1 January 2027 and will change, particularly as the Clubcard offer ends.
 
 Sources: [Tesco, Slimfast Clear Collagen Protein Tropical Twist 375g](https://www.tesco.com/groceries/en-GB/products/330781640) (label, ingredients, directions, warnings, £15.00 and £12.00 Clubcard price; read 1 January 2027); [Superdrug, SlimFast Clear Collagen Protein Powder Tropical Twist 375g](https://www.superdrug.com/health/diet-fitness/pre-workout/slimfast-clear-collagen-protein-powder-tropical-twist-375g/p/871344) (£11.20, was £14.99, in store only; read 1 January 2027); [NutraIngredients, "From weight loss shakes to wellness routines: SlimFast repositioned with new look and NPD", 12 August 2026](https://www.nutraingredients.com/Article/2026/08/12/from-weight-loss-to-wellness-slimfast-transformed-with-new-look-and-npd-for-the-glp-1-era/); [Food Manufacture, "Inside SlimFast's reinvention", 9 December 2026](https://www.foodmanufacture.co.uk/Article/2026/12/09/how-supreme-is-reinventing-slimfast-beyond-weight-loss/) (acquisition date and price); [Food Advertising Industry Association, authorised hair, nail and skin claims](https://www.faia.org.uk/hair-nails-and-skin/). Daily Jelly [where-to-buy guide](/where-to-buy/) (jelly-stick prices and doses) and [UK collagen price index](/collagen-price-index/).
