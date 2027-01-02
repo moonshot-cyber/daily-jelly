@@ -102,7 +102,7 @@ const jsonLd = [
 
 <Base
   title="Which Collagen Is Right for Me? A Filter for UK Collagen Products"
-  description="Filter UK collagen jelly sticks, powders, liquids and capsules by format, flavour, fish or beef, where to buy, price per day and collagen per pound. Label facts, no rankings."
+  description="Filter UK collagen jelly sticks, powders, liquids and capsules by format, flavour, fish or beef, where to buy, price per day and collagen per pound, with or without creatine. Label facts, no rankings."
   activeNav="finder"
   jsonLd={jsonLd}
 >
@@ -211,6 +211,15 @@ const jsonLd = [
           <option value="any" selected>Don't mind</option>
           <option value="plain">Plain collagen only</option>
           <option value="extras">With added vitamins or extras</option>
+        </select>
+      </label>
+      <label class="finder__field">
+        <span>Creatine</span>
+        <select name="creatine">
+          <option value="any" selected>Don't mind</option>
+          <option value="without">Collagen without creatine</option>
+          <option value="with">Collagen with creatine</option>
+          <option value="claim">With about 3g creatine or more (UK claim dose)</option>
         </select>
       </label>
       <label class="finder__field">
@@ -323,6 +332,17 @@ const jsonLd = [
     stick holds, so the "Collagen a day" question may help. If you take regular medication, ask your pharmacist first.
     More in <a href="/guides/collagen-in-your-60s-and-beyond/">collagen in your 60s and beyond</a>.
   </p>
+  <p class="finder__note" data-show="creatine=with creatine=claim" hidden>
+    <strong>Collagen with creatine:</strong> no trial has tested the two together in older adults or for joints, and the
+    one trial of the pair, in young adults, found no consistent benefit from adding collagen to creatine. Creatine's UK
+    claim is for adults over 55 taking 3g a day alongside regular resistance training. Many labels give the weight of
+    creatine monohydrate, which is about 88% creatine, so 3.4g of monohydrate is about 3g of creatine; products whose
+    label doesn't say which it means are left out of the 3g option. Cost per 1,000mg of collagen isn't shown for these,
+    because the price pays for the creatine too. If you have kidney disease, diabetes or take regular medication, ask
+    your GP or pharmacist before starting creatine. More in
+    <a href="/guides/collagen-and-creatine-after-50/">collagen and creatine after 50</a> and
+    <a href="/guides/collagen-and-creatine-combined-products-uk/">the UK collagen and creatine products compared</a>.
+  </p>
   <p id="finder-allergy-note" class="finder__note" hidden>
     <strong>Allergies: please check the pack.</strong> This hides products whose label or listings say they contain or
     may contain that allergen, or where listings disagree. It can't confirm the rest are free from it: many of these
@@ -365,6 +385,7 @@ const jsonLd = [
           data-day={p.costPerDayLow ?? ''}
           data-value={p.costPer1000mgLow ?? ''}
           data-dose={p.collagenMgPerDay ?? ''}
+          data-creatine={!p.creatine ? 'none' : p.creatine.approxCreatineG != null && p.creatine.approxCreatineG >= 3 ? 'claim' : 'some'}
         >
           <div class="finder-card__head">
             <h2 class="finder-card__name">
@@ -387,10 +408,11 @@ const jsonLd = [
           </div>
           <dl class="finder-card__facts">
             <div><dt>Collagen a day</dt><dd>{p.collagenMgPerDay != null ? `${p.collagenMgPerDay.toLocaleString('en-GB')}mg` : 'Not stated'} <span class={`dose-badge dose-badge--${badge.cls}`}>{badge.text}</span></dd></div>
+            {p.creatine && <div><dt>Creatine a day</dt><dd>{p.creatine.label}{p.creatine.approxCreatineG != null && !p.creatine.label.includes('per the label') && p.creatine.label.includes('monohydrate') ? ` (about ${p.creatine.approxCreatineG}g creatine)` : ''}</dd></div>}
             <div><dt>Serving</dt><dd>{p.servingNote}</dd></div>
             <div><dt>How you take it</dt><dd>{p.howToTake}</dd></div>
             <div><dt>Cost per day</dt><dd>{range(p.costPerDayLow, p.costPerDayHigh)}</dd></div>
-            <div><dt>Per 1,000mg collagen</dt><dd>{p.source === 'plant-blend' ? 'Not comparable (no collagen)' : range(p.costPer1000mgLow, p.costPer1000mgHigh)}</dd></div>
+            <div><dt>Per 1,000mg collagen</dt><dd>{p.source === 'plant-blend' ? 'Not comparable (no collagen)' : p.creatine ? 'Not comparable (price includes creatine)' : range(p.costPer1000mgLow, p.costPer1000mgHigh)}</dd></div>
             <div><dt>Source</dt><dd>{p.source ? sourceLabel[p.source] : 'Not confirmed'}{p.sourceNote && p.source ? ` · ${p.sourceNote}` : ''}</dd></div>
             <div><dt>Flavour</dt><dd>{flavourText(p)}</dd></div>
             <div><dt>What else is in it</dt><dd>{p.singleIngredient === true ? 'Collagen only' : p.extras ?? 'Not stated'}{p.sweetenerNote ? ` · ${p.sweetenerNote}` : ''}</dd></div>
@@ -431,6 +453,7 @@ const jsonLd = [
       <li><strong>Prices change.</strong> Each card says when its prices were read. Check the retailer before you buy.</li>
       <li><strong>Brand from vs where to buy.</strong> "Brand from" is where the company is based; "Where to buy" is how you get it in the UK. A Korean brand can be bought from a UK-facing shop, and a UK brand's collagen can come from cattle or fish farmed elsewhere (see each card's Source line). Where we haven't confirmed a brand's home, the card says so and the filter leaves it out.</li>
       <li><strong>Allergens.</strong> Each card shows what the label or listings say. Many products have no full allergen statement, so the allergy filter can only hide products known to contain or possibly contain an allergen; it can't confirm the rest are safe. The printed pack is what applies.</li>
+      <li><strong>Creatine.</strong> Twelve of the powders add creatine to the collagen; the rest have none. Their figures come from our <a href="/guides/collagen-and-creatine-combined-products-uk/">collagen and creatine products comparison</a>, and we haven't tested any of them. "About 3g or more" counts creatine itself, not the weight of creatine monohydrate, using the label's own figure where it gives one.</li>
       <li><strong>Gluten-free and halal.</strong> These filters only include products where the label, listing or brand says so; "not stated" doesn't mean a product contains gluten or isn't halal. If you have coeliac disease or an allergy, check the printed pack, which is the one that applies.</li>
       <li><strong>Before you start.</strong> If you're pregnant, breastfeeding or take any medication, ask a pharmacist or GP first. Check the label for allergens, especially fish.</li>
     </ul>
@@ -525,6 +548,10 @@ const jsonLd = [
     if (buy === 'shop' && d.ukshop !== '1') return false;
     const ingr = val('ingredients');
     if (ingr !== 'any' && d.ingredients !== ingr) return false;
+    const creatine = val('creatine');
+    if (creatine === 'without' && d.creatine !== 'none') return false;
+    if (creatine === 'with' && d.creatine === 'none') return false;
+    if (creatine === 'claim' && d.creatine !== 'claim') return false;
     const dose = val('dose');
     if (dose !== 'any') {
       const mg = num(d.dose);
