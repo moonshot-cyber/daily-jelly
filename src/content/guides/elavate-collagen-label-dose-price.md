@@ -1,21 +1,21 @@
 ---
 title: "Elavate (Elevate) Collagen UK: Price, Dose, Ingredients and Label"
-metaTitle: "Elavate (Elevate) Collagen UK: Price, Dose & Ingredients"
+metaTitle: "Elevate (Elavate) Collagen UK: Ingredients, Dose & Stockists"
 excerpt: "A UK multi-collagen powder with a lot on the label. Here's what the label and product page actually state, the price per serving worked out, and what the page doesn't tell you. We haven't tested it."
-metaDescription: "Elavate (Elevate) Collagen: £49 a bag or £39 on subscription. A serving is 2 teaspoons (12g) with 8,090mg collagen. Ingredients, calories and if it's vegan."
+metaDescription: "Elevate (Elavate) collagen: full ingredients list, how much to take a day (one 12g scoop, 8,090mg collagen), £49 or £39 a bag, UK stockists and if it's vegan."
 readTime: "9 min"
 publishDate: "2026-11-02"
 cluster: comparisons
 draft: false
-dateModified: "2026-12-24"
+dateModified: "2027-01-02"
 faqs:
-  - q: "What is in Elavate collagen, and what are the ingredients?"
+  - q: "What is in Elavate (Elevate) collagen? The full ingredients list"
     a: "Per the brand's own label for the chocolate flavour, a 12g serving (2 teaspoons) contains an 8,090mg multi-collagen blend (7,900mg bovine, 150mg marine, 40mg chicken), 300mg liposomal vitamin C, 120mg hyaluronic acid, 5mg biotin, 50 million probiotic CFUs, and small amounts of zinc and vitamins B12, D3 and K2. The ingredients list also shows cocoa powder, pink Himalayan salt, natural flavouring and two sweeteners: steviol glycosides (from stevia) and sucralose. We haven't tested it; this is the label."
   - q: "How much does Elavate collagen cost per serving?"
     a: "It depends on the purchase option and the bag weight, and the brand shows two weights for chocolate. For a 240g bag (20 servings of 12g), a one-off £49 bag works out at about £2.45 a serving and a £39 subscription bag at about £1.95. For a 220g bag (about 18 servings), those become about £2.67 and £2.13. Prices and weights read on 24 December 2026."
   - q: "How much is Elavate collagen per month?"
     a: "For one full 12g serving a day over 30 days, at 20 servings a bag, about £58.50 at the £39 subscription price or £73.50 at the £49 one-off price. That is our own arithmetic, and it works out at one and a half 240g bags. If the bag is 220g, it is about £63.82 or £80.18. The brand's one-bag subscription sends one £39 bag every 4 weeks, which at 20 servings covers 20 full servings."
-  - q: "What is the daily dose of Elavate collagen, and how many teaspoons is that?"
+  - q: "How much Elavate (Elevate) collagen should I take per day?"
     a: "The label's serving size is 2 teaspoons (12g). The brand's website says to take one scoop, once a day, and one of its pages describes a scoop as 12g, or about 2 teaspoons (read on 24 December 2026). If your pack says something different, go by the pack."
   - q: "How much protein is in Elavate collagen?"
     a: "The label lists 7.9g of protein per 12g serving, for the chocolate flavour."
@@ -23,11 +23,11 @@ faqs:
     a: "Per 12g serving, the chocolate label lists vitamin C (300mg), biotin (5mg), vitamin B12 (4µg), vitamin D3 (5µg) and vitamin K2 (37.35µg). It also lists the mineral zinc (2mg)."
   - q: "How many calories are in Elavate collagen?"
     a: "The label lists 39 calories per 12g serving, for the chocolate flavour. That is the powder only, so milk or anything else you mix it with adds to it."
-  - q: "Is Elavate collagen vegan?"
+  - q: "Is Elavate (Elevate) collagen vegan?"
     a: "No. The brand's product page says Elavate is not vegan friendly. Its collagen comes from cattle, fish and chicken."
   - q: "Is Elavate collagen suitable for vegetarians?"
     a: "No. The brand's own FAQ says it is not suitable for vegetarians, because it contains marine, chicken and bovine collagen."
-  - q: "Where can I buy Elavate collagen?"
+  - q: "Where can I buy Elavate (Elevate) collagen in the UK? Who stocks it?"
     a: "From the brand's own website, elavate.com. The brand pages we read on 24 December 2026 don't name any other UK stockist."
   - q: "Can you buy Elavate collagen in shops?"
     a: "We found no UK shop listed as a stockist on the brand pages we read on 24 December 2026, and a search for \"elavate\" on Holland & Barrett's website that day found nothing. We haven't checked every retailer, and stockists change."
@@ -42,6 +42,8 @@ faqs:
 ---
 
 Elavate is a multi-collagen powder that the brand says is made in York, sold through its own website. This guide sets out what the brand's own label and product page say, works out the price per serving, and flags what the page doesn't tell you. **We haven't tested this product.** Everything below comes from the brand's label and website as read on 24 December 2026, plus our own arithmetic. Nothing here is a verdict on whether it works, and we have no first-hand experience of how it tastes or mixes.
+
+**Dose, in short:** one 12g scoop (2 teaspoons) a day, which gives 8,090mg of collagen. It's sold through the brand's own website, which names no other UK stockist, and we haven't found one.
 
 **Price per serving, in short:** at a full 12g serving and 20 servings a bag, Elavate works out at £2.45 a serving on a one-off £49 bag and £1.95 on a £39 subscription bag. Six- and nine-bag subscriptions bring that down to £1.13 and £0.98. Those figures are for a 240g bag. The brand also gives 220g for the same flavour, which would make each serving about 9% dearer. The [full price table](#how-much-does-elavate-elevate-collagen-cost-price-per-bag-per-serving-and-per-month) is below.
 
