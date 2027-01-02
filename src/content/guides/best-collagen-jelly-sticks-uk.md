@@ -4,7 +4,7 @@ excerpt: "Our current top picks across six real, currently-available collagen je
 metaDescription: "Six collagen jelly sticks you can buy in the UK, compared on dose, collagen type, price per stick and delivery, with picks for overall, vegan, high-dose and value."
 readTime: "6 min"
 publishDate: "2026-09-24"
-dateModified: "2026-12-31"
+dateModified: "2027-01-01"
 cluster: comparisons
 image: "https://d1flfk77wl2xk4.cloudfront.net/Assets/19/869/XXL_p0189986919.jpg"
 imageCredit: "YesStyle"
@@ -47,6 +47,16 @@ Here are our current picks across six real sticks, each checked against the reta
 </table>
 
 Prices checked 30 December 2026 for Cloo9 (£64) and YIXO (£26). On 31 December 2026: FOODOLOGY was £14.40 at YesStyle on a discount from £18.37; BB LAB's single 14-stick pack was temporarily out of stock at YesStyle (its £18–24 band is from September 2026), and Stylevana's set of three 14-stick packs was €56.39, reduced from €70.53, priced in euros on its EU storefront; NOW Foods was still sold out at Welzo (last price £16.03). HAMCHOROK's stock and dose were checked on 27 December 2026. Always re-check the live price before buying. For the full cost-per-1,000mg breakdown against powders and liquid sachets, see our [UK collagen price index](/collagen-price-index/).
+
+## Best Korean collagen jelly sticks
+
+Three of the six are Korean products. In short:
+
+- **Best overall: [BB LAB Pomegranate Collagen S](#best-overall-bb-lab-pomegranate-collagen-s).** About 1,000mg of fish collagen a stick, clearly labelled. Stylevana had the three-pack set at €56.39 (about €1.34 a stick) on 31 December 2026.
+- **Easiest to buy in a small pack: [FOODOLOGY Collagen Centella Jelly](#best-for-uk-retailer-choice-foodology-collagen-centella-jelly).** £14.40 for 10 sticks (about £1.44 each) at YesStyle on the same day, but the listing doesn't state a collagen dose.
+- **Not available for now: [HAMCHOROK Rg+ Pomegranate](#currently-unavailable-hamchorok-rg-pomegranate-collagen-jelly-stick).** 1,000mg of fish collagen a stick, unavailable on Amazon UK on 27 December 2026.
+
+For how it's made and eaten, see our guide to [Korean collagen jelly](/guides/what-are-korean-collagen-jelly-sticks/). To compare fish collagen sticks only, see [marine collagen jelly in the UK](/guides/marine-collagen-jelly-uk/).
 
 ## Best overall: BB LAB Pomegranate Collagen S
 
@@ -116,4 +126,4 @@ If you're looking for the "best collagen jelly stick for face" or skin specifica
 
 ## The full comparison
 
-These six picks are a starting point, not the whole picture — pack maths, UK delivery paths, pros and cons, and a side-by-side compare table are all in our [full where-to-buy guide](/where-to-buy/). If you're deciding between formats entirely, our [jelly sticks vs gummies vs powders](/guides/jelly-sticks-vs-gummies-powders/) comparison covers convenience, dosing, and price per serving side by side. Prices above were last checked on 30 December 2026, except BB LAB and FOODOLOGY (September 2026) — always re-check the live price before buying.
+These six picks are a starting point, not the whole picture — pack maths, UK delivery paths, pros and cons, and a side-by-side compare table are all in our [full where-to-buy guide](/where-to-buy/). If you're deciding between formats entirely, our [jelly sticks vs gummies vs powders](/guides/jelly-sticks-vs-gummies-powders/) comparison covers convenience, dosing, and price per serving side by side. The date each price was checked is under the comparison table above. Always re-check the live price before buying.

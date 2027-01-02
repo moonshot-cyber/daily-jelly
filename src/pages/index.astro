@@ -7,6 +7,16 @@ import { SITE, PRODUCTS, GUIDE_PRODUCTS, CLUSTERS } from '../lib/config';
 import ProductImage from '../components/ProductImage.astro';
 
 const guides = await getCollection('guides', (g) => !g.data.draft);
+// "Most read guides": picked by hand from search traffic, in display order.
+// Kept out of "Start here" and "Latest articles" so no card repeats.
+const MOST_READ_SLUGS = [
+  'elavate-vs-nutrition-geeks-collagen',
+  'elavate-collagen-label-dose-price',
+  'what-are-korean-collagen-jelly-sticks',
+];
+const mostReadGuides = MOST_READ_SLUGS
+  .map((slug) => guides.find((g) => g.slug === slug))
+  .filter(Boolean);
 // One per cluster, not recency — the latest-published articles tend to
 // cluster together (whatever's been drafted most recently), which shows an
 // unrepresentative slice of the site. Picking the most recent article from
@@ -14,15 +24,15 @@ const guides = await getCollection('guides', (g) => !g.data.draft);
 // of publish order, and stays stable as new articles land.
 const startHereGuides = CLUSTERS.map((cluster) =>
   guides
-    .filter((g) => g.data.cluster === cluster.slug)
+    .filter((g) => g.data.cluster === cluster.slug && !MOST_READ_SLUGS.includes(g.slug))
     .sort((a, b) => new Date(b.data.publishDate).valueOf() - new Date(a.data.publishDate).valueOf())[0]
 ).filter(Boolean);
 // Latest articles: the newest published guides, so a new post is always
-// visible on the homepage. Skips anything already shown in "Start here",
-// so the two sections never repeat a card.
-const startHereSlugs = new Set(startHereGuides.map((g) => g.slug));
+// visible on the homepage. Skips anything already shown in "Most read" or
+// "Start here", so the sections never repeat a card.
+const shownSlugs = new Set([...MOST_READ_SLUGS, ...startHereGuides.map((g) => g.slug)]);
 const latestGuides = guides
-  .filter((g) => !startHereSlugs.has(g.slug))
+  .filter((g) => !shownSlugs.has(g.slug))
   .sort((a, b) => new Date(b.data.publishDate).valueOf() - new Date(a.data.publishDate).valueOf())
   .slice(0, 6);
 const heroProduct = PRODUCTS[0];
@@ -39,7 +49,7 @@ const topPick = GUIDE_PRODUCTS.find(p => p.quickPick === 'overall' && !p.unavail
   <div class="hero">
     <div class="hero__copy">
       <p class="hero-eyebrow">{SITE.tagline}</p>
-      <h1>A new way to take collagen —<br /><span style="color: var(--accent);">no water needed.</span></h1>
+      <h1>Collagen jelly in the UK: <span style="color: var(--accent);">collagen you eat, no water needed.</span></h1>
       <p>
         Most collagen in the UK comes as gummies, powders, or tablets. In Korea, the format
         people actually reach for is a jelly stick: a ready-to-eat pouch you tear and drink
@@ -56,6 +66,17 @@ const topPick = GUIDE_PRODUCTS.find(p => p.quickPick === 'overall' && !p.unavail
       priority
     />
   </div>
+
+  <h2 style="font-size: 22px; margin: 32px 0 12px;">What is collagen jelly?</h2>
+  <p style="font-size: 15px; max-width: 640px; margin: 0 0 12px;">
+    Collagen jelly is a food supplement: collagen peptides set in a soft, fruit-flavoured jelly and sealed in a
+    single-serve pouch or stick. You tear it open and eat it as it is. The collagen usually comes from fish, sometimes
+    from cattle, and the sticks we track that state a dose give 1,000mg to 5,000mg each.
+  </p>
+  <p style="font-size: 15px; max-width: 640px; margin: 0 0 24px;">
+    It isn't the same thing as a collagen jelly cream, which is skincare. Our guide to
+    <a href="/guides/collagen-jelly-cream-vs-collagen-jelly-you-eat/">jelly cream vs the jelly you eat</a> explains the difference.
+  </p>
 
   <div class="claim-box">
     <strong>Vitamin C contributes to normal collagen formation for the normal function of skin.</strong>
@@ -100,7 +121,14 @@ const topPick = GUIDE_PRODUCTS.find(p => p.quickPick === 'overall' && !p.unavail
 
   <EmailCapture compact />
 
-  <h2 style="font-size: 22px; margin: 8px 0 16px;">Start here</h2>
+  <h2 style="font-size: 22px; margin: 8px 0 16px;">Most read guides</h2>
+  <div>
+    {mostReadGuides.map(guide => (
+      <GuideCard slug={guide.slug} title={guide.data.title} excerpt={guide.data.excerpt} readTime={guide.data.readTime} />
+    ))}
+  </div>
+
+  <h2 style="font-size: 22px; margin: 32px 0 16px;">Start here</h2>
   <div>
     {startHereGuides.map(guide => (
       <GuideCard slug={guide.slug} title={guide.data.title} excerpt={guide.data.excerpt} readTime={guide.data.readTime} />

@@ -67,7 +67,7 @@ taxonomy for.
 
 | Title | Slug | Cluster | Published |
 |---|---|---|---|
-| What Are Korean Collagen Jelly Sticks? | `what-are-korean-collagen-jelly-sticks` | B | 2026-09-01 |
+| Korean Collagen Jelly: What It Is, Ingredients and UK Buying Guide | `what-are-korean-collagen-jelly-sticks` | B | 2026-09-01 |
 | Jelly Sticks vs Gummies vs Powders | `jelly-sticks-vs-gummies-powders` | B | 2026-09-02 |
 | Why Korea Is Snacking on Skincare (inner beauty) | `inner-beauty-trend-uk` | D | 2026-09-03 |
 | Do Collagen Jelly Sticks Actually Work? | `do-collagen-jelly-sticks-actually-work` | C (moved from B 2026-09-11, see restructure note above) | 2026-09-06 |
@@ -102,12 +102,12 @@ taxonomy for.
 | What 'Hydrolysed Collagen' Means on a UK Label | `what-hydrolysed-collagen-means-on-a-uk-label` | B | 2026-10-22 |
 | Best Time of Day to Take Collagen | `best-time-of-day-to-take-collagen` | C | 2026-10-24 |
 | Can You Take Too Much Collagen? | `can-you-take-too-much-collagen` | C | 2026-10-28 |
-| Collagen Stick or Wand? Two Different Products | `collagen-sticks-vs-collagen-wands` | C | 2026-10-29 |
+| Collagen Face Sticks vs Collagen Wands: Differences and Do They Work? | `collagen-sticks-vs-collagen-wands` | C | 2026-10-29 |
 | Can Your Skin Absorb Collagen? | `can-skin-absorb-collagen` | C | 2026-10-30 |
 | Elavate Collagen: What's in It, What It Costs | `elavate-collagen-label-dose-price` | F | 2026-11-02 |
 | Nutrition Geeks Collagen: Dose, Price, Label | `nutrition-geeks-collagen-dose-price-label` | F | 2026-11-03 |
 | How Much Collagen Per Day? What 1,000mg, 2,000mg and 3,000mg Labels Actually Mean | `how-much-collagen-per-day` | B | 2026-11-04 |
-| Elavate vs Nutrition Geeks Collagen, Compared | `elavate-vs-nutrition-geeks-collagen` | F | 2026-11-05 |
+| Elavate (Elevate) vs Nutrition Geeks Collagen: Dose and Price | `elavate-vs-nutrition-geeks-collagen` | F | 2026-11-05 |
 | Starting Collagen in Your 30s: Too Early, Too Late, or Does It Matter? | `starting-collagen-in-your-30s` | E | 2026-11-06 |
 | Collagen After 50: What the Evidence Says About a Decade the Marketing Loves | `collagen-after-50` | E | 2026-11-09 |
 | Collagen for Joints vs Collagen for Skin: Are They Different Products? | `collagen-for-joints-vs-collagen-for-skin` | E | 2026-11-10 |
@@ -145,6 +145,7 @@ taxonomy for.
 | Tasteless Collagen: Which UK Unflavoured Powders Say They're Flavourless, and What to Mix Them Into | `tasteless-collagen-unflavoured-powders-uk` | C | 2027-01-04 |
 | Dose & Co Collagen: Dose, Price, Label | `dose-and-co-collagen-review` | F | 2027-01-05 |
 | SlimFast Clear Collagen Protein vs Collagen Jelly Sticks: 18.8g in a Shake, 1g to 5g in a Stick | `slimfast-clear-collagen-protein-vs-collagen-jelly-sticks` | F | 2027-01-06 |
+| Marine Collagen Jelly UK: Cloo9 vs BB LAB vs HAMCHOROK | `marine-collagen-jelly-uk` | F | 2027-01-01 (Daniel's request, 1 Jan; prices and stock reuse the 27 to 31 December 2026 checks) |
 
 **Buffer (2026-11-24): empty before this run.** Nothing was scheduled after 11/13, so 11/16 to 11/24 had no article. Rather than backdate, the knee-trial piece takes the next weekday from today, 11/25 (Wednesday). Buffer is two deep after the 11/26 Target piece; the rule is five, so drafting is the priority.
 
