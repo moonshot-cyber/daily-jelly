@@ -1,0 +1,21 @@
+---
+// Banner linking to the Collagen Finder. Used on the homepage, at the end of
+// guides, and on the where-to-buy, price index and collagen pages. The
+// mid-article copy in guide bodies comes from src/lib/rehype-finder-cta.mjs.
+// Styles: .finder-cta in src/styles/global.css.
+import { FINDER_PRODUCTS } from '../lib/collagen-finder';
+import { FINDER_PATH } from '../lib/finder-cta.mjs';
+
+interface Props {
+  heading?: string;
+}
+const { heading = 'Not sure which collagen to choose?' } = Astro.props;
+const count = FINDER_PRODUCTS.length;
+---
+<a class="finder-cta" href={FINDER_PATH}>
+  <span class="finder-cta__text">
+    <strong>{heading}</strong>
+    Filter {count} jelly sticks, powders, liquids and capsules by format, flavour, source, allergens, dose and price.
+  </span>
+  <span class="finder-cta__btn">Use the Collagen Finder →</span>
+</a>

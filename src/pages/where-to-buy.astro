@@ -1,4 +1,5 @@
 ---
+import FinderCta from '../components/FinderCta.astro';
 import Base from '../layouts/Base.astro';
 import Disclosure from '../components/Disclosure.astro';
 import ProductGuideCard from '../components/ProductGuideCard.astro';
@@ -236,6 +237,8 @@ const jsonLd = [...productSchemas, breadcrumbSchema, faqSchema];
     Jelly is an editorial guide, not a manufacturer — this page is not medical advice, and food
     supplements are not a substitute for a varied and balanced diet.
   </div>
+
+  <FinderCta />
 
   <EmailCapture
     title="Get UK stock & price alerts"

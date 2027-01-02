@@ -2,6 +2,7 @@ import { defineConfig } from 'astro/config';
 import sitemap from '@astrojs/sitemap';
 import rehypeRaw from 'rehype-raw';
 import rehypeGuideLinks from './src/lib/rehype-guide-links.mjs';
+import rehypeFinderCta from './src/lib/rehype-finder-cta.mjs';
 import { getPublishedGuideSlugs } from './src/lib/guide-slugs.mjs';
 
 export default defineConfig({
@@ -23,6 +24,9 @@ export default defineConfig({
       // handles ordinary markdown-syntax links.
       rehypeRaw,
       [rehypeGuideLinks, { publishedSlugs: getPublishedGuideSlugs() }],
+      // Collagen Finder banner part-way through long guides (after the link
+      // plugin, so its /which-collagen-is-right-for-me/ link is left alone).
+      rehypeFinderCta,
     ],
   }
 });
