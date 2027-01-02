@@ -1,6 +1,6 @@
 ---
 title: "Elavate (Elevate) Collagen UK: Price, Dose, Ingredients and Label"
-metaTitle: "Elevate (Elavate) Collagen UK: Ingredients, Dose & Stockists"
+metaTitle: "Elevate (Elavate) Collagen UK: Price, Ingredients & Dose"
 excerpt: "A UK multi-collagen powder with a lot on the label. Here's what the label and product page actually state, the price per serving worked out, and what the page doesn't tell you. We haven't tested it."
 metaDescription: "Elevate (Elavate) collagen: full ingredients list, how much to take a day (one 12g scoop, 8,090mg collagen), £49 or £39 a bag, UK stockists and if it's vegan."
 readTime: "9 min"
@@ -39,6 +39,8 @@ faqs:
     a: "Yes, as single sachets, but they're easy to miss. The brand's store had a page for a single chocolate sachet at £1.30 when we checked on 2 January 2027, and vanilla and unflavoured pages at the same price on 24 December 2026. None stated a weight, so we can't compare a sachet with a 12g serving from the bag. A search of the store for \"sachet\" didn't bring them up, so you may need the sachet's own page. The main range is powder in bags."
   - q: "Does Elavate (Elevate) collagen help with weight loss?"
     a: "The product page makes weight-management claims. No authorised UK/EU health claim connects collagen to weight management, and the text we read cites no evidence for the page's claim. We haven't tested the product and make no weight claim. For questions about weight, a GP, pharmacist or dietitian is the right person to ask."
+  - q: "Where is Elavate (Elevate) collagen made?"
+    a: "In York, according to the brand. The company behind it is EV Superfood Developments Ltd, trading as Elavate, and it sells through its own website, elavate.com."
   - q: "Is Elavate (Elevate) collagen for men?"
     a: "It isn't a men's or women's product as such: the label and product page we read give the same serving for everyone (one 12g scoop a day), and we found no separate men's version. Whether collagen does anything for men is a question about collagen generally; our guide to whether collagen is good for men sets out what the trials found."
   - q: "Is Elavate (Elevate) collagen suitable if you have a fish allergy?"
