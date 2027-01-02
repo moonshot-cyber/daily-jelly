@@ -171,9 +171,9 @@ The brand pages we read name no shops or other retailers. We searched Holland & 
 
 ## Does Elavate (Elevate) collagen come in sachets?
 
-Not as a regular product that we could find. Elavate is sold as a powder in bags. When we searched the brand's own store for "sachet" on 1 January 2027, it returned bags of powder and a free sample kit, but no sachets for sale.
+Yes, but they're easy to miss. The brand's store has a page for a single chocolate sachet at £1.30, with an "Add to bag" button, when checked on 2 January 2027. It had matching pages for vanilla and unflavoured at the same price on 24 December 2026, which we haven't been able to recheck. None of the three stated a weight when we read them in December, so we can't work out a price per gram or compare a sachet with a 12g serving from the bag.
 
-Single-sachet pages do exist. On 24 December 2026 the store had one for each flavour (chocolate, vanilla and unflavoured) at £1.30 a sachet, with no weight stated. They weren't in the store's search results or its sitemap on 1 January, and we couldn't reload the pages that day to check the price again. Ask the brand before counting on them.
+The main range is powder in bags. When we searched the store for "sachet" on 1 January 2027, it returned bags and a free sample kit, but not the single sachets, so you may need to go to the sachet's own page to find it.
 
 The free sample kit is listed at £0.00. On 24 December its page said three mixed-flavour samples were being added to your order, which suggests it comes with a purchase. We couldn't confirm whether you can order it on its own. The "Multi Flavour Mix" in the store is a bundle of full bags, not sachets.
 
