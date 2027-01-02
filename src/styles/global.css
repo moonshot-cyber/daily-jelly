@@ -789,6 +789,9 @@ img {
 /* --- RESPONSIVE --- */
 @media (max-width: 640px) {
   .hero h1 { font-size: 28px; }
+  /* Long button labels wrap, so they can't push the page wider than the screen. */
+  .product-photo--hero, .product-photo--hero img, .product-photo--hero .photo-tile { max-width: 100%; }
+  .btn { white-space: normal; text-align: center; line-height: 1.5; max-width: 100%; }
   .capture { padding: 24px; }
   .site-logo { font-size: 18px; }
   .quick-picks { grid-template-columns: 1fr; }
