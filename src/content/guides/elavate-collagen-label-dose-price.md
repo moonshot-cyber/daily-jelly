@@ -169,6 +169,14 @@ The subscription option was already selected when we opened the product page, so
 
 The brand pages we read name no shops or other retailers. We searched Holland & Barrett's website for "elavate" on 24 December 2026 and it found nothing, the same result as on 26 October 2026. Stockists change, so check with the retailer directly.
 
+## Does Elavate (Elevate) collagen come in sachets?
+
+Yes, but they're easy to miss. The brand's store has a page for a single chocolate sachet at £1.30, with an "Add to bag" button, when checked on 2 January 2027. It had matching pages for vanilla and unflavoured at the same price on 24 December 2026, which we haven't been able to recheck. None of the three stated a weight when we read them in December, so we can't work out a price per gram or compare a sachet with a 12g serving from the bag.
+
+The main range is powder in bags. When we searched the store for "sachet" on 1 January 2027, it returned bags and a free sample kit, but not the single sachets, so you may need to go to the sachet's own page to find it.
+
+The free sample kit is listed at £0.00. On 24 December its page said three mixed-flavour samples were being added to your order, which suggests it comes with a purchase. We couldn't confirm whether you can order it on its own. The "Multi Flavour Mix" in the store is a bundle of full bags, not sachets.
+
 ## What the page doesn't tell you
 
 - **Which bag weight is current.** The page says a bag holds "20 to 40 servings depending on how you use it" and gives no weight in its text. Its photos show chocolate at both 240g and 220g. The serving size on the label is 12g.
