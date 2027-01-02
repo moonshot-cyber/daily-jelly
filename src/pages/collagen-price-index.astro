@@ -1,4 +1,5 @@
 ---
+import FinderCta from '../components/FinderCta.astro';
 import Base from '../layouts/Base.astro';
 import Disclosure from '../components/Disclosure.astro';
 import { PRICE_INDEX, PRICE_INDEX_LAST_CHECKED, SITE } from '../lib/config';
@@ -196,4 +197,6 @@ const jsonLd = [...productSchemas, breadcrumbSchema, faqSchema];
     and labelled dose only — it isn't a claim that any product here "works" better than another; see our
     <a href="/guides/do-collagen-jelly-sticks-actually-work/">evidence roundup</a> for what the research actually says.
   </div>
+  <FinderCta />
+
 </Base>

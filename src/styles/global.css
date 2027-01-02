@@ -889,3 +889,14 @@ img {
   .product-summary__facts { grid-template-columns: 1fr; }
 }
 .product-summary [hidden] { display: none !important; }
+
+/* Collagen Finder banner (src/components/FinderCta.astro, src/lib/rehype-finder-cta.mjs) */
+.finder-cta { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 20px; margin: 8px 0 28px; padding: 18px 20px; background: var(--accent-light); border: 1px solid var(--accent); border-radius: var(--radius); color: var(--text); text-decoration: none; }
+.finder-cta:hover { background: #EEDADD; }
+.finder-cta__text { font-size: 15px; max-width: 560px; }
+.finder-cta__text strong { display: block; font-size: 17px; margin-bottom: 2px; }
+.finder-cta__btn { display: inline-flex; padding: 9px 18px; border-radius: var(--radius-pill); background: var(--accent); color: var(--text-light); font-weight: 600; font-size: 14px; white-space: nowrap; }
+.post-body .finder-cta--inline { margin: 28px 0; color: var(--text); text-decoration: none; }
+.post-body .finder-cta--inline strong { margin-bottom: 2px; }
+.post-body .finder-cta--inline .finder-cta__btn { color: var(--text-light); }
+.post-body .finder-cta--inline .finder-cta__text { line-height: 1.5; }

@@ -2,6 +2,8 @@
 import Base from '../../layouts/Base.astro';
 import EmailCapture from '../../components/EmailCapture.astro';
 import ProductSummary from '../../components/ProductSummary.astro';
+import FinderCta from '../../components/FinderCta.astro';
+import { FINDER_CTA_EXCLUDED } from '../../lib/finder-cta.mjs';
 import { getCollection } from 'astro:content';
 import { SITE, CLUSTERS } from '../../lib/config';
 import { SHOW_DRAFTS } from '../../lib/preview.mjs';
@@ -92,6 +94,8 @@ const jsonLd = [articleSchema, breadcrumbSchema, ...(faqSchema ? [faqSchema] : [
   <div class="post-body">
     <Content />
   </div>
+
+  {!FINDER_CTA_EXCLUDED.has(guide.slug) && <FinderCta heading="Comparing products?" />}
 
   {guide.data.faqs && guide.data.faqs.length > 0 && (
     <div style="margin: 32px 0;">
